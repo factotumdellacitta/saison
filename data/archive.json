@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-17",
+ "maj": "2026-11-29",
  "sorties": [
   {
    "id": "la-jalousie",
@@ -70,6 +70,515 @@
     "lun",
     "mar"
    ]
+  },
+  {
+   "id": "4-48-psychose",
+   "titre": "4.48 Psychose",
+   "categorie": "Théâtre",
+   "artistes": [
+    {
+     "nom": "Sarah Kane",
+     "role": "auteur"
+    },
+    {
+     "nom": "Jacques Osinski",
+     "role": "mise en scène"
+    },
+    {
+     "nom": "Sandrine Bonnaire",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "theatre-de-l-atelier",
+   "salle": "",
+   "debut": "2026-09-24",
+   "fin": "2026-11-15",
+   "datesTexte": "24 sept. – 15 nov. 2026",
+   "horaires": "jeu. – sam. 19h, dim. 15h ; 1h20",
+   "note": 3,
+   "calcul": "C2 N2 H1 +Chef-d’œuvre",
+   "pronostic": false,
+   "pourquoi": "Seule en scène, très bien reçu par la critique.",
+   "lien": "https://www.theatre-atelier.com/event/4-48-psychose-sarah-kane-sandrine-bonnaire-2026/",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": [],
+   "relaches": [
+    "lun",
+    "mar",
+    "mer"
+   ]
+  },
+  {
+   "id": "focus-ben-duke",
+   "titre": "Focus Ben Duke",
+   "categorie": "Danse",
+   "artistes": [
+    {
+     "nom": "Ben Duke",
+     "role": "chorégraphie"
+    },
+    {
+     "nom": "Miguel Altunaga",
+     "role": "interprète"
+    },
+    {
+     "nom": "Hannah Shepherd",
+     "role": "interprète"
+    },
+    {
+     "nom": "Emily Terndrup",
+     "role": "interprète"
+    },
+    {
+     "nom": "John Kendall",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "theatre-de-la-ville",
+   "salle": "Abbesses, Sarah Bernhardt",
+   "debut": "2026-09-22",
+   "fin": "2026-11-21",
+   "datesTexte": "22 sept. – 21 nov. 2026, plusieurs spectacles",
+   "note": 2,
+   "calcul": "C1 N1 H0",
+   "pronostic": false,
+   "pourquoi": "Danse-théâtre britannique.",
+   "lien": "https://www.theatredelaville-paris.com/fr/spectacles/saison-26-27/danse/focus-ben-duke",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": []
+  },
+  {
+   "id": "ganesh-versus-the-third-reich",
+   "titre": "Ganesh versus the Third Reich",
+   "categorie": "Théâtre",
+   "artistes": [
+    {
+     "nom": "Back to Back Theatre",
+     "role": "compagnie"
+    },
+    {
+     "nom": "Bruce Gladwin",
+     "role": "mise en scène"
+    },
+    {
+     "nom": "Simon Laherty",
+     "role": "interprète"
+    },
+    {
+     "nom": "Scott Price",
+     "role": "interprète"
+    },
+    {
+     "nom": "Tamika Simpson",
+     "role": "interprète"
+    },
+    {
+     "nom": "Brian Tilley",
+     "role": "interprète"
+    },
+    {
+     "nom": "David Woods",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "theatre-cite-internationale",
+   "salle": "Théâtre de la Cité internationale",
+   "debut": "2026-11-17",
+   "fin": "2026-11-21",
+   "datesTexte": "17 – 21 nov. 2026",
+   "horaires": "20h, jeu. 19h, sam. 18h ; en anglais surtitré",
+   "note": 4,
+   "calcul": "C2 N2 H2 +Distinction",
+   "pronostic": false,
+   "pourquoi": "Lion d'or Venise 2024, en anglais.",
+   "lien": "https://www.theatredelacite.com/ganesh-versus-the-third-reich",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": []
+  },
+  {
+   "id": "hernani",
+   "titre": "Hernani",
+   "categorie": "Théâtre",
+   "artistes": [
+    {
+     "nom": "Victor Hugo",
+     "role": "auteur"
+    },
+    {
+     "nom": "Laurent Brethome",
+     "role": "mise en scène"
+    }
+   ],
+   "lieuId": "les-gemeaux",
+   "salle": "",
+   "debut": "2026-11-01",
+   "fin": "2026-11-14",
+   "datesTexte": "6 – 14 nov. 2026, relâche lundi et mardi",
+   "horaires": "20h, sam. 18h, dim. 17h",
+   "note": 2,
+   "calcul": "C1 N1 H0 +Chef-d’œuvre",
+   "pronostic": false,
+   "pourquoi": "Dernières dates. Hugo après Ruy Blas.",
+   "lien": "https://www.lesgemeaux.com/spectacles/hernani/",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": [],
+   "relaches": [
+    "lun",
+    "mar"
+   ]
+  },
+  {
+   "id": "histoire-du-soldat",
+   "titre": "Histoire du soldat / Into the Little Hill",
+   "categorie": "Opéra",
+   "artistes": [
+    {
+     "nom": "Igor Stravinsky",
+     "role": "compositeur"
+    },
+    {
+     "nom": "George Benjamin",
+     "role": "compositeur"
+    },
+    {
+     "nom": "Charles-Ferdinand Ramuz",
+     "role": "auteur"
+    },
+    {
+     "nom": "Martin Crimp",
+     "role": "auteur"
+    },
+    {
+     "nom": "Marie-Christine Soma",
+     "role": "mise en scène"
+    },
+    {
+     "nom": "Daniel Jeanneteau",
+     "role": "mise en scène"
+    },
+    {
+     "nom": "Lucie Leguay",
+     "role": "direction musicale"
+    },
+    {
+     "nom": "Orchestre philharmonique de Radio France",
+     "role": "interprète"
+    },
+    {
+     "nom": "Jennifer France",
+     "role": "interprète"
+    },
+    {
+     "nom": "Joanne Evans",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "t2g",
+   "salle": "",
+   "debut": "2026-11-08",
+   "fin": "2026-11-16",
+   "datesTexte": "jusqu'au 16 nov. 2026",
+   "note": 4,
+   "calcul": "C2 N3 H1 +Chef-d’œuvre",
+   "pronostic": false,
+   "pourquoi": "C'est ici que se joue la production de l'Opéra-Comique. Mise en scène Soma et Jeanneteau.",
+   "lien": "https://theatredegennevilliers.fr/la-saison/programmation/into-the-little-hill-et-histoire-du-soldat",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": []
+  },
+  {
+   "id": "j-ai-une-theorie",
+   "titre": "J'ai une théorie",
+   "categorie": "Théâtre",
+   "artistes": [
+    {
+     "nom": "Scali Delpeyrat",
+     "role": "mise en scène"
+    }
+   ],
+   "lieuId": "theatre-de-la-ville",
+   "salle": "Sarah Bernhardt, Studio",
+   "debut": "2026-11-10",
+   "fin": "2026-11-20",
+   "datesTexte": "10 – 20 nov. 2026, relâche le dimanche",
+   "horaires": "19h ou 20h selon les soirs",
+   "note": 1,
+   "calcul": "C0 N0 H0",
+   "pronostic": false,
+   "pourquoi": "",
+   "lien": "https://www.theatredelaville-paris.com/fr/spectacles/saison-26-27/theatre/jai-une-theorie-scali-delpeyrat",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": [],
+   "relaches": [
+    "dim"
+   ]
+  },
+  {
+   "id": "la-walkyrie",
+   "titre": "La Walkyrie (Festival Ring)",
+   "categorie": "Opéra",
+   "artistes": [
+    {
+     "nom": "Richard Wagner",
+     "role": "compositeur"
+    },
+    {
+     "nom": "Calixto Bieito",
+     "role": "mise en scène"
+    },
+    {
+     "nom": "Stanislas de Barbeyrac",
+     "role": "interprète"
+    },
+    {
+     "nom": "Elza van den Heever",
+     "role": "interprète"
+    },
+    {
+     "nom": "Tamara Wilson",
+     "role": "interprète"
+    },
+    {
+     "nom": "Christopher Maltman",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "opera-bastille",
+   "salle": "",
+   "debut": "2026-11-07",
+   "fin": "2026-11-17",
+   "datesTexte": "7 – 17 nov. 2026",
+   "horaires": "5h avec 2 entractes",
+   "note": 4,
+   "calcul": "C2 N3 H2 +Chef-d’œuvre",
+   "pronostic": false,
+   "pourquoi": "Barbeyrac, Maltman, van den Heever.",
+   "lien": "https://www.operadeparis.fr/saison-26-27/opera/la-walkyrie",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": []
+  },
+  {
+   "id": "merci-de-votre-collaboration",
+   "titre": "Merci de votre collaboration",
+   "categorie": "Théâtre",
+   "artistes": [
+    {
+     "nom": "Lola Lafon",
+     "role": "auteur"
+    },
+    {
+     "nom": "Emmanuel Noblet",
+     "role": "mise en scène"
+    }
+   ],
+   "lieuId": "rond-point",
+   "salle": "",
+   "debut": "2026-11-04",
+   "fin": "2026-11-14",
+   "datesTexte": "4 – 14 nov. 2026, du mercredi au dimanche",
+   "horaires": "20h30, sam. 19h30, dim. 15h",
+   "note": 2,
+   "calcul": "C1 N1 H1",
+   "pronostic": true,
+   "pourquoi": "Première pièce de Lola Lafon, avec Zita Hanrot. 1h40. Reprise ensuite au Théâtre de l'Atelier du 15 janv. au 28 févr. 2027.",
+   "lien": "https://www.theatredurondpoint.fr/fr/programmation/saison-26-27/theatre/merci-de-votre-collaboration",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": [],
+   "relaches": [
+    "lun",
+    "mar"
+   ]
+  },
+  {
+   "id": "repetitions-publiques-danse",
+   "titre": "Répétitions publiques danse",
+   "categorie": "Danse",
+   "artistes": [],
+   "lieuId": "opera-de-paris",
+   "salle": "",
+   "debut": "2026-11-14",
+   "fin": "2026-11-21",
+   "datesTexte": "14 et 21 nov. 2026",
+   "note": 2,
+   "calcul": "C1 N2 H0",
+   "pronostic": false,
+   "pourquoi": "5 € pour les moins de 28 ans.",
+   "lien": "https://www.operadeparis.fr/programmation/saison-26-27/experiences-repetitions-publiques",
+   "billetterie": null,
+   "publicJeune": true,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": []
+  },
+  {
+   "id": "un-coin-de-paradis",
+   "titre": "Un coin de Paradis",
+   "categorie": "Danse",
+   "artistes": [
+    {
+     "nom": "Josette Baïz",
+     "role": "chorégraphie"
+    },
+    {
+     "nom": "Groupe Grenade",
+     "role": "compagnie"
+    },
+    {
+     "nom": "José Montalvo",
+     "role": "chorégraphie"
+    }
+   ],
+   "lieuId": "chaillot",
+   "salle": "",
+   "debut": "2026-11-11",
+   "fin": "2026-11-14",
+   "datesTexte": "11 – 14 nov. 2026",
+   "note": 2,
+   "calcul": "C1 N2 H0",
+   "pronostic": false,
+   "pourquoi": "Jeunes danseurs, mélange break, classique, africain.",
+   "lien": "https://theatre-chaillot.fr/fr/programmation",
+   "billetterie": null,
+   "publicJeune": true,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": []
+  },
+  {
+   "id": "la-rondine",
+   "titre": "La Rondine",
+   "categorie": "Opéra",
+   "sousGenre": "Version de concert",
+   "artistes": [
+    {
+     "nom": "Giacomo Puccini",
+     "role": "compositeur"
+    },
+    {
+     "nom": "Roberto Kalb",
+     "role": "direction musicale"
+    },
+    {
+     "nom": "Mané Galoyan",
+     "role": "interprète"
+    },
+    {
+     "nom": "Pene Pati",
+     "role": "interprète"
+    },
+    {
+     "nom": "Orchestre national Bordeaux Aquitaine",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "tce",
+   "salle": "",
+   "debut": "2026-11-19",
+   "fin": "2026-11-19",
+   "datesTexte": "jeu. 19 nov. 2026",
+   "horaires": "19h30 ; 1h45 avec entracte",
+   "note": 2,
+   "calcul": "C1 N2 H0",
+   "pronostic": false,
+   "pourquoi": "Version de concert d’un Puccini rarement donné, quelques jours après Manon Lescaut. Pene Pati, Mané Galoyan.",
+   "lien": "https://www.theatrechampselysees.fr/saison-2026-27/opera-en-concert/la-rondine",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": [
+    {
+     "type": "Carte Jeunes TCE",
+     "date": "2026-11-19",
+     "tarif": "20 €",
+     "vente": "2026-08-19T10:00",
+     "venteApprox": true,
+     "condition": "Carte Jeunes TCE (16 – 29 ans)"
+    }
+   ]
+  },
+  {
+   "id": "miki-zenith-2026",
+   "titre": "Miki",
+   "categorie": "Concert",
+   "sousGenre": "Pop",
+   "artistes": [
+    {
+     "nom": "Miki",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "zenith-paris",
+   "salle": "",
+   "debut": "2026-11-18",
+   "fin": "2026-11-18",
+   "note": 2,
+   "calcul": "C1 N1 H1",
+   "pronostic": true,
+   "pourquoi": "Miki passe de l’Élysée Montmartre au Zénith de Paris, un soir.",
+   "lien": "https://le-zenith.com/shows/Miki-21173",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": [],
+   "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/339712-miki-set-to-perform-at-paris-zenith-in-november-2026"
+  },
+  {
+   "id": "tiakola-philharmonie-lamoureux",
+   "titre": "Tiakola et l’Orchestre Lamoureux",
+   "categorie": "Concert",
+   "sousGenre": "Rap",
+   "artistes": [
+    {
+     "nom": "Tiakola",
+     "role": "interprète"
+    },
+    {
+     "nom": "Orchestre Lamoureux",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "philharmonie",
+   "salle": "",
+   "debut": "2026-11-19",
+   "fin": "2026-11-19",
+   "note": 3,
+   "calcul": "C1 N2 H2",
+   "pronostic": true,
+   "pourquoi": "Le rappeur avec un orchestre symphonique, un soir à la Philharmonie.",
+   "lien": "https://www.sortiraparis.com/scenes/concert-musique/articles/353849-tiakola-a-la-philharmonie-de-paris-un-concert-avec-l-orchestre-lamoureux",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": [],
+   "source": "https://www.sortiraparis.com/scenes/concert-musique/articles/353849-tiakola-a-la-philharmonie-de-paris-un-concert-avec-l-orchestre-lamoureux",
+   "etat": "complet"
   }
  ]
 }

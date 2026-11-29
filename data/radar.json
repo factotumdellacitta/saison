@@ -1,6 +1,247 @@
 {
- "maj": "2026-11-20",
+ "maj": "2026-11-29",
  "rapports": [
+  {
+   "id": "2026-11-29",
+   "date": "2026-11-29",
+   "domaine": "complete",
+   "titre": "Off Track, Diana Krall et Mika : la veille de fin novembre",
+   "chapo": "Live Nation lance Off Track, une série de concerts à ParisLongchamp en juillet avec The Strokes, tandis que Rock en Seine renonce à 2027. Trois ouvertures de ventes en trois jours : Diana Krall et Pleymo lundi, Mika mardi. Côté expositions, Kurt Schwitters au Musée Picasso et Gustave Fayet à la Fondation Louis Vuitton rejoignent l’affiche.",
+   "sections": [
+    {
+     "titre": "À retenir",
+     "texte": [
+      "Off Track occupe l’hippodrome de ParisLongchamp du 9 au 20 juillet, une tête d’affiche par soir : Rema et Triangle des Bermudes le 9, Noah Kahan le 10, Alex Warren le 13, The Strokes le 15. We Love Green a dévoilé ses premiers noms pour les 4, 5 et 6 juin, avec Angèle et Fontaines D.C. en têtes d’affiche.",
+      "Diana Krall annonce deux soirs à l’Olympia en octobre 2027 (vente lundi 30 novembre à 10 h) et Mika rejoue Life in Cartoon Motion à l’Accor Arena les 14 et 15 octobre 2027 (prévente mardi 1er décembre à 10 h)."
+     ],
+     "lignes": [
+      {
+       "id": "off-track-2027",
+       "titre": "Off Track 2027",
+       "texte": "Note 3 · ParisLongchamp, 9 – 15 juil."
+      },
+      {
+       "id": "diana-krall-olympia-2027",
+       "titre": "Diana Krall",
+       "texte": "Note 3 · Olympia, 15 et 16 oct. 2027"
+      },
+      {
+       "id": "mika-live-in-cartoon-motion-2027",
+       "titre": "Mika – Live in Cartoon Motion",
+       "texte": "Note 3 · Accor Arena, 14 et 15 oct. 2027"
+      }
+     ]
+    },
+    {
+     "titre": "Spectacles",
+     "texte": [
+      "Anne Teresa De Keersmaeker revient deux fois : GLA55, sa création sur les premières œuvres de Philip Glass jouées en direct par Ictus et Bl!ndman, à la Grande Halle de la Villette du 11 au 16 décembre avec le Festival d’Automne, puis Brel, son duo avec Solal Mariotte, à Suresnes les 20 et 21 mars."
+     ],
+     "lignes": [
+      {
+       "id": "gla55-de-keersmaeker",
+       "titre": "GLA55",
+       "texte": "Note 3 · Grande Halle de la Villette, 11 – 16 déc."
+      },
+      {
+       "id": "brel-de-keersmaeker-suresnes",
+       "titre": "Brel",
+       "texte": "Note 3 · Suresnes, 20 et 21 mars"
+      }
+     ]
+    },
+    {
+     "titre": "Humour",
+     "texte": [
+      "Valérie Lemercier passe les fêtes à l’Olympia : onze soirs du 22 décembre au 6 janvier."
+     ],
+     "lignes": [
+      {
+       "id": "valerie-lemercier-olympia-2026",
+       "titre": "Valérie Lemercier",
+       "texte": "Note 3 · Olympia, 22 déc. – 6 janv."
+      }
+     ]
+    },
+    {
+     "titre": "Concerts et showcases",
+     "texte": [
+      "Dans les grandes salles, Phoebe Bridgers donne vendredi à l’Adidas Arena sa seule date française, Morrissey passe par La Seine Musicale jeudi, Sébastien Tellier s’installe deux soirs à Pleyel les 15 et 16 décembre. En 2027 : Ezra Collective au Zénith le 24 février, Hayley Williams le 16 juin, King Gizzard & The Lizard Wizard le 18 juin, Take That le 6 juillet.",
+      "Véronique Sanson ajoute deux soirs à La Seine Musicale en novembre 2027, Pleymo fête son retour au Zénith en décembre 2027 et Roberto Alagna chante Naples à la Salle Gaveau le 21 mars. Radio France annonce l’Hyper Weekend Festival du 22 au 24 janvier, avec Pomme, Syd Matters, Clara Ysé et Ben Mazué."
+     ],
+     "lignes": [
+      {
+       "id": "phoebe-bridgers-adidas-arena",
+       "titre": "Phoebe Bridgers",
+       "texte": "Note 3 · Adidas Arena, 4 déc."
+      },
+      {
+       "id": "ezra-collective-zenith",
+       "titre": "Ezra Collective",
+       "texte": "Note 3 · Zénith, 24 févr."
+      },
+      {
+       "id": "hayley-williams-zenith",
+       "titre": "Hayley Williams",
+       "texte": "Note 3 · Zénith, 16 juin"
+      },
+      {
+       "id": "we-love-green-2027",
+       "titre": "We Love Green 2027",
+       "texte": "Note 2 · bois de Vincennes, 4 – 6 juin"
+      },
+      {
+       "id": "hyper-weekend-festival-2027",
+       "titre": "Hyper Weekend Festival 2027",
+       "texte": "Note 2 · Maison de la Radio, 22 – 24 janv."
+      },
+      {
+       "id": "morrissey-seine-musicale",
+       "titre": "Morrissey",
+       "texte": "Note 2 · La Seine Musicale, 3 déc."
+      },
+      {
+       "id": "sebastien-tellier-pleyel",
+       "titre": "Sébastien Tellier",
+       "texte": "Note 2 · Salle Pleyel, 15 et 16 déc."
+      },
+      {
+       "id": "veronique-sanson-seine-musicale-2027",
+       "titre": "Véronique Sanson",
+       "texte": "Note 2 · La Seine Musicale, 9 et 10 nov. 2027"
+      },
+      {
+       "id": "roberto-alagna-partenopeo",
+       "titre": "Roberto Alagna – Partenopeo",
+       "texte": "Note 2 · Salle Gaveau, 21 mars"
+      },
+      {
+       "id": "king-gizzard-zenith-2027",
+       "titre": "King Gizzard & The Lizard Wizard",
+       "texte": "Note 2 · Zénith, 18 juin"
+      },
+      {
+       "id": "take-that-zenith-2027",
+       "titre": "Take That",
+       "texte": "Note 2 · Zénith, 6 juil."
+      },
+      {
+       "id": "pleymo-zenith-2027",
+       "titre": "Pleymo",
+       "texte": "Note 2 · Zénith, 4 déc. 2027"
+      },
+      {
+       "id": "chase-atlantic-accor-arena",
+       "titre": "Chase Atlantic",
+       "texte": "Note 2 · Accor Arena, 3 mai"
+      }
+     ]
+    },
+    {
+     "titre": "Expositions",
+     "lignes": [
+      {
+       "id": "kurt-schwitters-le-chaos-monde",
+       "titre": "Kurt Schwitters. Le chaos-monde",
+       "texte": "Note 3 · Musée Picasso, jusqu’au 7 févr."
+      },
+      {
+       "id": "gustave-fayet-flv",
+       "titre": "Gustave Fayet. Collectionneur – Créateur",
+       "texte": "Note 3 · Fondation Louis Vuitton, jusqu’au 8 mars"
+      },
+      {
+       "id": "mika-ninagawa-grand-palais",
+       "titre": "Mika Ninagawa. Alive with Shadows",
+       "texte": "Note 2 · Grand Palais, 16 déc. – 21 mars"
+      },
+      {
+       "id": "le-monde-de-viktor-rolf",
+       "titre": "Le monde de Viktor&Rolf",
+       "texte": "Note 2 · Arts décoratifs, 28 janv. – 4 juil."
+      }
+     ]
+    },
+    {
+     "titre": "Annonces à suivre",
+     "texte": [
+      "Rock en Seine n’aura pas lieu en 2027 en raison de travaux aux abords du domaine de Saint-Cloud ; le festival annonce son retour en 2028 (source : Sortir à Paris). Solidays et Lollapalooza Paris n’ont pas encore confirmé d’édition 2027. Off Track doit compléter sa programmation jusqu’au 20 juillet."
+     ],
+     "lignes": [
+      {
+       "titre": "Rock en Seine 2027 annulé",
+       "texte": "Retour annoncé du 23 au 27 août 2028 · Sortir à Paris"
+      }
+     ]
+    },
+    {
+     "titre": "Mises en vente à venir",
+     "lignes": [
+      {
+       "id": "diana-krall-olympia-2027",
+       "titre": "Diana Krall",
+       "texte": "Vente générale lun. 30 nov. à 10 h"
+      },
+      {
+       "id": "pleymo-zenith-2027",
+       "titre": "Pleymo",
+       "texte": "Vente générale lun. 30 nov. à 11 h"
+      },
+      {
+       "id": "mika-live-in-cartoon-motion-2027",
+       "titre": "Mika – Live in Cartoon Motion",
+       "texte": "Prévente mar. 1er déc. à 10 h, vente générale estimée ven. 4 déc."
+      },
+      {
+       "id": "chase-atlantic-accor-arena",
+       "titre": "Chase Atlantic",
+       "texte": "Prévente mer. 2 déc. à 10 h"
+      },
+      {
+       "id": "veronique-sanson-seine-musicale-2027",
+       "titre": "Véronique Sanson",
+       "texte": "Vente générale ven. 4 déc. à 11 h"
+      }
+     ]
+    },
+    {
+     "titre": "Derniers jours",
+     "lignes": [
+      {
+       "id": "ici-sont-les-dragons",
+       "titre": "Ici sont les dragons",
+       "texte": "Note 4 · Théâtre du Soleil, dernière ce dimanche"
+      },
+      {
+       "id": "noh-climax",
+       "titre": "Noh Climax",
+       "texte": "Note 3 · Th. de la Ville, jusqu’au 6 déc."
+      },
+      {
+       "id": "thesee-sa-vie-nouvelle",
+       "titre": "Thésée, sa vie nouvelle",
+       "texte": "Note 3 · Les Gémeaux, jusqu’au 11 déc."
+      },
+      {
+       "id": "la-mort-du-mome",
+       "titre": "La mort du Môme",
+       "texte": "Note 3 · La Colline, jusqu’au 12 déc."
+      },
+      {
+       "id": "anyma-paris-la-defense-arena",
+       "titre": "Anyma",
+       "texte": "Note 3 · Paris La Défense Arena, jusqu’au 12 déc."
+      }
+     ]
+    }
+   ],
+   "bilan": {
+    "ajoutees": 24,
+    "archivees": 13,
+    "revisees": 0,
+    "ventes": 7
+   }
+  },
   {
    "id": "2026-11-20",
    "date": "2026-11-20",

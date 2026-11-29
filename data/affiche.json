@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-26",
+ "maj": "2026-11-29",
  "sorties": [
   {
    "id": "10-000-langages-pour-en-faire-un",
@@ -61,46 +61,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": []
-  },
-  {
-   "id": "4-48-psychose",
-   "titre": "4.48 Psychose",
-   "categorie": "Théâtre",
-   "artistes": [
-    {
-     "nom": "Sarah Kane",
-     "role": "auteur"
-    },
-    {
-     "nom": "Jacques Osinski",
-     "role": "mise en scène"
-    },
-    {
-     "nom": "Sandrine Bonnaire",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "theatre-de-l-atelier",
-   "salle": "",
-   "debut": "2026-09-24",
-   "fin": "2026-11-15",
-   "datesTexte": "24 sept. – 15 nov. 2026",
-   "horaires": "jeu. – sam. 19h, dim. 15h ; 1h20",
-   "note": 3,
-   "calcul": "C2 N2 H1 +Chef-d’œuvre",
-   "pronostic": false,
-   "pourquoi": "Seule en scène, très bien reçu par la critique.",
-   "lien": "https://www.theatre-atelier.com/event/4-48-psychose-sarah-kane-sandrine-bonnaire-2026/",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": [],
-   "relaches": [
-    "lun",
-    "mar",
-    "mer"
-   ]
   },
   {
    "id": "7-minutes",
@@ -1706,48 +1666,6 @@
    ]
   },
   {
-   "id": "focus-ben-duke",
-   "titre": "Focus Ben Duke",
-   "categorie": "Danse",
-   "artistes": [
-    {
-     "nom": "Ben Duke",
-     "role": "chorégraphie"
-    },
-    {
-     "nom": "Miguel Altunaga",
-     "role": "interprète"
-    },
-    {
-     "nom": "Hannah Shepherd",
-     "role": "interprète"
-    },
-    {
-     "nom": "Emily Terndrup",
-     "role": "interprète"
-    },
-    {
-     "nom": "John Kendall",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "theatre-de-la-ville",
-   "salle": "Abbesses, Sarah Bernhardt",
-   "debut": "2026-09-22",
-   "fin": "2026-11-21",
-   "datesTexte": "22 sept. – 21 nov. 2026, plusieurs spectacles",
-   "note": 2,
-   "calcul": "C1 N1 H0",
-   "pronostic": false,
-   "pourquoi": "Danse-théâtre britannique.",
-   "lien": "https://www.theatredelaville-paris.com/fr/spectacles/saison-26-27/danse/focus-ben-duke",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": []
-  },
-  {
    "id": "fondre-gourfink",
    "titre": "[Fondre] : Arche puis Almasty",
    "categorie": "Danse",
@@ -1847,57 +1765,6 @@
    "relaches": [
     "lun"
    ]
-  },
-  {
-   "id": "ganesh-versus-the-third-reich",
-   "titre": "Ganesh versus the Third Reich",
-   "categorie": "Théâtre",
-   "artistes": [
-    {
-     "nom": "Back to Back Theatre",
-     "role": "compagnie"
-    },
-    {
-     "nom": "Bruce Gladwin",
-     "role": "mise en scène"
-    },
-    {
-     "nom": "Simon Laherty",
-     "role": "interprète"
-    },
-    {
-     "nom": "Scott Price",
-     "role": "interprète"
-    },
-    {
-     "nom": "Tamika Simpson",
-     "role": "interprète"
-    },
-    {
-     "nom": "Brian Tilley",
-     "role": "interprète"
-    },
-    {
-     "nom": "David Woods",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "theatre-cite-internationale",
-   "salle": "Théâtre de la Cité internationale",
-   "debut": "2026-11-17",
-   "fin": "2026-11-21",
-   "datesTexte": "17 – 21 nov. 2026",
-   "horaires": "20h, jeu. 19h, sam. 18h ; en anglais surtitré",
-   "note": 4,
-   "calcul": "C2 N2 H2 +Distinction",
-   "pronostic": false,
-   "pourquoi": "Lion d'or Venise 2024, en anglais.",
-   "lien": "https://www.theatredelacite.com/ganesh-versus-the-third-reich",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": []
   },
   {
    "id": "giselle",
@@ -2020,41 +1887,6 @@
    "offres": []
   },
   {
-   "id": "hernani",
-   "titre": "Hernani",
-   "categorie": "Théâtre",
-   "artistes": [
-    {
-     "nom": "Victor Hugo",
-     "role": "auteur"
-    },
-    {
-     "nom": "Laurent Brethome",
-     "role": "mise en scène"
-    }
-   ],
-   "lieuId": "les-gemeaux",
-   "salle": "",
-   "debut": "2026-11-01",
-   "fin": "2026-11-14",
-   "datesTexte": "6 – 14 nov. 2026, relâche lundi et mardi",
-   "horaires": "20h, sam. 18h, dim. 17h",
-   "note": 2,
-   "calcul": "C1 N1 H0 +Chef-d’œuvre",
-   "pronostic": false,
-   "pourquoi": "Dernières dates. Hugo après Ruy Blas.",
-   "lien": "https://www.lesgemeaux.com/spectacles/hernani/",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": [],
-   "relaches": [
-    "lun",
-    "mar"
-   ]
-  },
-  {
    "id": "hippolyte-et-aricie",
    "titre": "Hippolyte et Aricie",
    "categorie": "Opéra",
@@ -2100,68 +1932,6 @@
      "condition": "Carte Jeunes TCE, réservation ouverte"
     }
    ]
-  },
-  {
-   "id": "histoire-du-soldat",
-   "titre": "Histoire du soldat / Into the Little Hill",
-   "categorie": "Opéra",
-   "artistes": [
-    {
-     "nom": "Igor Stravinsky",
-     "role": "compositeur"
-    },
-    {
-     "nom": "George Benjamin",
-     "role": "compositeur"
-    },
-    {
-     "nom": "Charles-Ferdinand Ramuz",
-     "role": "auteur"
-    },
-    {
-     "nom": "Martin Crimp",
-     "role": "auteur"
-    },
-    {
-     "nom": "Marie-Christine Soma",
-     "role": "mise en scène"
-    },
-    {
-     "nom": "Daniel Jeanneteau",
-     "role": "mise en scène"
-    },
-    {
-     "nom": "Lucie Leguay",
-     "role": "direction musicale"
-    },
-    {
-     "nom": "Orchestre philharmonique de Radio France",
-     "role": "interprète"
-    },
-    {
-     "nom": "Jennifer France",
-     "role": "interprète"
-    },
-    {
-     "nom": "Joanne Evans",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "t2g",
-   "salle": "",
-   "debut": "2026-11-08",
-   "fin": "2026-11-16",
-   "datesTexte": "jusqu'au 16 nov. 2026",
-   "note": 4,
-   "calcul": "C2 N3 H1 +Chef-d’œuvre",
-   "pronostic": false,
-   "pourquoi": "C'est ici que se joue la production de l'Opéra-Comique. Mise en scène Soma et Jeanneteau.",
-   "lien": "https://theatredegennevilliers.fr/la-saison/programmation/into-the-little-hill-et-histoire-du-soldat",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": []
   },
   {
    "id": "histoire-du-soldat-tce",
@@ -2353,36 +2123,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": []
-  },
-  {
-   "id": "j-ai-une-theorie",
-   "titre": "J'ai une théorie",
-   "categorie": "Théâtre",
-   "artistes": [
-    {
-     "nom": "Scali Delpeyrat",
-     "role": "mise en scène"
-    }
-   ],
-   "lieuId": "theatre-de-la-ville",
-   "salle": "Sarah Bernhardt, Studio",
-   "debut": "2026-11-10",
-   "fin": "2026-11-20",
-   "datesTexte": "10 – 20 nov. 2026, relâche le dimanche",
-   "horaires": "19h ou 20h selon les soirs",
-   "note": 1,
-   "calcul": "C0 N0 H0",
-   "pronostic": false,
-   "pourquoi": "",
-   "lien": "https://www.theatredelaville-paris.com/fr/spectacles/saison-26-27/theatre/jai-une-theorie-scali-delpeyrat",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "ecarte",
-   "offres": [],
-   "relaches": [
-    "dim"
-   ]
   },
   {
    "id": "josef-nadj-dialogues-dans-le-reve",
@@ -3694,53 +3434,6 @@
      "venteApprox": true
     }
    ]
-  },
-  {
-   "id": "la-walkyrie",
-   "titre": "La Walkyrie (Festival Ring)",
-   "categorie": "Opéra",
-   "artistes": [
-    {
-     "nom": "Richard Wagner",
-     "role": "compositeur"
-    },
-    {
-     "nom": "Calixto Bieito",
-     "role": "mise en scène"
-    },
-    {
-     "nom": "Stanislas de Barbeyrac",
-     "role": "interprète"
-    },
-    {
-     "nom": "Elza van den Heever",
-     "role": "interprète"
-    },
-    {
-     "nom": "Tamara Wilson",
-     "role": "interprète"
-    },
-    {
-     "nom": "Christopher Maltman",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "opera-bastille",
-   "salle": "",
-   "debut": "2026-11-07",
-   "fin": "2026-11-17",
-   "datesTexte": "7 – 17 nov. 2026",
-   "horaires": "5h avec 2 entractes",
-   "note": 4,
-   "calcul": "C2 N3 H2 +Chef-d’œuvre",
-   "pronostic": false,
-   "pourquoi": "Barbeyrac, Maltman, van den Heever.",
-   "lien": "https://www.operadeparis.fr/saison-26-27/opera/la-walkyrie",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": []
   },
   {
    "id": "lady-macbeth-de-mzensk",
@@ -5241,41 +4934,6 @@
    "offres": []
   },
   {
-   "id": "merci-de-votre-collaboration",
-   "titre": "Merci de votre collaboration",
-   "categorie": "Théâtre",
-   "artistes": [
-    {
-     "nom": "Lola Lafon",
-     "role": "auteur"
-    },
-    {
-     "nom": "Emmanuel Noblet",
-     "role": "mise en scène"
-    }
-   ],
-   "lieuId": "rond-point",
-   "salle": "",
-   "debut": "2026-11-04",
-   "fin": "2026-11-14",
-   "datesTexte": "4 – 14 nov. 2026, du mercredi au dimanche",
-   "horaires": "20h30, sam. 19h30, dim. 15h",
-   "note": 2,
-   "calcul": "C1 N1 H1",
-   "pronostic": true,
-   "pourquoi": "Première pièce de Lola Lafon, avec Zita Hanrot. 1h40. Reprise ensuite au Théâtre de l'Atelier du 15 janv. au 28 févr. 2027.",
-   "lien": "https://www.theatredurondpoint.fr/fr/programmation/saison-26-27/theatre/merci-de-votre-collaboration",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": [],
-   "relaches": [
-    "lun",
-    "mar"
-   ]
-  },
-  {
    "id": "miroir-de-nos-peines",
    "titre": "Miroir de nos peines",
    "categorie": "Opéra",
@@ -6136,27 +5794,6 @@
      "condition": "Nés après le 1er janvier 1998, 2 places max."
     }
    ]
-  },
-  {
-   "id": "repetitions-publiques-danse",
-   "titre": "Répétitions publiques danse",
-   "categorie": "Danse",
-   "artistes": [],
-   "lieuId": "opera-de-paris",
-   "salle": "",
-   "debut": "2026-11-14",
-   "fin": "2026-11-21",
-   "datesTexte": "14 et 21 nov. 2026",
-   "note": 2,
-   "calcul": "C1 N2 H0",
-   "pronostic": false,
-   "pourquoi": "5 € pour les moins de 28 ans.",
-   "lien": "https://www.operadeparis.fr/programmation/saison-26-27/experiences-repetitions-publiques",
-   "billetterie": null,
-   "publicJeune": true,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": []
   },
   {
    "id": "restart",
@@ -7105,40 +6742,6 @@
    "offres": []
   },
   {
-   "id": "un-coin-de-paradis",
-   "titre": "Un coin de Paradis",
-   "categorie": "Danse",
-   "artistes": [
-    {
-     "nom": "Josette Baïz",
-     "role": "chorégraphie"
-    },
-    {
-     "nom": "Groupe Grenade",
-     "role": "compagnie"
-    },
-    {
-     "nom": "José Montalvo",
-     "role": "chorégraphie"
-    }
-   ],
-   "lieuId": "chaillot",
-   "salle": "",
-   "debut": "2026-11-11",
-   "fin": "2026-11-14",
-   "datesTexte": "11 – 14 nov. 2026",
-   "note": 2,
-   "calcul": "C1 N2 H0",
-   "pronostic": false,
-   "pourquoi": "Jeunes danseurs, mélange break, classique, africain.",
-   "lien": "https://theatre-chaillot.fr/fr/programmation",
-   "billetterie": null,
-   "publicJeune": true,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": []
-  },
-  {
    "id": "un-hamlet-de-moins",
    "titre": "Un Hamlet de moins",
    "categorie": "Théâtre",
@@ -7473,59 +7076,6 @@
    ],
    "relaches": [
     "sam"
-   ]
-  },
-  {
-   "id": "la-rondine",
-   "titre": "La Rondine",
-   "categorie": "Opéra",
-   "sousGenre": "Version de concert",
-   "artistes": [
-    {
-     "nom": "Giacomo Puccini",
-     "role": "compositeur"
-    },
-    {
-     "nom": "Roberto Kalb",
-     "role": "direction musicale"
-    },
-    {
-     "nom": "Mané Galoyan",
-     "role": "interprète"
-    },
-    {
-     "nom": "Pene Pati",
-     "role": "interprète"
-    },
-    {
-     "nom": "Orchestre national Bordeaux Aquitaine",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "tce",
-   "salle": "",
-   "debut": "2026-11-19",
-   "fin": "2026-11-19",
-   "datesTexte": "jeu. 19 nov. 2026",
-   "horaires": "19h30 ; 1h45 avec entracte",
-   "note": 2,
-   "calcul": "C1 N2 H0",
-   "pronostic": false,
-   "pourquoi": "Version de concert d’un Puccini rarement donné, quelques jours après Manon Lescaut. Pene Pati, Mané Galoyan.",
-   "lien": "https://www.theatrechampselysees.fr/saison-2026-27/opera-en-concert/la-rondine",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": [
-    {
-     "type": "Carte Jeunes TCE",
-     "date": "2026-11-19",
-     "tarif": "20 €",
-     "vente": "2026-08-19T10:00",
-     "venteApprox": true,
-     "condition": "Carte Jeunes TCE (16 – 29 ans)"
-    }
    ]
   },
   {
@@ -9344,34 +8894,6 @@
    }
   },
   {
-   "id": "miki-zenith-2026",
-   "titre": "Miki",
-   "categorie": "Concert",
-   "sousGenre": "Pop",
-   "artistes": [
-    {
-     "nom": "Miki",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "zenith-paris",
-   "salle": "",
-   "debut": "2026-11-18",
-   "fin": "2026-11-18",
-   "note": 2,
-   "calcul": "C1 N1 H1",
-   "pronostic": true,
-   "pourquoi": "Miki passe de l’Élysée Montmartre au Zénith de Paris, un soir.",
-   "lien": "https://le-zenith.com/shows/Miki-21173",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": [],
-   "nouveau": true,
-   "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/339712-miki-set-to-perform-at-paris-zenith-in-november-2026"
-  },
-  {
    "id": "pomme-olympia-2027",
    "titre": "Pomme",
    "categorie": "Concert",
@@ -9396,7 +8918,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "nouveau": true,
    "datesTexte": "4 et 5 mars 2027",
    "source": "https://www.fnacspectacles.com/magazine/concerts/concert-pomme-2027-19-dates-et-prevente-le-24-septembre",
    "etat": "complet"
@@ -9426,7 +8947,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "nouveau": true,
    "datesTexte": "8, 9, 10, 12 et 13 mars 2027",
    "source": "https://www.fnacspectacles.com/magazine/concerts/angele-en-concert-en-2027",
    "relaches": [
@@ -9459,7 +8979,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "nouveau": true,
    "horaires": "20h",
    "source": "https://www.sofianepamart.com/pages/stade-de-france"
   },
@@ -9488,7 +9007,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "nouveau": true,
    "datesTexte": "23 et 24 avril 2027",
    "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/337949-sch-in-concert-at-the-stade-de-france-in-april-2027-additional-date-added"
   },
@@ -9521,7 +9039,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "nouveau": true,
    "datesTexte": "5, 8 et 9 mai 2027",
    "relaches": [
     "2027-05-06",
@@ -9558,7 +9075,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "nouveau": true,
    "datesTexte": "20 et 23 juillet 2027 (dates déplacées par la préfecture)",
    "relaches": [
     "2027-07-21",
@@ -9591,7 +9107,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "nouveau": true,
    "expo": {
     "type": "musee",
     "tarif": "19 €",
@@ -9629,7 +9144,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "nouveau": true,
    "expo": {
     "type": "musee",
     "gratuit": false,
@@ -9665,7 +9179,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "nouveau": true,
    "expo": {
     "type": "musee",
     "nocturnes": [
@@ -9703,7 +9216,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "nouveau": true,
    "expo": {
     "type": "musee",
     "source": "https://www.petitpalais.paris.fr/en/node/3992",
@@ -9754,7 +9266,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "nouveau": true,
    "expo": {
     "type": "fondation",
     "gratuit": false,
@@ -9790,7 +9301,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "nouveau": true,
    "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/337047-thea-concert-zenith-paris",
    "etat": "complet"
   },
@@ -9839,7 +9349,6 @@
      "venteApprox": false
     }
    ],
-   "nouveau": true,
    "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/357836-fall-out-boy-to-perform-at-paris-bercy-in-june-2027"
   },
   {
@@ -9879,7 +9388,6 @@
      "venteApprox": false
     }
    ],
-   "nouveau": true,
    "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/357600-pomme-in-concert-at-paris-bercy-in-december-2027"
   },
   {
@@ -9923,7 +9431,6 @@
      "venteApprox": false
     }
    ],
-   "nouveau": true,
    "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/357835-l2b-in-concert-at-paris-la-defense-arena-in-october-2027"
   },
   {
@@ -9951,7 +9458,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "nouveau": true,
    "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/354874-leto-in-concert-at-paris-la-defense-arena-in-december-2027"
   },
   {
@@ -9990,7 +9496,6 @@
      "venteApprox": false
     }
    ],
-   "nouveau": true,
    "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/353381-guy2bezbar-in-concert-at-paris-bercy-in-april-2027"
   },
   {
@@ -10024,7 +9529,6 @@
      "venteApprox": false
     }
    ],
-   "nouveau": true,
    "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/352759-kaaris-to-perform-at-the-stade-de-france-in-2027-for-his-grand-finale-tickets-go-on-sale"
   },
   {
@@ -10059,7 +9563,6 @@
      "condition": "Fnac Spectacles et Stade de France"
     }
    ],
-   "nouveau": true,
    "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/352915-sdm-to-perform-at-the-stade-de-france-in-may-2027-new-date"
   },
   {
@@ -10087,7 +9590,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "nouveau": true,
    "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/355675-vianney-in-concert-at-paris-bercy-in-november-2027"
   },
   {
@@ -10121,7 +9623,6 @@
      "venteApprox": false
     }
    ],
-   "nouveau": true,
    "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/352729-etienne-daho-to-perform-a-symphonic-concert-at-the-grand-palais-in-paris-in-january-2027"
   },
   {
@@ -10161,7 +9662,6 @@
      "venteApprox": false
     }
    ],
-   "nouveau": true,
    "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/353588-ludovico-einaudi-will-perform-in-concert-at-the-grand-palais-in-january-2027-as-part-of-his-solo-piano-tour"
   },
   {
@@ -10195,7 +9695,6 @@
      "venteApprox": false
     }
    ],
-   "nouveau": true,
    "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/355359-jean-michel-jarre-in-concert-at-la-seine-musicale-in-paris-in-october-2027"
   },
   {
@@ -10223,7 +9722,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "nouveau": true,
    "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/355542-charlotte-cardin-to-perform-at-paris-bercy-in-december-2027-new-date"
   },
   {
@@ -10258,7 +9756,6 @@
      "condition": "Sur inscription"
     }
    ],
-   "nouveau": true,
    "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/353213-eddy-de-pretto-in-concert-at-paris-bercy-in-november-2027"
   },
   {
@@ -10296,7 +9793,6 @@
      "venteApprox": false
     }
    ],
-   "nouveau": true,
    "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/351630-angelique-kidjo-and-youssou-n-dour-in-concert-at-the-grand-rex-in-paris-in-march-2027"
   },
   {
@@ -10324,7 +9820,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "nouveau": true,
    "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/350845-jorja-smith-in-concert-at-paris-bercy-in-may-2027"
   },
   {
@@ -10352,7 +9847,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "nouveau": true,
    "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/350158-weezer-to-perform-in-paris-for-a-one-off-date-in-2027-details-and-ticketing-launch-date"
   },
   {
@@ -10380,7 +9874,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "nouveau": true,
    "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/352690-teddybear-the-new-belgian-phenomenon-in-concert-at-the-trianon-in-paris-in-january-2027"
   },
   {
@@ -10420,7 +9913,6 @@
      "venteApprox": false
     }
    ],
-   "nouveau": true,
    "source": "https://www.defense-92.fr/musique/la-tournee-de-rush-passera-par-la-paris-la-defense-arena-en-2027-86601"
   },
   {
@@ -10448,7 +9940,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "nouveau": true,
    "source": "https://themusicuniverse.com/erykah-badu-announces-2027-imeho-european-tour/"
   },
   {
@@ -10482,7 +9973,6 @@
      "venteApprox": false
     }
    ],
-   "nouveau": true,
    "source": "https://leclaireur.fnac.com/article/cp72949-jamiroquai-en-concert-a-laccor-arena-pourquoi-il-reste-leternel-parrain-du-cool/"
   },
   {
@@ -10510,7 +10000,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "nouveau": true,
    "source": "https://www.infoconcert.com/actualites/tayc-met-ses-fans-en-joie-il-annonce-trois-concerts-a-laccor-arena-et-une-tournee-des-zenith-en-2027-22209"
   },
   {
@@ -10544,7 +10033,6 @@
      "venteApprox": false
     }
    ],
-   "nouveau": true,
    "source": "https://www.infoconcert.com/actualites/le-zenith-de-paris-complet-mosimann-jouera-ses-tracks-de-reve-a-laccor-arena-en-octobre-2027-22111"
   },
   {
@@ -10572,7 +10060,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "nouveau": true,
    "source": "https://www.jds.fr/paris/concerts/electro/john-summit-ctrl-escape-arena-tour-1787635_A"
   },
   {
@@ -10611,41 +10098,7 @@
      "venteApprox": false
     }
    ],
-   "nouveau": true,
    "source": "https://75.agendaculturel.fr/concert/noah-kahan-the-last-of-the-bugs-world-tour.html"
-  },
-  {
-   "id": "tiakola-philharmonie-lamoureux",
-   "titre": "Tiakola et l’Orchestre Lamoureux",
-   "categorie": "Concert",
-   "sousGenre": "Rap",
-   "artistes": [
-    {
-     "nom": "Tiakola",
-     "role": "interprète"
-    },
-    {
-     "nom": "Orchestre Lamoureux",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "philharmonie",
-   "salle": "",
-   "debut": "2026-11-19",
-   "fin": "2026-11-19",
-   "note": 3,
-   "calcul": "C1 N2 H2",
-   "pronostic": true,
-   "pourquoi": "Le rappeur avec un orchestre symphonique, un soir à la Philharmonie.",
-   "lien": "https://www.sortiraparis.com/scenes/concert-musique/articles/353849-tiakola-a-la-philharmonie-de-paris-un-concert-avec-l-orchestre-lamoureux",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": [],
-   "nouveau": true,
-   "source": "https://www.sortiraparis.com/scenes/concert-musique/articles/353849-tiakola-a-la-philharmonie-de-paris-un-concert-avec-l-orchestre-lamoureux",
-   "etat": "complet"
   },
   {
    "id": "mary-cassatt-l-independante",
@@ -10672,7 +10125,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "nouveau": true,
    "expo": {
     "type": "musee",
     "source": "https://www.cometoparis.com/fre/musee-orsay/expositions/mary-cassatt-lindependante-m9001938",
@@ -10714,7 +10166,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "nouveau": true,
    "expo": {
     "type": "musee",
     "source": "https://www.finestresullarte.info/fr/expositions/monet-peindre-le-temps-une-grande-exposition-a-paris-pour-le-centenaire-de-sa-mort",
@@ -10747,7 +10198,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "nouveau": true,
    "expo": {
     "type": "musee",
     "source": "https://www.mam.paris.fr/sites/default/files/documents/fr_cp_kerry_james_marshall_22.06.2026.pdf",
@@ -10793,7 +10243,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "nouveau": true,
    "expo": {
     "type": "musee",
     "source": "https://www.louvre.fr/expositions-et-evenements/expositions/louvre-photo",
@@ -10829,7 +10278,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "nouveau": true,
    "expo": {
     "type": "musee",
     "source": "https://www.cometoparis.com/fre/musee-jacquemart-andre/exposition/eternel-tintoret-m9001929",
@@ -10865,7 +10313,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "nouveau": true,
    "expo": {
     "type": "musee",
     "source": "https://www.marmottan.fr/en/expositions/histoires-de-paysages/",
@@ -10899,7 +10346,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "nouveau": true,
    "expo": {
     "type": "musee",
     "source": "https://jeudepaume.org/en/evenement/stan-douglas/",
@@ -10935,7 +10381,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "nouveau": true,
    "expo": {
     "type": "fondation",
     "source": "https://www.fondationcartier.com/en/programme/exhibition/the-harvest-season",
@@ -10968,7 +10413,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "nouveau": true,
    "expo": {
     "type": "musee",
     "source": "https://www.offi.fr/expositions-musees/mois-11-2026.html",
@@ -10996,7 +10440,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "nouveau": true,
    "expo": {
     "type": "musee",
     "source": "https://www.paris.fr/evenements/bruxelles-1900-127376",
@@ -11033,7 +10476,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "nouveau": true,
    "expo": {
     "type": "musee",
     "source": "https://75.agendaculturel.fr/exposition/girls-adolescence-mode-et-rebellion.html",
@@ -11064,7 +10506,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "nouveau": true,
    "expo": {
     "type": "musee",
     "source": "https://75.agendaculturel.fr/exposition/les-secrets-de-l-alhambra.html",
@@ -11096,7 +10537,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "nouveau": true,
    "expo": {
     "type": "musee",
     "source": "https://75.agendaculturel.fr/exposition/coree-le-royaume-des-lettres-1600-1900.html",
@@ -11144,8 +10584,7 @@
      "venteApprox": false
     }
    ],
-   "source": "https://www.sortiraparis.com/scenes/concert-musique/articles/358779-thea-en-concert-a-paris-bercy-en-avril-2028",
-   "nouveau": true
+   "source": "https://www.sortiraparis.com/scenes/concert-musique/articles/358779-thea-en-concert-a-paris-bercy-en-avril-2028"
   },
   {
    "id": "suzane-accor-arena-2028",
@@ -11178,8 +10617,7 @@
      "venteApprox": false
     }
    ],
-   "source": "https://jamapp.fr/billetterie",
-   "nouveau": true
+   "source": "https://jamapp.fr/billetterie"
   },
   {
    "id": "patrice-alhambra-2027",
@@ -11212,8 +10650,7 @@
      "venteApprox": false
     }
    ],
-   "source": "https://jamapp.fr/billetterie",
-   "nouveau": true
+   "source": "https://jamapp.fr/billetterie"
   },
   {
    "id": "djadja-dinaz-paris-la-defense-arena-2027",
@@ -11257,8 +10694,7 @@
      "venteApprox": false
     }
    ],
-   "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/358391-djadja-dinaz-in-concert-at-paris-la-defense-arena-in-april-2027",
-   "nouveau": true
+   "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/358391-djadja-dinaz-in-concert-at-paris-la-defense-arena-in-april-2027"
   },
   {
    "id": "jack-johnson-olympia-2027",
@@ -11286,7 +10722,6 @@
    "statut": "a-voir",
    "offres": [],
    "source": "https://news.pollstar.com/2026/10/19/jack-johnson-announces-european-surfilmusic-tour-dates/",
-   "nouveau": true,
    "datesTexte": "28 et 30 juin 2027",
    "relaches": [
     "2027-06-29"
@@ -11317,8 +10752,7 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "source": "https://www.olympiahall.com/agenda/art-garfunkel/",
-   "nouveau": true
+   "source": "https://www.olympiahall.com/agenda/art-garfunkel/"
   },
   {
    "id": "the-flaming-lips-olympia-2027",
@@ -11345,8 +10779,7 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "source": "https://www.olympiahall.com/agenda/the-flaming-lips/",
-   "nouveau": true
+   "source": "https://www.olympiahall.com/agenda/the-flaming-lips/"
   },
   {
    "id": "jeanne-added-olympia-2027",
@@ -11373,8 +10806,7 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "source": "https://www.olympiahall.com/agenda/jeanne-added/",
-   "nouveau": true
+   "source": "https://www.olympiahall.com/agenda/jeanne-added/"
   },
   {
    "id": "purple-disco-machine-zenith-2027",
@@ -11401,8 +10833,7 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "source": "https://le-zenith.com/shows/Purple%20Disco%20Machine-22572",
-   "nouveau": true
+   "source": "https://le-zenith.com/shows/Purple%20Disco%20Machine-22572"
   },
   {
    "id": "orelsan-accor-arena-2026",
@@ -11430,7 +10861,6 @@
    "statut": "a-voir",
    "offres": [],
    "source": "https://jamapp.fr/salle/accor-arena",
-   "nouveau": true,
    "datesTexte": "15 soirs du 9 au 28 décembre 2026"
   },
   {
@@ -11459,7 +10889,6 @@
    "statut": "a-voir",
    "offres": [],
    "source": "https://jamapp.fr/artist/Muse",
-   "nouveau": true,
    "datesTexte": "3 et 4 décembre 2026, 12, 13, 16 et 17 janvier 2027"
   },
   {
@@ -11487,8 +10916,7 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "source": "https://jamapp.fr/salle/plenitude-arena",
-   "nouveau": true
+   "source": "https://jamapp.fr/salle/plenitude-arena"
   },
   {
    "id": "gims-paris-la-defense-arena",
@@ -11515,8 +10943,7 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "source": "https://jamapp.fr/salle/plenitude-arena",
-   "nouveau": true
+   "source": "https://jamapp.fr/salle/plenitude-arena"
   },
   {
    "id": "feu-chatterton-accor-arena-2027",
@@ -11543,8 +10970,7 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "source": "https://jamapp.fr/salle/accor-arena",
-   "nouveau": true
+   "source": "https://jamapp.fr/salle/accor-arena"
   },
   {
    "id": "charli-xcx-accor-arena-2027",
@@ -11571,8 +10997,7 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "source": "https://www.livenation.fr/",
-   "nouveau": true
+   "source": "https://www.livenation.fr/"
   },
   {
    "id": "ibrahim-maalouf-paris-la-defense-arena",
@@ -11599,8 +11024,7 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "source": "https://jamapp.fr/salle/plenitude-arena",
-   "nouveau": true
+   "source": "https://jamapp.fr/salle/plenitude-arena"
   },
   {
    "id": "gracie-abrams-accor-arena-2027",
@@ -11628,7 +11052,6 @@
    "statut": "a-voir",
    "offres": [],
    "source": "https://jamapp.fr/artist/Gracie%20Abrams",
-   "nouveau": true,
    "datesTexte": "8, 9 et 12 avril 2027",
    "relaches": [
     "2027-04-10",
@@ -11660,8 +11083,7 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "source": "https://www.livenation.fr/",
-   "nouveau": true
+   "source": "https://www.livenation.fr/"
   },
   {
    "id": "celine-dion-paris-2027",
@@ -11689,7 +11111,6 @@
    "statut": "a-voir",
    "offres": [],
    "source": "https://jamapp.fr/artist/C%C3%A9line%20Dion",
-   "nouveau": true,
    "datesTexte": "dix soirs entre le 8 et le 29 mai 2027"
   },
   {
@@ -11717,8 +11138,7 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "source": "https://www.livenation.fr/",
-   "nouveau": true
+   "source": "https://www.livenation.fr/"
   },
   {
    "id": "karol-g-paris-la-defense-arena",
@@ -11745,8 +11165,7 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "source": "https://jamapp.fr/salle/plenitude-arena",
-   "nouveau": true
+   "source": "https://jamapp.fr/salle/plenitude-arena"
   },
   {
    "id": "santana-accor-arena-2027",
@@ -11773,8 +11192,7 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "source": "https://jamapp.fr/salle/accor-arena",
-   "nouveau": true
+   "source": "https://jamapp.fr/salle/accor-arena"
   },
   {
    "id": "harry-styles-together-together",
@@ -11802,7 +11220,6 @@
    "statut": "a-voir",
    "offres": [],
    "source": "https://jamapp.fr/salle/plenitude-arena",
-   "nouveau": true,
    "datesTexte": "16, 17, 23 et 24 juillet 2027",
    "relaches": [
     "2027-07-18",
@@ -11837,8 +11254,7 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "source": "https://jamapp.fr/salle/accor-arena",
-   "nouveau": true
+   "source": "https://jamapp.fr/salle/accor-arena"
   },
   {
    "id": "mc-solaar-accor-arena-2028",
@@ -11876,8 +11292,7 @@
      "venteApprox": false
     }
    ],
-   "source": "https://www.afrik.com/mc-solaar-en-tournee-en-2028-pour-ses-40-ans-de-carriere",
-   "nouveau": true
+   "source": "https://www.afrik.com/mc-solaar-en-tournee-en-2028-pour-ses-40-ans-de-carriere"
   },
   {
    "id": "camille-grand-rex-2027",
@@ -11910,8 +11325,7 @@
      "venteApprox": false
     }
    ],
-   "source": "https://www.infoconcert.com/actualites/ses-concerts-a-lolympia-complets-camille-ajoute-une-nouvelle-date-a-paris-au-grand-rex-en-novembre-2027-23243",
-   "nouveau": true
+   "source": "https://www.infoconcert.com/actualites/ses-concerts-a-lolympia-complets-camille-ajoute-une-nouvelle-date-a-paris-au-grand-rex-en-novembre-2027-23243"
   },
   {
    "id": "bonobo-salle-pleyel-2027",
@@ -11938,8 +11352,7 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/355668-bonobo-in-concert-in-paris-two-dates-in-march-2027",
-   "nouveau": true
+   "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/355668-bonobo-in-concert-in-paris-two-dates-in-march-2027"
   },
   {
    "id": "youn-sun-nah-seine-musicale-2026",
@@ -11967,7 +11380,6 @@
    "statut": "a-voir",
    "offres": [],
    "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/358370-youn-sun-nah-and-her-quartet-at-la-seine-musicale-the-pop-turn-of-lost-pieces",
-   "nouveau": true,
    "horaires": "20h30"
   },
   {
@@ -11995,7 +11407,6 @@
    "statut": "a-voir",
    "offres": [],
    "source": "https://www.jamapp.fr/billetterie",
-   "nouveau": true,
    "horaires": "19h30"
   },
   {
@@ -12023,7 +11434,6 @@
    "statut": "a-voir",
    "offres": [],
    "source": "https://www.olympiahall.com/agenda/dany-boon/",
-   "nouveau": true,
    "horaires": "20h",
    "etat": "complet"
   },
@@ -12052,7 +11462,6 @@
    "statut": "a-voir",
    "offres": [],
    "source": "https://le-zenith.com/shows/Jarry-21954",
-   "nouveau": true,
    "etat": "complet"
   },
   {
@@ -12080,7 +11489,6 @@
    "statut": "a-voir",
    "offres": [],
    "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/shows/articles/358592-jarry-s-madcap-show-at-bercy-a-show-where-your-seat-determines-how-much-you-participate",
-   "nouveau": true,
    "horaires": "20h"
   },
   {
@@ -12107,8 +11515,7 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": [],
-   "source": "https://le-zenith.com/shows/Fabrice%20%C3%89bou%C3%A9-22282",
-   "nouveau": true
+   "source": "https://le-zenith.com/shows/Fabrice%20%C3%89bou%C3%A9-22282"
   },
   {
    "id": "alex-vizorek-zenith",
@@ -12135,7 +11542,6 @@
    "statut": "a-voir",
    "offres": [],
    "source": "https://le-zenith.com/shows/Alex%20Vizorek-22025",
-   "nouveau": true,
    "horaires": "20h"
   },
   {
@@ -12163,7 +11569,6 @@
    "statut": "a-voir",
    "offres": [],
    "source": "https://www.sortiraparis.com/",
-   "nouveau": true,
    "horaires": "20h"
   },
   {
@@ -12191,7 +11596,6 @@
    "statut": "a-voir",
    "offres": [],
    "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/shows/articles/340698-david-castello-lopes-brings-delicieux-to-theatre-libre-in-paris",
-   "nouveau": true,
    "horaires": "1h15"
   },
   {
@@ -12219,7 +11623,6 @@
    "statut": "a-voir",
    "offres": [],
    "source": "https://75.agendaculturel.fr/theatre/elie-semoun-cactus.html",
-   "nouveau": true,
    "horaires": "20h"
   },
   {
@@ -12247,7 +11650,6 @@
    "statut": "a-voir",
    "offres": [],
    "source": "https://75.agendaculturel.fr/theatre/anne-roumanoff.html",
-   "nouveau": true,
    "horaires": "20h"
   },
   {
@@ -12259,7 +11661,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "id": "mary-said-what-she-said",
    "titre": "Mary Said What She Said",
    "artistes": [
@@ -12305,7 +11706,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "id": "saigon",
    "titre": "Saigon",
    "artistes": [
@@ -12342,7 +11742,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "id": "le-mariage-de-figaro-francon",
    "titre": "La Folle Journée ou Le Mariage de Figaro",
    "artistes": [
@@ -12396,7 +11795,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "id": "le-mariage-de-david-et-leila",
    "titre": "Le Mariage de David et Leïla ou le Jour de l’éclipse",
    "artistes": [
@@ -12433,7 +11831,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "id": "la-belle-et-la-bete-glass",
    "titre": "La Belle et la Bête",
    "artistes": [
@@ -12488,7 +11885,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "id": "company-chatelet",
    "titre": "Company",
    "artistes": [
@@ -12553,7 +11949,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "id": "hammer-ekman",
    "titre": "Hammer",
    "artistes": [
@@ -12594,7 +11989,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "id": "beethoven-7-sasha-waltz",
    "titre": "Beethoven 7",
    "artistes": [
@@ -12628,7 +12022,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "id": "chucho-valdes-chatelet",
    "titre": "Chucho Valdés",
    "artistes": [
@@ -12647,6 +12040,907 @@
    "pourquoi": "Le maître du jazz afro-cubain avec son Royal Quartet et des invités.",
    "lien": "https://www.chatelet.com/programmation/26-27/chucho-valdes/",
    "source": "https://www.chatelet.com/programmation/26-27/chucho-valdes/"
+  },
+  {
+   "sousGenre": "Jazz",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [
+    {
+     "type": "Vente générale",
+     "vente": "2026-11-30T10:00",
+     "venteApprox": false
+    }
+   ],
+   "billetterie": "https://www.ticketmaster.fr/fr/manifestation/diana-krall-billet/idmanif/679739/idseance/4464424",
+   "nouveau": true,
+   "pronostic": true,
+   "id": "diana-krall-olympia-2027",
+   "titre": "Diana Krall",
+   "categorie": "Concert",
+   "artistes": [
+    {
+     "nom": "Diana Krall",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "olympia",
+   "debut": "2027-10-15",
+   "fin": "2027-10-16",
+   "horaires": "20h",
+   "note": 3,
+   "calcul": "C1 N3 H1",
+   "pourquoi": "Deux soirs à l’Olympia pour la pianiste et chanteuse de jazz canadienne.",
+   "lien": "https://www.olympiahall.com/agenda/diana-krall/",
+   "source": "https://www.jamapp.fr/billetterie"
+  },
+  {
+   "sousGenre": "Pop",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [
+    {
+     "type": "Prévente",
+     "vente": "2026-12-01T10:00",
+     "venteApprox": false
+    },
+    {
+     "type": "Vente générale",
+     "vente": "2026-12-04T10:00",
+     "venteApprox": true
+    }
+   ],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "mika-live-in-cartoon-motion-2027",
+   "titre": "Mika – Live in Cartoon Motion",
+   "categorie": "Concert",
+   "artistes": [
+    {
+     "nom": "Mika",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "accor-arena",
+   "debut": "2027-10-14",
+   "fin": "2027-10-15",
+   "note": 3,
+   "calcul": "C1 N2 H1 +Chef-d’œuvre",
+   "pourquoi": "Mika rejoue à l’Accor Arena son premier album, Life in Cartoon Motion, vingt ans après sa sortie.",
+   "lien": "https://www.ticketmaster.fr/fr/manifestation/mika-billet/idmanif/679685/idseance/4464345",
+   "source": "https://www.jamapp.fr/billetterie"
+  },
+  {
+   "sousGenre": "Chanson",
+   "salle": "Grande Seine",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "veronique-sanson-seine-musicale-2026",
+   "titre": "Véronique Sanson",
+   "categorie": "Concert",
+   "artistes": [
+    {
+     "nom": "Véronique Sanson",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "seine-musicale",
+   "debut": "2026-12-16",
+   "fin": "2026-12-17",
+   "note": 2,
+   "calcul": "C1 N3 H0",
+   "pourquoi": "Deux soirs à La Seine Musicale.",
+   "lien": "https://www.ticketmaster.fr/fr/manifestation/veronique-sanson-billet/idmanif/655764/idtier/18864121",
+   "source": "https://www.jamapp.fr/salle/la-seine-musicale-grande-seine"
+  },
+  {
+   "sousGenre": "Chanson",
+   "salle": "Grande Seine",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [
+    {
+     "type": "Vente générale",
+     "vente": "2026-12-04T11:00",
+     "venteApprox": false
+    }
+   ],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "veronique-sanson-seine-musicale-2027",
+   "titre": "Véronique Sanson",
+   "categorie": "Concert",
+   "artistes": [
+    {
+     "nom": "Véronique Sanson",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "seine-musicale",
+   "debut": "2027-11-09",
+   "fin": "2027-11-10",
+   "horaires": "20h",
+   "note": 2,
+   "calcul": "C1 N3 H0",
+   "pourquoi": "Deux nouvelles dates annoncées à La Seine Musicale pour l’automne 2027.",
+   "lien": "https://www.ticketmaster.fr/fr/manifestation/veronique-sanson-billet/idmanif/680074/idseance/4465554",
+   "source": "https://www.jamapp.fr/salle/la-seine-musicale-grande-seine"
+  },
+  {
+   "sousGenre": "Folk-rock",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": false,
+   "id": "phoebe-bridgers-adidas-arena",
+   "titre": "Phoebe Bridgers",
+   "categorie": "Concert",
+   "artistes": [
+    {
+     "nom": "Phoebe Bridgers",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "adidas-arena",
+   "debut": "2026-12-04",
+   "fin": "2026-12-04",
+   "note": 3,
+   "calcul": "C2 N2 H1",
+   "pourquoi": "Seule date française de la tournée européenne de la songwriter américaine.",
+   "lien": "https://www.ticketmaster.fr/fr/manifestation/resultat?ipSearch=Phoebe%20Bridgers",
+   "source": "https://www.jamapp.fr/salle/adidas-arena"
+  },
+  {
+   "sousGenre": "Jazz",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": false,
+   "id": "ezra-collective-zenith",
+   "titre": "Ezra Collective",
+   "categorie": "Concert",
+   "artistes": [
+    {
+     "nom": "Ezra Collective",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "zenith-paris",
+   "debut": "2027-02-24",
+   "fin": "2027-02-24",
+   "horaires": "20h",
+   "note": 3,
+   "calcul": "C2 N2 H1",
+   "pourquoi": "Le collectif londonien, Mercury Prize 2023, passe au Zénith.",
+   "lien": "https://www.ticketmaster.fr/fr/manifestation/ezra-collective-billet/idmanif/665719/idtier/18864121",
+   "source": "https://www.jamapp.fr/salle/zenith-paris-la-villette"
+  },
+  {
+   "sousGenre": "Pop-rock",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": false,
+   "id": "hayley-williams-zenith",
+   "titre": "Hayley Williams",
+   "categorie": "Concert",
+   "artistes": [
+    {
+     "nom": "Hayley Williams",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "zenith-paris",
+   "debut": "2027-06-16",
+   "fin": "2027-06-16",
+   "note": 3,
+   "calcul": "C2 N2 H1",
+   "pourquoi": "Seule date française de la chanteuse de Paramore en solo.",
+   "lien": "https://www.ticketmaster.fr/fr/manifestation/hayley-williams-billet/idmanif/671072/idseance/4402111",
+   "source": "https://www.jamapp.fr/salle/zenith-paris-la-villette"
+  },
+  {
+   "sousGenre": "Rock",
+   "salle": "Grande Seine",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "morrissey-seine-musicale",
+   "titre": "Morrissey",
+   "categorie": "Concert",
+   "artistes": [
+    {
+     "nom": "Morrissey",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "seine-musicale",
+   "debut": "2026-12-03",
+   "fin": "2026-12-03",
+   "note": 2,
+   "calcul": "C0 N3 H1",
+   "pourquoi": "Seule date française de l’ancien chanteur des Smiths.",
+   "lien": "https://www.ticketmaster.fr/fr/manifestation/resultat?ipSearch=Morrissey",
+   "source": "https://www.jamapp.fr/salle/la-seine-musicale-grande-seine"
+  },
+  {
+   "sousGenre": "Pop",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "sebastien-tellier-pleyel",
+   "titre": "Sébastien Tellier",
+   "categorie": "Concert",
+   "artistes": [
+    {
+     "nom": "Sébastien Tellier",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "salle-pleyel",
+   "debut": "2026-12-15",
+   "fin": "2026-12-16",
+   "note": 2,
+   "calcul": "C1 N2 H1",
+   "pourquoi": "Deux soirs à la Salle Pleyel.",
+   "lien": "https://www.ticketmaster.fr/fr/manifestation/resultat?ipSearch=Sebastien%20Tellier",
+   "source": "https://www.jamapp.fr/salle/salle-pleyel"
+  },
+  {
+   "sousGenre": "Pop",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "take-that-zenith-2027",
+   "titre": "Take That",
+   "categorie": "Concert",
+   "artistes": [
+    {
+     "nom": "Take That",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "zenith-paris",
+   "debut": "2027-07-06",
+   "fin": "2027-07-06",
+   "note": 2,
+   "calcul": "C0 N3 H1",
+   "pourquoi": "Seule date française, dans une salle plus petite que leurs habituels stades.",
+   "lien": "https://www.ticketmaster.fr/fr/manifestation/resultat?ipSearch=Take%20That",
+   "source": "https://www.jamapp.fr/salle/zenith-paris-la-villette"
+  },
+  {
+   "sousGenre": "Rock",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [
+    {
+     "type": "Vente générale",
+     "vente": "2026-11-30T11:00",
+     "venteApprox": false
+    }
+   ],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "pleymo-zenith-2027",
+   "titre": "Pleymo",
+   "categorie": "Concert",
+   "artistes": [
+    {
+     "nom": "Pleymo",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "zenith-paris",
+   "debut": "2027-12-04",
+   "fin": "2027-12-04",
+   "horaires": "19h30",
+   "note": 2,
+   "calcul": "C0 N1 H2",
+   "pourquoi": "Retour sur scène du groupe de néo-métal français, au Zénith.",
+   "lien": "https://www.ticketmaster.fr/fr/manifestation/pleymo-billet/idmanif/679635/idseance/4464253",
+   "source": "https://www.jamapp.fr/billetterie"
+  },
+  {
+   "sousGenre": "Pop alternative",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [
+    {
+     "type": "Prévente",
+     "vente": "2026-12-02T10:00",
+     "venteApprox": false
+    },
+    {
+     "type": "Vente générale",
+     "vente": "2026-12-04T10:00",
+     "venteApprox": true
+    }
+   ],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "chase-atlantic-accor-arena",
+   "titre": "Chase Atlantic – Don’t Look Down Tour",
+   "categorie": "Concert",
+   "artistes": [
+    {
+     "nom": "Chase Atlantic",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "accor-arena",
+   "debut": "2027-05-03",
+   "fin": "2027-05-03",
+   "horaires": "20h",
+   "note": 2,
+   "calcul": "C0 N2 H1",
+   "pourquoi": "Le groupe australien passe à l’Accor Arena.",
+   "lien": "https://www.ticketmaster.fr/fr/manifestation/resultat?ipSearch=Chase%20Atlantic",
+   "source": "https://www.jamapp.fr/billetterie"
+  },
+  {
+   "sousGenre": "Rock",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "king-gizzard-zenith-2027",
+   "titre": "King Gizzard & The Lizard Wizard",
+   "categorie": "Concert",
+   "artistes": [
+    {
+     "nom": "King Gizzard & The Lizard Wizard",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "zenith-paris",
+   "debut": "2027-06-18",
+   "fin": "2027-06-18",
+   "horaires": "20h",
+   "note": 2,
+   "calcul": "C1 N2 H1",
+   "pourquoi": "Le groupe australien au Zénith.",
+   "lien": "https://www.ticketmaster.fr/fr/manifestation/resultat?ipSearch=King%20Gizzard",
+   "source": "https://www.jamapp.fr/salle/zenith-paris-la-villette"
+  },
+  {
+   "sousGenre": "Chansons napolitaines",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "roberto-alagna-partenopeo",
+   "titre": "Roberto Alagna – Partenopeo",
+   "categorie": "Récital",
+   "artistes": [
+    {
+     "nom": "Roberto Alagna",
+     "role": "interprète"
+    },
+    {
+     "nom": "Morgane Fauchois",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "salle-gaveau",
+   "debut": "2027-03-21",
+   "fin": "2027-03-21",
+   "horaires": "20h30",
+   "note": 2,
+   "calcul": "C1 N3 H0",
+   "pourquoi": "Récital de mélodies et chansons napolitaines, avec la pianiste Morgane Fauchois.",
+   "lien": "https://www.fnacspectacles.com/en/event/roberto-alagna-partenopeo-salle-gaveau-paris-08-21710764/",
+   "source": "https://www.offi.fr/concerts/salle-gaveau-3136/roberto-alagna-partenopeo-3249898.html"
+  },
+  {
+   "sousGenre": "Musiques actuelles",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "we-love-green-2027",
+   "titre": "We Love Green 2027",
+   "categorie": "Festival",
+   "artistes": [
+    {
+     "nom": "Angèle",
+     "role": "interprète"
+    },
+    {
+     "nom": "Fontaines D.C.",
+     "role": "interprète"
+    },
+    {
+     "nom": "Lola Young",
+     "role": "interprète"
+    },
+    {
+     "nom": "Angine de Poitrine",
+     "role": "interprète"
+    },
+    {
+     "nom": "Adèle Castillon",
+     "role": "interprète"
+    },
+    {
+     "nom": "Amélie Lens",
+     "role": "interprète"
+    },
+    {
+     "nom": "Boy Harsher",
+     "role": "interprète"
+    },
+    {
+     "nom": "Wallows",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "we-love-green",
+   "debut": "2027-06-04",
+   "fin": "2027-06-06",
+   "datesTexte": "4, 5 et 6 juin 2027 ; programme du dimanche à venir",
+   "note": 2,
+   "calcul": "C1 N2 H1",
+   "pourquoi": "Premiers noms de la 16e édition : Angèle le vendredi, Fontaines D.C. le samedi.",
+   "lien": "https://www.welovegreen.fr/",
+   "source": "https://www.timeout.fr/paris/actualites/we-love-green-2027-premiers-noms-101926"
+  },
+  {
+   "sousGenre": "Série de concerts en plein air",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "off-track-2027",
+   "titre": "Off Track 2027",
+   "categorie": "Festival",
+   "artistes": [
+    {
+     "nom": "The Strokes",
+     "role": "interprète"
+    },
+    {
+     "nom": "Rema",
+     "role": "interprète"
+    },
+    {
+     "nom": "Triangle des Bermudes",
+     "role": "interprète"
+    },
+    {
+     "nom": "Noah Kahan",
+     "role": "interprète"
+    },
+    {
+     "nom": "Alex Warren",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "hippodrome-longchamp",
+   "debut": "2027-07-09",
+   "fin": "2027-07-15",
+   "relaches": [
+    "2027-07-11",
+    "2027-07-12",
+    "2027-07-14"
+   ],
+   "datesTexte": "9, 10, 13 et 15 juil. 2027 annoncés ; série prévue jusqu’au 20 juil.",
+   "note": 3,
+   "calcul": "C1 N3 H2",
+   "pourquoi": "Nouvelle série de concerts à ParisLongchamp, une tête d’affiche par soir ; retour des Strokes à Paris le 15 juillet.",
+   "lien": "https://offtrack.events/programmation/",
+   "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/356466-off-track-2027-the-strokes-join-the-lineup-and-announce-a-concert-at-hippodrome-parislongchamp"
+  },
+  {
+   "sousGenre": "Créations et hommages",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "hyper-weekend-festival-2027",
+   "titre": "Hyper Weekend Festival 2027",
+   "categorie": "Festival",
+   "artistes": [
+    {
+     "nom": "Pomme",
+     "role": "interprète"
+    },
+    {
+     "nom": "Syd Matters",
+     "role": "interprète"
+    },
+    {
+     "nom": "Clara Ysé",
+     "role": "interprète"
+    },
+    {
+     "nom": "Ben Mazué",
+     "role": "interprète"
+    },
+    {
+     "nom": "Alma Rechtman",
+     "role": "interprète"
+    },
+    {
+     "nom": "Noor",
+     "role": "interprète"
+    },
+    {
+     "nom": "Youssef Swatt’s",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "maison-de-la-radio",
+   "debut": "2027-01-22",
+   "fin": "2027-01-24",
+   "note": 2,
+   "calcul": "C1 N1 H1",
+   "pourquoi": "Trois jours de créations imaginées pour le festival de Radio France, dont Ben Mazué autour de Jean-Jacques Goldman.",
+   "lien": "https://www.maisondelaradioetdelamusique.fr/lhyper-weekend-festival-de-radio-france-2027",
+   "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/265366-hyper-weekend-festival-2027-in-paris-pomme-syd-matters-and-more-of-the-lineup"
+  },
+  {
+   "sousGenre": "One-woman-show",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "valerie-lemercier-olympia-2026",
+   "titre": "Valérie Lemercier",
+   "categorie": "Humour",
+   "artistes": [
+    {
+     "nom": "Valérie Lemercier",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "olympia",
+   "debut": "2026-12-22",
+   "fin": "2027-01-06",
+   "relaches": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-28",
+    "2027-01-01",
+    "2027-01-04"
+   ],
+   "datesTexte": "22 déc. 2026 – 6 janv. 2027",
+   "note": 3,
+   "calcul": "C1 N3 H1",
+   "pourquoi": "Onze soirs à l’Olympia pour les fêtes.",
+   "lien": "https://www.olympiahall.com/agenda/valerie-lemercier/",
+   "source": "https://www.jamapp.fr/salle/l-olympia"
+  },
+  {
+   "sousGenre": "",
+   "salle": "Nef sud",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "gla55-de-keersmaeker",
+   "titre": "GLA55",
+   "categorie": "Danse",
+   "artistes": [
+    {
+     "nom": "Anne Teresa De Keersmaeker",
+     "role": "chorégraphie"
+    },
+    {
+     "nom": "Philip Glass",
+     "role": "compositeur"
+    },
+    {
+     "nom": "Rosas",
+     "role": "compagnie"
+    },
+    {
+     "nom": "Ictus",
+     "role": "compagnie"
+    },
+    {
+     "nom": "Bl!ndman",
+     "role": "compagnie"
+    }
+   ],
+   "lieuId": "grande-halle-villette",
+   "debut": "2026-12-11",
+   "fin": "2026-12-16",
+   "relaches": [
+    "2026-12-14"
+   ],
+   "note": 3,
+   "calcul": "C1 N3 H1",
+   "pourquoi": "Création d’Anne Teresa De Keersmaeker sur les premières œuvres de Philip Glass, jouées en direct, avec le Festival d’Automne.",
+   "lien": "https://www.lavillette.com/manifestations/anne-teresa-de-keersmaeker-rosas-philip-glass-ictus-blndman-26-27/",
+   "source": "https://www.lavillette.com/manifestations/anne-teresa-de-keersmaeker-rosas-philip-glass-ictus-blndman-26-27/"
+  },
+  {
+   "sousGenre": "",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": false,
+   "id": "brel-de-keersmaeker-suresnes",
+   "titre": "Brel",
+   "categorie": "Danse",
+   "artistes": [
+    {
+     "nom": "Anne Teresa De Keersmaeker",
+     "role": "chorégraphie"
+    },
+    {
+     "nom": "Solal Mariotte",
+     "role": "chorégraphie"
+    },
+    {
+     "nom": "Rosas",
+     "role": "compagnie"
+    }
+   ],
+   "lieuId": "theatre-de-suresnes",
+   "debut": "2027-03-20",
+   "fin": "2027-03-21",
+   "horaires": "1h30",
+   "note": 3,
+   "calcul": "C2 N3 H0",
+   "pourquoi": "Le duo sur les chansons de Jacques Brel, créé à Avignon en 2025, à Suresnes.",
+   "lien": "https://www.rosas.be/en/productions/1042-brel",
+   "source": "https://www.offi.fr/theatre/theatre-de-suresnes-jean-vilar-4024/anne-teresa-de-keersmaeker-brel-105134.html"
+  },
+  {
+   "sousGenre": "Art moderne",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": false,
+   "id": "kurt-schwitters-le-chaos-monde",
+   "titre": "Kurt Schwitters. Le chaos-monde. 1918-1948",
+   "categorie": "Exposition",
+   "artistes": [
+    {
+     "nom": "Kurt Schwitters",
+     "role": "artiste"
+    }
+   ],
+   "lieuId": "musee-picasso",
+   "debut": "2026-10-06",
+   "fin": "2027-02-07",
+   "relaches": [
+    "lun"
+   ],
+   "note": 3,
+   "calcul": "C2 N2 H1",
+   "pourquoi": "Première grande rétrospective en France depuis trente ans, plus de 300 œuvres, avec le MoMA.",
+   "lien": "https://www.museepicassoparis.fr/fr/agenda/kurt-schwitters-le-chaos-monde-1918-1948/",
+   "expo": {
+    "type": "musee",
+    "nocturnes": [],
+    "gratuit": false,
+    "jeunes": "gratuit-ue-18-25",
+    "creneau": false,
+    "source": "https://www.museepicassoparis.fr/fr/agenda/kurt-schwitters-le-chaos-monde-1918-1948/",
+    "ajouteLe": "2026-11-29"
+   },
+   "source": "https://www.museepicassoparis.fr/fr/agenda/kurt-schwitters-le-chaos-monde-1918-1948/"
+  },
+  {
+   "sousGenre": "Peinture",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": false,
+   "id": "gustave-fayet-flv",
+   "titre": "Gustave Fayet. Collectionneur – Créateur",
+   "categorie": "Exposition",
+   "artistes": [
+    {
+     "nom": "Gustave Fayet",
+     "role": "artiste"
+    },
+    {
+     "nom": "Vincent van Gogh",
+     "role": "artiste"
+    },
+    {
+     "nom": "Paul Gauguin",
+     "role": "artiste"
+    },
+    {
+     "nom": "Odilon Redon",
+     "role": "artiste"
+    }
+   ],
+   "lieuId": "fondation-louis-vuitton",
+   "debut": "2026-10-09",
+   "fin": "2027-03-08",
+   "relaches": [
+    "mar"
+   ],
+   "note": 3,
+   "calcul": "C1 N2 H2",
+   "pourquoi": "Toute la Fondation pour le collectionneur de Van Gogh, Gauguin et Redon, et son œuvre de créateur.",
+   "lien": "https://www.lvmh.com/fr/les-actualites-lvmh/la-fondation-louis-vuitton-consacre-une-exposition-inedite-a-gustave-fayet",
+   "expo": {
+    "type": "fondation",
+    "nocturnes": [],
+    "gratuit": false,
+    "jeunes": "reduit",
+    "creneau": false,
+    "source": "https://www.offi.fr/expositions-musees/fondation-louis-vuitton-6084/gustave-fayet-collectionneur-createur-106822.html",
+    "ajouteLe": "2026-11-29"
+   },
+   "source": "https://www.lvmh.com/fr/les-actualites-lvmh/la-fondation-louis-vuitton-consacre-une-exposition-inedite-a-gustave-fayet"
+  },
+  {
+   "sousGenre": "Photographie",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "mika-ninagawa-grand-palais",
+   "titre": "Mika Ninagawa with EiM. Alive with Shadows",
+   "categorie": "Exposition",
+   "artistes": [
+    {
+     "nom": "Mika Ninagawa",
+     "role": "artiste"
+    },
+    {
+     "nom": "Lena Fritsch",
+     "role": "commissaire"
+    }
+   ],
+   "lieuId": "grand-palais",
+   "debut": "2026-12-16",
+   "fin": "2027-03-21",
+   "relaches": [
+    "lun"
+   ],
+   "note": 2,
+   "calcul": "C1 N1 H1",
+   "pourquoi": "Première présentation européenne de la photographe et cinéaste japonaise.",
+   "lien": "https://www.grandpalais.fr/fr/programme/mika-ninagawa-eim-alive-shadows",
+   "expo": {
+    "type": "musee",
+    "nocturnes": [
+     "ven"
+    ],
+    "gratuit": false,
+    "jeunes": null,
+    "creneau": false,
+    "source": "https://www.grandpalais.fr/fr/programme/mika-ninagawa-eim-alive-shadows",
+    "ajouteLe": "2026-11-29",
+    "tarif": "15 €"
+   },
+   "source": "https://www.grandpalais.fr/fr/programme/mika-ninagawa-eim-alive-shadows"
+  },
+  {
+   "sousGenre": "Mode",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "le-monde-de-viktor-rolf",
+   "titre": "Le monde de Viktor&Rolf. 30 ans de haute couture",
+   "categorie": "Exposition",
+   "artistes": [
+    {
+     "nom": "Viktor&Rolf",
+     "role": "artiste"
+    }
+   ],
+   "lieuId": "mad-paris",
+   "debut": "2027-01-28",
+   "fin": "2027-07-04",
+   "relaches": [
+    "lun"
+   ],
+   "note": 2,
+   "calcul": "C1 N2 H1",
+   "pourquoi": "Rétrospective d’une centaine de pièces de haute couture du duo néerlandais, venue de la Kunsthalle de Munich.",
+   "lien": "https://madparis.fr/Le-monde-de-Viktor-Rolf-30-ans-de-haute-couture",
+   "expo": {
+    "type": "musee",
+    "nocturnes": [],
+    "gratuit": false,
+    "jeunes": "reduit",
+    "creneau": false,
+    "source": "https://madparis.fr/Le-monde-de-Viktor-Rolf-30-ans-de-haute-couture",
+    "ajouteLe": "2026-11-29"
+   },
+   "source": "https://madparis.fr/Le-monde-de-Viktor-Rolf-30-ans-de-haute-couture"
   }
  ]
 }

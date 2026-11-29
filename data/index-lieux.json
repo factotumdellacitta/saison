@@ -4,6 +4,7 @@
    "angele-instinct-tour-2027",
    "charli-xcx-accor-arena-2027",
    "charlotte-cardin-accor-arena-2027",
+   "chase-atlantic-accor-arena",
    "eddy-de-pretto-accor-arena-2027",
    "fall-out-boy-2027",
    "feu-chatterton-accor-arena-2027",
@@ -14,6 +15,7 @@
    "jorja-smith-accor-arena-2027",
    "les-folies-de-jarry",
    "mc-solaar-accor-arena-2028",
+   "mika-live-in-cartoon-motion-2027",
    "mosimann-dream-tour-finale",
    "orelsan-accor-arena-2026",
    "pomme-accor-arena-2027",
@@ -32,7 +34,9 @@
   ]
  },
  "adidas-arena": {
-  "sorties": []
+  "sorties": [
+   "phoebe-bridgers-adidas-arena"
+  ]
  },
  "alhambra": {
   "sorties": [
@@ -135,7 +139,6 @@
    "muette",
    "rave-l-age-d-or",
    "thrice",
-   "un-coin-de-paradis",
    "un-peu-pour-mon-cur",
    "vertige-manhattan-transfer",
    "vu-rosas-danst-rosas"
@@ -259,7 +262,8 @@
  },
  "fondation-louis-vuitton": {
   "sorties": [
-   "gustave-fayet-collectionneur-createur"
+   "gustave-fayet-collectionneur-createur",
+   "gustave-fayet-flv"
   ]
  },
  "grand-palais": {
@@ -267,7 +271,8 @@
    "cezanne-et-nous",
    "etienne-daho-grand-palais-2027",
    "girls-grand-palais",
-   "ludovico-einaudi-grand-palais-2027"
+   "ludovico-einaudi-grand-palais-2027",
+   "mika-ninagawa-grand-palais"
   ]
  },
  "grand-rex": {
@@ -278,6 +283,7 @@
  },
  "grande-halle-villette": {
   "sorties": [
+   "gla55-de-keersmaeker",
    "tartuffe-van-hove",
    "vu-le-dragon"
   ]
@@ -290,7 +296,8 @@
  },
  "hippodrome-longchamp": {
   "sorties": [
-   "noah-kahan-off-track-2027"
+   "noah-kahan-off-track-2027",
+   "off-track-2027"
   ]
  },
  "institut-du-monde-arabe": {
@@ -360,7 +367,6 @@
  "les-gemeaux": {
   "sorties": [
    "chiens",
-   "hernani",
    "la-religieuse",
    "le-canard-sauvage",
    "le-petit-cirque",
@@ -385,9 +391,19 @@
    "beethoven-7-sasha-waltz"
   ]
  },
+ "mad-paris": {
+  "sorties": [
+   "le-monde-de-viktor-rolf"
+  ]
+ },
  "magazzini-generali": {
   "sorties": [
    "vu-diplo-magazzini-generali-2024"
+  ]
+ },
+ "maison-de-la-radio": {
+  "sorties": [
+   "hyper-weekend-festival-2027"
   ]
  },
  "mam-paris": {
@@ -433,6 +449,11 @@
    "mary-cassatt-l-independante"
   ]
  },
+ "musee-picasso": {
+  "sorties": [
+   "kurt-schwitters-le-chaos-monde"
+  ]
+ },
  "nanterre-amandiers": {
   "sorties": [
    "ceci-n-est-pas-nous",
@@ -469,11 +490,13 @@
   "sorties": [
    "art-garfunkel-olympia-2027",
    "dany-boon-clown-n-est-pas-un-metier",
+   "diana-krall-olympia-2027",
    "esdeekid",
    "jack-johnson-olympia-2027",
    "jeanne-added-olympia-2027",
    "pomme-olympia-2027",
-   "the-flaming-lips-olympia-2027"
+   "the-flaming-lips-olympia-2027",
+   "valerie-lemercier-olympia-2026"
   ]
  },
  "opera-bastille": {
@@ -482,7 +505,6 @@
    "idomeneo",
    "joyaux",
    "l-elixir-d-amour",
-   "la-walkyrie",
    "lady-macbeth-de-mzensk",
    "le-trouvere",
    "raymonda",
@@ -499,9 +521,7 @@
   ]
  },
  "opera-de-paris": {
-  "sorties": [
-   "repetitions-publiques-danse"
-  ]
+  "sorties": []
  },
  "palais-garnier": {
   "sorties": [
@@ -567,7 +587,6 @@
    "ode-a-la-joie-pichon",
    "passion-selon-saint-matthieu-rattle",
    "siegfried-zurich",
-   "tiakola-philharmonie-lamoureux",
    "trifonov-berliner-barock-solisten",
    "trifonov-recital-2027",
    "war-requiem-alsop"
@@ -603,19 +622,20 @@
    "delay-the-sadness",
    "diskoteekki",
    "ellen-babic",
-   "merci-de-votre-collaboration",
    "mon-vrai-nom-est-elisabeth",
    "oum"
   ]
  },
  "salle-gaveau": {
   "sorties": [
+   "roberto-alagna-partenopeo",
    "vu-gala-talents-du-coeur-gaveau-2026"
   ]
  },
  "salle-pleyel": {
   "sorties": [
    "bonobo-salle-pleyel-2027",
+   "sebastien-tellier-pleyel",
    "vu-patrick-timsit-on-ne-peut-pas-rire-de-tout"
   ]
  },
@@ -627,6 +647,9 @@
  "seine-musicale": {
   "sorties": [
    "jean-michel-jarre-oxygene-2027",
+   "morrissey-seine-musicale",
+   "veronique-sanson-seine-musicale-2026",
+   "veronique-sanson-seine-musicale-2027",
    "vu-bejart-et-nous-loiseau-de-feu-bolero",
    "vu-west-side-story-seine-musicale",
    "youn-sun-nah-seine-musicale-2026"
@@ -660,7 +683,6 @@
  "t2g": {
   "sorties": [
    "et-jamais-nous-ne-serons-separes",
-   "histoire-du-soldat",
    "la-tour-de-constance",
    "nocturne-parade",
    "race-d-ep"
@@ -678,7 +700,6 @@
    "histoire-du-soldat-tce",
    "l-orfeo",
    "la-griselda",
-   "la-rondine",
    "le-barbier-de-seville",
    "le-carnaval-baroque",
    "le-chateau-de-barbe-bleue",
@@ -722,14 +743,10 @@
   ]
  },
  "theatre-cite-internationale": {
-  "sorties": [
-   "ganesh-versus-the-third-reich"
-  ]
+  "sorties": []
  },
  "theatre-de-l-atelier": {
-  "sorties": [
-   "4-48-psychose"
-  ]
+  "sorties": []
  },
  "theatre-de-la-bastille": {
   "sorties": [
@@ -761,8 +778,6 @@
    "aria-da-capo",
    "deux-trois-choses-qu-elle-nous-dit-d-elle",
    "dipe-antigone",
-   "focus-ben-duke",
-   "j-ai-une-theorie",
    "le-cercle-de-craie-caucasien",
    "mary-said-what-she-said",
    "noh-climax",
@@ -775,6 +790,11 @@
  "theatre-de-paris": {
   "sorties": [
    "ubu-roi"
+  ]
+ },
+ "theatre-de-suresnes": {
+  "sorties": [
+   "brel-de-keersmaeker-suresnes"
   ]
  },
  "theatre-du-gymnase": {
@@ -842,7 +862,8 @@
    "vu-we-love-green-2022",
    "vu-we-love-green-2023-dimanche",
    "vu-we-love-green-2023-samedi",
-   "vu-we-love-green-2023-vendredi"
+   "vu-we-love-green-2023-vendredi",
+   "we-love-green-2027"
   ]
  },
  "yoyo-palais-de-tokyo": {
@@ -854,12 +875,16 @@
   "sorties": [
    "alex-vizorek-zenith",
    "erykah-badu-zenith-2027",
+   "ezra-collective-zenith",
    "fabrice-eboue-solitudes",
+   "hayley-williams-zenith",
    "jarry-bonhomme-zenith",
    "john-summit-zenith-2027",
-   "miki-zenith-2026",
+   "king-gizzard-zenith-2027",
    "nono",
+   "pleymo-zenith-2027",
    "purple-disco-machine-zenith-2027",
+   "take-that-zenith-2027",
    "thea-zenith-2027",
    "vu-central-cee-zenith-2022",
    "vu-theodora-zenith-2026",

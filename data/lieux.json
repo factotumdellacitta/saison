@@ -1037,5 +1037,45 @@
   "billetterie": null,
   "tarifJeune": "",
   "adresse": "10 rue Pierre-Fontaine, 75009 Paris"
+ },
+ "maison-de-la-radio": {
+  "nom": "Maison de la Radio et de la Musique",
+  "ville": "Paris",
+  "zone": "Paris",
+  "statut": "Public",
+  "site": "https://www.maisondelaradioetdelamusique.fr",
+  "billetterie": null,
+  "tarifJeune": "",
+  "adresse": "116 avenue du Président-Kennedy, 75016 Paris"
+ },
+ "musee-picasso": {
+  "nom": "Musée national Picasso-Paris",
+  "ville": "Paris",
+  "zone": "Paris",
+  "statut": "Public",
+  "site": "https://www.museepicassoparis.fr",
+  "billetterie": null,
+  "tarifJeune": "",
+  "adresse": "5 rue de Thorigny, 75003 Paris"
+ },
+ "mad-paris": {
+  "nom": "Musée des Arts décoratifs",
+  "ville": "Paris",
+  "zone": "Paris",
+  "statut": "Privé",
+  "site": "https://madparis.fr",
+  "billetterie": null,
+  "tarifJeune": "",
+  "adresse": "107 rue de Rivoli, 75001 Paris"
+ },
+ "theatre-de-suresnes": {
+  "nom": "Théâtre de Suresnes Jean Vilar",
+  "ville": "Suresnes",
+  "zone": "Petite couronne",
+  "statut": "Public",
+  "site": "https://www.theatre-suresnes.fr",
+  "billetterie": null,
+  "tarifJeune": "",
+  "adresse": "16 place Stalingrad, 92150 Suresnes"
  }
 }
