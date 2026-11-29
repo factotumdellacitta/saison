@@ -17,8 +17,13 @@
      "lignes": [
       {
        "id": "off-track-2027",
-       "titre": "Off Track 2027",
-       "texte": "Note 3 · ParisLongchamp, 9 – 15 juil."
+       "titre": "Off Track 2027 – jeudi",
+       "texte": "Note 3 · The Strokes, ParisLongchamp, 15 juil."
+      },
+      {
+       "id": "off-track-2027-vendredi",
+       "titre": "Off Track 2027 – vendredi",
+       "texte": "Note 2 · Rema, Triangle des Bermudes, 9 juil."
       },
       {
        "id": "diana-krall-olympia-2027",
@@ -86,14 +91,29 @@
        "texte": "Note 3 · Zénith, 16 juin"
       },
       {
+       "id": "we-love-green-2027-samedi",
+       "titre": "We Love Green 2027 – samedi",
+       "texte": "Note 3 · Fontaines D.C., 5 juin"
+      },
+      {
        "id": "we-love-green-2027",
-       "titre": "We Love Green 2027",
-       "texte": "Note 2 · bois de Vincennes, 4 – 6 juin"
+       "titre": "We Love Green 2027 – vendredi",
+       "texte": "Note 2 · Angèle, 4 juin"
       },
       {
        "id": "hyper-weekend-festival-2027",
-       "titre": "Hyper Weekend Festival 2027",
-       "texte": "Note 2 · Maison de la Radio, 22 – 24 janv."
+       "titre": "Hyper Weekend Festival 2027 – vendredi",
+       "texte": "Note 2 · Ben Mazué, Syd Matters, 22 janv."
+      },
+      {
+       "id": "hyper-weekend-festival-2027-samedi",
+       "titre": "Hyper Weekend Festival 2027 – samedi",
+       "texte": "Note 2 · Clara Ysé, 23 janv."
+      },
+      {
+       "id": "hyper-weekend-festival-2027-dimanche",
+       "titre": "Hyper Weekend Festival 2027 – dimanche",
+       "texte": "Note 2 · Pomme, 24 janv."
       },
       {
        "id": "morrissey-seine-musicale",
@@ -165,7 +185,7 @@
     {
      "titre": "Annonces à suivre",
      "texte": [
-      "Rock en Seine n’aura pas lieu en 2027 en raison de travaux aux abords du domaine de Saint-Cloud ; le festival annonce son retour en 2028 (source : Sortir à Paris). Solidays et Lollapalooza Paris n’ont pas encore confirmé d’édition 2027. Off Track doit compléter sa programmation jusqu’au 20 juillet."
+      "Rock en Seine n’aura pas lieu en 2027 en raison de travaux aux abords du domaine de Saint-Cloud ; le festival annonce son retour en 2028 (source : Sortir à Paris). Solidays et Lollapalooza Paris n’ont pas encore confirmé d’édition 2027. Off Track doit compléter sa programmation jusqu’au 20 juillet. We Love Green n’a pas encore annoncé la programmation du dimanche 6 juin."
      ],
      "lignes": [
       {
@@ -236,7 +256,7 @@
     }
    ],
    "bilan": {
-    "ajoutees": 24,
+    "ajoutees": 29,
     "archivees": 13,
     "revisees": 0,
     "ventes": 7

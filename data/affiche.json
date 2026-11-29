@@ -10063,44 +10063,6 @@
    "source": "https://www.jds.fr/paris/concerts/electro/john-summit-ctrl-escape-arena-tour-1787635_A"
   },
   {
-   "id": "noah-kahan-off-track-2027",
-   "titre": "Noah Kahan – The Last of the Bugs World Tour",
-   "categorie": "Concert",
-   "sousGenre": "Folk",
-   "artistes": [
-    {
-     "nom": "Noah Kahan",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "hippodrome-longchamp",
-   "salle": "",
-   "debut": "2027-07-10",
-   "fin": "2027-07-10",
-   "note": 2,
-   "calcul": "C1 N2 H1",
-   "pronostic": true,
-   "pourquoi": "Seule date française de sa tournée des stades, sur la scène éphémère Off Track à Longchamp.",
-   "lien": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/356466-off-track-2027-noah-kahan-in-concert-at-hippodrome-parislongchamp",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": [
-    {
-     "type": "Prévente",
-     "vente": "2026-11-10T12:00",
-     "venteApprox": false
-    },
-    {
-     "type": "Vente générale",
-     "vente": "2026-11-12T12:00",
-     "venteApprox": false
-    }
-   ],
-   "source": "https://75.agendaculturel.fr/concert/noah-kahan-the-last-of-the-bugs-world-tour.html"
-  },
-  {
    "id": "mary-cassatt-l-independante",
    "titre": "Mary Cassatt, l’indépendante",
    "categorie": "Exposition",
@@ -12485,165 +12447,6 @@
    "source": "https://www.offi.fr/concerts/salle-gaveau-3136/roberto-alagna-partenopeo-3249898.html"
   },
   {
-   "sousGenre": "Musiques actuelles",
-   "salle": "",
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": [],
-   "billetterie": null,
-   "nouveau": true,
-   "pronostic": true,
-   "id": "we-love-green-2027",
-   "titre": "We Love Green 2027",
-   "categorie": "Festival",
-   "artistes": [
-    {
-     "nom": "Angèle",
-     "role": "interprète"
-    },
-    {
-     "nom": "Fontaines D.C.",
-     "role": "interprète"
-    },
-    {
-     "nom": "Lola Young",
-     "role": "interprète"
-    },
-    {
-     "nom": "Angine de Poitrine",
-     "role": "interprète"
-    },
-    {
-     "nom": "Adèle Castillon",
-     "role": "interprète"
-    },
-    {
-     "nom": "Amélie Lens",
-     "role": "interprète"
-    },
-    {
-     "nom": "Boy Harsher",
-     "role": "interprète"
-    },
-    {
-     "nom": "Wallows",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "we-love-green",
-   "debut": "2027-06-04",
-   "fin": "2027-06-06",
-   "datesTexte": "4, 5 et 6 juin 2027 ; programme du dimanche à venir",
-   "note": 2,
-   "calcul": "C1 N2 H1",
-   "pourquoi": "Premiers noms de la 16e édition : Angèle le vendredi, Fontaines D.C. le samedi.",
-   "lien": "https://www.welovegreen.fr/",
-   "source": "https://www.timeout.fr/paris/actualites/we-love-green-2027-premiers-noms-101926"
-  },
-  {
-   "sousGenre": "Série de concerts en plein air",
-   "salle": "",
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": [],
-   "billetterie": null,
-   "nouveau": true,
-   "pronostic": true,
-   "id": "off-track-2027",
-   "titre": "Off Track 2027",
-   "categorie": "Festival",
-   "artistes": [
-    {
-     "nom": "The Strokes",
-     "role": "interprète"
-    },
-    {
-     "nom": "Rema",
-     "role": "interprète"
-    },
-    {
-     "nom": "Triangle des Bermudes",
-     "role": "interprète"
-    },
-    {
-     "nom": "Noah Kahan",
-     "role": "interprète"
-    },
-    {
-     "nom": "Alex Warren",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "hippodrome-longchamp",
-   "debut": "2027-07-09",
-   "fin": "2027-07-15",
-   "relaches": [
-    "2027-07-11",
-    "2027-07-12",
-    "2027-07-14"
-   ],
-   "datesTexte": "9, 10, 13 et 15 juil. 2027 annoncés ; série prévue jusqu’au 20 juil.",
-   "note": 3,
-   "calcul": "C1 N3 H2",
-   "pourquoi": "Nouvelle série de concerts à ParisLongchamp, une tête d’affiche par soir ; retour des Strokes à Paris le 15 juillet.",
-   "lien": "https://offtrack.events/programmation/",
-   "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/356466-off-track-2027-the-strokes-join-the-lineup-and-announce-a-concert-at-hippodrome-parislongchamp"
-  },
-  {
-   "sousGenre": "Créations et hommages",
-   "salle": "",
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": [],
-   "billetterie": null,
-   "nouveau": true,
-   "pronostic": true,
-   "id": "hyper-weekend-festival-2027",
-   "titre": "Hyper Weekend Festival 2027",
-   "categorie": "Festival",
-   "artistes": [
-    {
-     "nom": "Pomme",
-     "role": "interprète"
-    },
-    {
-     "nom": "Syd Matters",
-     "role": "interprète"
-    },
-    {
-     "nom": "Clara Ysé",
-     "role": "interprète"
-    },
-    {
-     "nom": "Ben Mazué",
-     "role": "interprète"
-    },
-    {
-     "nom": "Alma Rechtman",
-     "role": "interprète"
-    },
-    {
-     "nom": "Noor",
-     "role": "interprète"
-    },
-    {
-     "nom": "Youssef Swatt’s",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "maison-de-la-radio",
-   "debut": "2027-01-22",
-   "fin": "2027-01-24",
-   "note": 2,
-   "calcul": "C1 N1 H1",
-   "pourquoi": "Trois jours de créations imaginées pour le festival de Radio France, dont Ben Mazué autour de Jean-Jacques Goldman.",
-   "lien": "https://www.maisondelaradioetdelamusique.fr/lhyper-weekend-festival-de-radio-france-2027",
-   "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/265366-hyper-weekend-festival-2027-in-paris-pomme-syd-matters-and-more-of-the-lineup"
-  },
-  {
    "sousGenre": "One-woman-show",
    "salle": "",
    "publicJeune": false,
@@ -12941,6 +12744,338 @@
     "ajouteLe": "2026-11-29"
    },
    "source": "https://madparis.fr/Le-monde-de-Viktor-Rolf-30-ans-de-haute-couture"
+  },
+  {
+   "sousGenre": "Musiques actuelles",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "we-love-green-2027",
+   "titre": "We Love Green 2027 – vendredi",
+   "categorie": "Festival",
+   "artistes": [
+    {
+     "nom": "Angèle",
+     "role": "interprète"
+    },
+    {
+     "nom": "Lola Young",
+     "role": "interprète"
+    },
+    {
+     "nom": "Adèle Castillon",
+     "role": "interprète"
+    },
+    {
+     "nom": "Amélie Lens",
+     "role": "interprète"
+    },
+    {
+     "nom": "Wallows",
+     "role": "interprète"
+    },
+    {
+     "nom": "Marlon Hoffstadt",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "we-love-green",
+   "debut": "2027-06-04",
+   "fin": "2027-06-04",
+   "note": 2,
+   "calcul": "C1 N2 H1",
+   "pourquoi": "Première journée de la 16e édition, avec Angèle en tête d’affiche.",
+   "lien": "https://www.welovegreen.fr/",
+   "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/70521-we-love-green-2027-in-paris-fontaines-d-c-angele-angine-de-poitrine-here-are-the-10-first-acts"
+  },
+  {
+   "sousGenre": "Musiques actuelles",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": false,
+   "id": "we-love-green-2027-samedi",
+   "titre": "We Love Green 2027 – samedi",
+   "categorie": "Festival",
+   "artistes": [
+    {
+     "nom": "Fontaines D.C.",
+     "role": "interprète"
+    },
+    {
+     "nom": "Angine de Poitrine",
+     "role": "interprète"
+    },
+    {
+     "nom": "Boy Harsher",
+     "role": "interprète"
+    },
+    {
+     "nom": "underscores",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "we-love-green",
+   "debut": "2027-06-05",
+   "fin": "2027-06-05",
+   "note": 3,
+   "calcul": "C2 N2 H1",
+   "pourquoi": "Fontaines D.C. en tête d’affiche du samedi.",
+   "lien": "https://www.welovegreen.fr/",
+   "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/70521-we-love-green-2027-in-paris-fontaines-d-c-angele-angine-de-poitrine-here-are-the-10-first-acts"
+  },
+  {
+   "sousGenre": "Série de concerts en plein air",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "off-track-2027-vendredi",
+   "titre": "Off Track 2027 – vendredi",
+   "categorie": "Festival",
+   "artistes": [
+    {
+     "nom": "Rema",
+     "role": "interprète"
+    },
+    {
+     "nom": "Triangle des Bermudes",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "hippodrome-longchamp",
+   "debut": "2027-07-09",
+   "fin": "2027-07-09",
+   "note": 2,
+   "calcul": "C1 N2 H1",
+   "pourquoi": "Soirée d’ouverture d’Off Track à ParisLongchamp.",
+   "lien": "https://offtrack.events/programmation/",
+   "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/356466-off-track-2027-the-strokes-join-the-lineup-and-announce-a-concert-at-hippodrome-parislongchamp"
+  },
+  {
+   "sousGenre": "Série de concerts en plein air",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [
+    {
+     "type": "Prévente",
+     "vente": "2026-11-10T12:00",
+     "venteApprox": false
+    },
+    {
+     "type": "Vente générale",
+     "vente": "2026-11-12T12:00",
+     "venteApprox": false
+    }
+   ],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "noah-kahan-off-track-2027",
+   "titre": "Off Track 2027 – samedi",
+   "categorie": "Festival",
+   "artistes": [
+    {
+     "nom": "Noah Kahan",
+     "role": "interprète"
+    },
+    {
+     "nom": "Ashe",
+     "role": "interprète"
+    },
+    {
+     "nom": "Alyssa Grace",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "hippodrome-longchamp",
+   "debut": "2027-07-10",
+   "fin": "2027-07-10",
+   "note": 2,
+   "calcul": "C1 N2 H1",
+   "pourquoi": "Seule date française de la tournée de Noah Kahan, avec Ashe et Alyssa Grace.",
+   "lien": "https://offtrack.events/programmation/",
+   "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/356466-off-track-2027-the-strokes-join-the-lineup-and-announce-a-concert-at-hippodrome-parislongchamp"
+  },
+  {
+   "sousGenre": "Série de concerts en plein air",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "off-track-2027-mardi",
+   "titre": "Off Track 2027 – mardi",
+   "categorie": "Festival",
+   "artistes": [
+    {
+     "nom": "Alex Warren",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "hippodrome-longchamp",
+   "debut": "2027-07-13",
+   "fin": "2027-07-13",
+   "note": 2,
+   "calcul": "C0 N2 H1",
+   "pourquoi": "Alex Warren en tête d’affiche à ParisLongchamp.",
+   "lien": "https://offtrack.events/programmation/",
+   "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/356466-off-track-2027-the-strokes-join-the-lineup-and-announce-a-concert-at-hippodrome-parislongchamp"
+  },
+  {
+   "sousGenre": "Série de concerts en plein air",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "off-track-2027",
+   "titre": "Off Track 2027 – jeudi",
+   "categorie": "Festival",
+   "artistes": [
+    {
+     "nom": "The Strokes",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "hippodrome-longchamp",
+   "debut": "2027-07-15",
+   "fin": "2027-07-15",
+   "note": 3,
+   "calcul": "C1 N3 H2",
+   "pourquoi": "Retour des Strokes à Paris, en plein air à ParisLongchamp.",
+   "lien": "https://offtrack.events/programmation/",
+   "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/356466-off-track-2027-the-strokes-join-the-lineup-and-announce-a-concert-at-hippodrome-parislongchamp",
+   "horaires": "17h"
+  },
+  {
+   "sousGenre": "Créations et hommages",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "hyper-weekend-festival-2027",
+   "titre": "Hyper Weekend Festival 2027 – vendredi",
+   "categorie": "Festival",
+   "artistes": [
+    {
+     "nom": "Ben Mazué",
+     "role": "interprète"
+    },
+    {
+     "nom": "Syd Matters",
+     "role": "interprète"
+    },
+    {
+     "nom": "Alma Rechtman",
+     "role": "interprète"
+    },
+    {
+     "nom": "Noor",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "maison-de-la-radio",
+   "debut": "2027-01-22",
+   "fin": "2027-01-22",
+   "note": 2,
+   "calcul": "C1 N1 H1",
+   "pourquoi": "Ben Mazué autour de Jean-Jacques Goldman et Syd Matters avec la Maîtrise de Radio France.",
+   "lien": "https://www.maisondelaradioetdelamusique.fr/lhyper-weekend-festival-de-radio-france-2027",
+   "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/265366-hyper-weekend-festival-2027-in-paris-pomme-syd-matters-and-more-of-the-lineup"
+  },
+  {
+   "sousGenre": "Créations et hommages",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "hyper-weekend-festival-2027-samedi",
+   "titre": "Hyper Weekend Festival 2027 – samedi",
+   "categorie": "Festival",
+   "artistes": [
+    {
+     "nom": "Clara Ysé",
+     "role": "interprète"
+    },
+    {
+     "nom": "Orchestre philharmonique de Radio France",
+     "role": "compagnie"
+    },
+    {
+     "nom": "Yuston XIII",
+     "role": "interprète"
+    },
+    {
+     "nom": "Youssef Swatt’s",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "maison-de-la-radio",
+   "debut": "2027-01-23",
+   "fin": "2027-01-23",
+   "note": 2,
+   "calcul": "C1 N1 H1",
+   "pourquoi": "Création de Clara Ysé avec l’Orchestre philharmonique de Radio France à l’Auditorium.",
+   "lien": "https://www.maisondelaradioetdelamusique.fr/lhyper-weekend-festival-de-radio-france-2027",
+   "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/265366-hyper-weekend-festival-2027-in-paris-pomme-syd-matters-and-more-of-the-lineup"
+  },
+  {
+   "sousGenre": "Créations et hommages",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "hyper-weekend-festival-2027-dimanche",
+   "titre": "Hyper Weekend Festival 2027 – dimanche",
+   "categorie": "Festival",
+   "artistes": [
+    {
+     "nom": "Pomme",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "maison-de-la-radio",
+   "debut": "2027-01-24",
+   "fin": "2027-01-24",
+   "note": 2,
+   "calcul": "C1 N2 H0",
+   "pourquoi": "Pomme crée « Chansons (tristes) pour 4 harpes ».",
+   "lien": "https://www.maisondelaradioetdelamusique.fr/lhyper-weekend-festival-de-radio-france-2027",
+   "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/265366-hyper-weekend-festival-2027-in-paris-pomme-syd-matters-and-more-of-the-lineup"
   }
  ]
 }

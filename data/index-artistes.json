@@ -141,7 +141,7 @@
  "alex-warren": {
   "nom": "Alex Warren",
   "sorties": [
-   "off-track-2027"
+   "off-track-2027-mardi"
   ]
  },
  "alexander-ekman": {
@@ -261,6 +261,12 @@
   "nom": "Alondra de la Parra",
   "sorties": [
    "joyaux"
+  ]
+ },
+ "alyssa-grace": {
+  "nom": "Alyssa Grace",
+  "sorties": [
+   "noah-kahan-off-track-2027"
   ]
  },
  "alysson-paradis": {
@@ -421,7 +427,7 @@
  "angine-de-poitrine": {
   "nom": "Angine de Poitrine",
   "sorties": [
-   "we-love-green-2027"
+   "we-love-green-2027-samedi"
   ]
  },
  "anna-cervinka": {
@@ -626,6 +632,12 @@
   "sorties": [
    "vu-fete-de-l-humanite-2025-vendredi",
    "vu-solidays-2023-vendredi"
+  ]
+ },
+ "ashe": {
+  "nom": "Ashe",
+  "sorties": [
+   "noah-kahan-off-track-2027"
   ]
  },
  "asmik-grigorian": {
@@ -939,7 +951,7 @@
  "boy-harsher": {
   "nom": "Boy Harsher",
   "sorties": [
-   "we-love-green-2027"
+   "we-love-green-2027-samedi"
   ]
  },
  "brian-jagde": {
@@ -1322,7 +1334,7 @@
  "clara-yse": {
   "nom": "Clara Ysé",
   "sorties": [
-   "hyper-weekend-festival-2027"
+   "hyper-weekend-festival-2027-samedi"
   ]
  },
  "claude-debussy": {
@@ -2164,7 +2176,7 @@
   "nom": "Fontaines D.C.",
   "sorties": [
    "vu-rock-en-seine-2025",
-   "we-love-green-2027"
+   "we-love-green-2027-samedi"
   ]
  },
  "fouad-boussouf": {
@@ -4340,6 +4352,12 @@
    "war-requiem-alsop"
   ]
  },
+ "marlon-hoffstadt": {
+  "nom": "Marlon Hoffstadt",
+  "sorties": [
+   "we-love-green-2027"
+  ]
+ },
  "martha-argerich": {
   "nom": "Martha Argerich",
   "sorties": [
@@ -4840,8 +4858,7 @@
  "noah-kahan": {
   "nom": "Noah Kahan",
   "sorties": [
-   "noah-kahan-off-track-2027",
-   "off-track-2027"
+   "noah-kahan-off-track-2027"
   ]
  },
  "noam-morgensztern": {
@@ -4998,6 +5015,7 @@
  "orchestre-philharmonique-de-radio-france": {
   "nom": "Orchestre philharmonique de Radio France",
   "sorties": [
+   "hyper-weekend-festival-2027-samedi",
    "mahler-2-van-zweden"
   ]
  },
@@ -5339,7 +5357,7 @@
  "pomme": {
   "nom": "Pomme",
   "sorties": [
-   "hyper-weekend-festival-2027",
+   "hyper-weekend-festival-2027-dimanche",
    "le-petit-cirque",
    "pomme-accor-arena-2027",
    "pomme-olympia-2027",
@@ -5424,7 +5442,7 @@
  "rema": {
   "nom": "Rema",
   "sorties": [
-   "off-track-2027"
+   "off-track-2027-vendredi"
   ]
  },
  "renato-ribeiro": {
@@ -6419,7 +6437,7 @@
  "triangle-des-bermudes": {
   "nom": "Triangle des Bermudes",
   "sorties": [
-   "off-track-2027"
+   "off-track-2027-vendredi"
   ]
  },
  "trisha-brown-dance-company": {
@@ -6445,6 +6463,12 @@
   "nom": "U2",
   "sorties": [
    "u2-stade-de-france-2027"
+  ]
+ },
+ "underscores": {
+  "nom": "underscores",
+  "sorties": [
+   "we-love-green-2027-samedi"
   ]
  },
  "valentina-carrasco": {
@@ -6739,7 +6763,7 @@
  "youssef-swatt-s": {
   "nom": "Youssef Swatt’s",
   "sorties": [
-   "hyper-weekend-festival-2027"
+   "hyper-weekend-festival-2027-samedi"
   ]
  },
  "youssou-n-dour": {
@@ -6772,6 +6796,12 @@
   "sorties": [
    "le-trouvere",
    "turandot"
+  ]
+ },
+ "yuston-xiii": {
+  "nom": "Yuston XIII",
+  "sorties": [
+   "hyper-weekend-festival-2027-samedi"
   ]
  },
  "zachary-prince": {
