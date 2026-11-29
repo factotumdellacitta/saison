@@ -1563,7 +1563,7 @@
    "lien": "https://www.olympiahall.com/agenda/esdeekid/",
    "billetterie": null,
    "publicJeune": false,
-   "leonardYVa": true,
+   "leonardYVa": false,
    "statut": "a-voir",
    "offres": []
   },
