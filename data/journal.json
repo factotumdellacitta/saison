@@ -1,6 +1,70 @@
 {
- "maj": "2026-11-22",
+ "maj": "2026-12-02",
  "sorties": [
+  {
+   "id": "la-mort-du-mome",
+   "titre": "La mort du Môme",
+   "categorie": "Théâtre",
+   "artistes": [
+    {
+     "nom": "Sébastien Kheroufi",
+     "role": "mise en scène"
+    },
+    {
+     "nom": "Sébastien Kheroufi",
+     "role": "auteur"
+    },
+    {
+     "nom": "Reda Kateb",
+     "role": "interprète"
+    },
+    {
+     "nom": "Élodie Bouchez",
+     "role": "interprète"
+    },
+    {
+     "nom": "Oulaya Amamra",
+     "role": "interprète"
+    },
+    {
+     "nom": "Casey",
+     "role": "interprète"
+    },
+    {
+     "nom": "Amine Adjina",
+     "role": "interprète"
+    },
+    {
+     "nom": "Benjamin Grangier",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "la-colline",
+   "salle": "Grand théâtre",
+   "debut": "2026-11-06",
+   "fin": "2026-12-12",
+   "datesTexte": "6 nov. – 12 déc. 2026, relâche dimanche et lundi",
+   "horaires": "19h30, sam. 17h",
+   "note": 3,
+   "calcul": "C1 N2 H2",
+   "pronostic": true,
+   "pourquoi": "Création, Festival d'Automne. Reda Kateb, Élodie Bouchez, Oulaya Amamra. 3h. 6 nov. – 12 déc. 2026, Festival d'Automne.",
+   "lien": "https://www.colline.fr/spectacles/la-mort-du-mome",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "vu",
+   "offres": [],
+   "relaches": [
+    "dim",
+    "lun"
+   ],
+   "vuLe": [
+    "2026-12-01"
+   ],
+   "noteLeonard": 2,
+   "avis": "Époustouflante Élodie Bouchez, poignant Reda Kateb ; un peu de confusion à la fin, qui brouillent – sûrement à dessein – la portée de cette pièce autobiographique de Sébastien Kheroufi."
+  },
   {
    "id": "oedipe-roi",
    "titre": "Œdipe roi",

@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29",
+ "maj": "2026-12-02",
  "sorties": [
   {
    "id": "10-000-langages-pour-en-faire-un",
@@ -3015,65 +3015,6 @@
    "offres": [],
    "relaches": [
     "dim"
-   ]
-  },
-  {
-   "id": "la-mort-du-mome",
-   "titre": "La mort du Môme",
-   "categorie": "Théâtre",
-   "artistes": [
-    {
-     "nom": "Sébastien Kheroufi",
-     "role": "mise en scène"
-    },
-    {
-     "nom": "Sébastien Kheroufi",
-     "role": "auteur"
-    },
-    {
-     "nom": "Reda Kateb",
-     "role": "interprète"
-    },
-    {
-     "nom": "Élodie Bouchez",
-     "role": "interprète"
-    },
-    {
-     "nom": "Oulaya Amamra",
-     "role": "interprète"
-    },
-    {
-     "nom": "Casey",
-     "role": "interprète"
-    },
-    {
-     "nom": "Amine Adjina",
-     "role": "interprète"
-    },
-    {
-     "nom": "Benjamin Grangier",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "la-colline",
-   "salle": "Grand théâtre",
-   "debut": "2026-11-06",
-   "fin": "2026-12-12",
-   "datesTexte": "6 nov. – 12 déc. 2026, relâche dimanche et lundi",
-   "horaires": "19h30, sam. 17h",
-   "note": 3,
-   "calcul": "C1 N2 H2",
-   "pronostic": true,
-   "pourquoi": "Création, Festival d'Automne. Reda Kateb, Élodie Bouchez, Oulaya Amamra. 3h. 6 nov. – 12 déc. 2026, Festival d'Automne.",
-   "lien": "https://www.colline.fr/spectacles/la-mort-du-mome",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": true,
-   "statut": "a-voir",
-   "offres": [],
-   "relaches": [
-    "dim",
-    "lun"
    ]
   },
   {
