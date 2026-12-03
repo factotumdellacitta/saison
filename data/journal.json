@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-02",
+ "maj": "2026-12-03",
  "sorties": [
   {
    "id": "la-mort-du-mome",
@@ -63,7 +63,8 @@
     "2026-12-01"
    ],
    "noteLeonard": 2,
-   "avis": "Époustouflante Élodie Bouchez, poignant Reda Kateb ; un peu de confusion à la fin, qui brouillent – sûrement à dessein – la portée de cette pièce autobiographique de Sébastien Kheroufi."
+   "avis": "Époustouflante Élodie Bouchez, poignant Reda Kateb ; un peu de confusion à la fin, qui brouille – sûrement à dessein – la portée de cette pièce autobiographique de Sébastien Kheroufi.",
+   "sousGenre": ""
   },
   {
    "id": "oedipe-roi",
