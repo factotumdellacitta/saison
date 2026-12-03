@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-02",
+ "maj": "2026-12-04",
  "sorties": [
   {
    "id": "10-000-langages-pour-en-faire-un",
@@ -4371,75 +4371,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": []
-  },
-  {
-   "id": "les-pecheurs-de-perles",
-   "titre": "Les Pêcheurs de perles",
-   "categorie": "Opéra",
-   "sousGenre": "Mis en scène",
-   "artistes": [
-    {
-     "nom": "Georges Bizet",
-     "role": "compositeur"
-    },
-    {
-     "nom": "Pierre-André Weitz",
-     "role": "mise en scène"
-    },
-    {
-     "nom": "Marc Minkowski",
-     "role": "direction musicale"
-    },
-    {
-     "nom": "Pretty Yende",
-     "role": "interprète"
-    },
-    {
-     "nom": "Florian Sempey",
-     "role": "interprète"
-    },
-    {
-     "nom": "Amitai Pati",
-     "role": "interprète"
-    },
-    {
-     "nom": "Les Musiciens du Louvre",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "tce",
-   "salle": "",
-   "debut": "2026-12-03",
-   "fin": "2026-12-14",
-   "datesTexte": "Avant-première jeunes le 3 déc. ; sam. 5, lun. 7, mer. 9, ven. 11 et lun. 14 déc. 2026",
-   "horaires": "19h30, sam. 5 à 18h ; 2h environ",
-   "note": 3,
-   "calcul": "C1 N3 H1",
-   "pronostic": true,
-   "pourquoi": "Opéra mis en scène, nouvelle production de Pierre-André Weitz. Pretty Yende, Florian Sempey, Marc Minkowski.",
-   "lien": "https://www.theatrechampselysees.fr/saison-2026-27/opera-mis-en-scene/les-pecheurs-de-perles-2",
-   "billetterie": null,
-   "publicJeune": true,
-   "leonardYVa": true,
-   "statut": "a-voir",
-   "offres": [
-    {
-     "type": "Avant-première jeunes -30 ans",
-     "date": "2026-12-03",
-     "tarif": "20 €",
-     "vente": "2026-09-03T10:00",
-     "venteApprox": true,
-     "condition": "Moins de 30 ans, jeu. 3 déc. à 19h30"
-    }
-   ],
-   "relaches": [
-    "2026-12-04",
-    "2026-12-06",
-    "2026-12-08",
-    "2026-12-10",
-    "2026-12-12",
-    "2026-12-13"
-   ]
   },
   {
    "id": "les-sept-peches-capitaux",
