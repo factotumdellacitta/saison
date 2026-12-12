@@ -1,6 +1,17 @@
 {
  "versions": [
   {
+   "version": "4.87",
+   "date": "2026-12-12",
+   "titre": "Hors connexion sur iPhone",
+   "points": [
+    "Factotum et Factotum Expo, ajoutés à l’écran d’accueil, s’ouvrent sans réseau avec la dernière copie des données",
+    "Réseau faible (métro) : au bout de quelques secondes, la copie hors ligne s’affiche au lieu d’un chargement sans fin, et les données se mettent à jour en arrière-plan",
+    "Bandeau « Hors ligne » ou « Réseau lent » avec la date des données",
+    "La page des versions et les icônes sont gardées hors ligne"
+   ]
+  },
+  {
    "version": "4.86",
    "date": "2026-11-22",
    "titre": "Billetteries plus compactes",

@@ -140,7 +140,9 @@ const rech = (id, lab, val = "") => `<label class="rech flex1">${ico("loupe")}<i
 // Note en carrés pour les puces de filtre (« 3 et + »).
 const carres = (n, plus) => `<span class="st" aria-hidden="true">${[1, 2, 3, 4].map((i) => `<i${i <= n ? ' class="on"' : ""}></i>`).join("")}</span>${plus ? "+" : ""}`;
 function toast(t) { const el = $("#toast"); el.textContent = t; el.classList.add("show"); clearTimeout(toast.t); toast.t = setTimeout(() => el.classList.remove("show"), 2600); }
-const getJSON = (u, o) => fetch(u, o).then((r) => { if (!r.ok) throw new Error(u); return r.json(); });
+// DU_CACHE : une donnée vient de la copie hors ligne du service worker (réseau absent ou trop lent), le bandeau le dit.
+let DU_CACHE = false;
+const getJSON = (u, o) => fetch(u, o).then((r) => { if (!r.ok) throw new Error(u); if (r.headers.get("X-Factotum-Cache")) { DU_CACHE = true; if (typeof horsLigne === "function") horsLigne(); } return r.json(); });
 
 /* ---------- Données ---------- */
 let DEJA_VU = {}, ENVIES_PUB = [], AFF = [], LIVE = [], LIEUX = {}, BUSY = new Set(), BUSY_SRC = {}, MAJ = "", JOURNAL = null, JMAJ = "", LIENS = null, PRIVE = null;
@@ -1343,7 +1345,7 @@ const sessionVive = () => { try { return +localStorage.getItem("factotum-session
 let adP = null;
 const loadAdmin = () => adP || (adP = new Promise((ok, ko) => {
   if (window.top !== window.self) { adP = null; return ko(new Error("cadre")); } // jamais de mode admin dans une page encadrée par un autre site
-  const s = document.createElement("script"); s.src = RACINE + "assets/admin.js?v=4.86"; s.onload = () => ok(); s.onerror = () => { adP = null; s.remove(); ko(new Error("admin")); };
+  const s = document.createElement("script"); s.src = RACINE + "assets/admin.js?v=4.87"; s.onload = () => ok(); s.onerror = () => { adP = null; s.remove(); ko(new Error("admin")); };
   document.head.appendChild(s);
 }));
 async function renderAdmin(q) {
@@ -1354,7 +1356,7 @@ async function renderAdmin(q) {
 /* ---------- Expositions : vues « À voir » et « Bientôt » (assets/expo.js, chargé par le site Expo seulement) ---------- */
 let exP = null;
 const loadExpo = () => exP || (exP = new Promise((ok, ko) => {
-  const s = document.createElement("script"); s.src = RACINE + "assets/expo.js?v=4.86"; s.onload = () => ok(); s.onerror = () => { exP = null; s.remove(); ko(new Error("expo")); };
+  const s = document.createElement("script"); s.src = RACINE + "assets/expo.js?v=4.87"; s.onload = () => ok(); s.onerror = () => { exP = null; s.remove(); ko(new Error("expo")); };
   document.head.appendChild(s);
 }));
 async function renderExpo(vue, q) {
@@ -1372,7 +1374,7 @@ function setTab(t) {
 /* Page #charte : référence de la charte Factotum (assets/charte.js, chargé à la demande, non liée dans la navigation). */
 let chP = null;
 const loadCharte = () => chP || (chP = new Promise((ok, ko) => {
-  const s = document.createElement("script"); s.src = RACINE + "assets/charte.js?v=4.86"; s.onload = () => ok(); s.onerror = () => { chP = null; s.remove(); ko(new Error("charte")); };
+  const s = document.createElement("script"); s.src = RACINE + "assets/charte.js?v=4.87"; s.onload = () => ok(); s.onerror = () => { chP = null; s.remove(); ko(new Error("charte")); };
   document.head.appendChild(s);
 }));
 function modeCharte(on) { $("#top").hidden = on; document.documentElement.classList.toggle("charte", on); }
@@ -1512,8 +1514,9 @@ new MutationObserver((ms) => ms.forEach((m) => m.addedNodes.forEach((n) => { if 
 /* ---------- Hors ligne : le site reste lisible (cache), le bandeau dit de quand datent les données ---------- */
 function horsLigne() {
   const el = $("#hl"); if (!el) return;
-  el.hidden = navigator.onLine !== false;
-  if (!el.hidden) el.textContent = "Hors ligne" + (MAJ ? " – données du " + fmt(D(MAJ)) : "");
+  const off = navigator.onLine === false;
+  el.hidden = !off && !DU_CACHE;
+  if (!el.hidden) el.textContent = (off ? "Hors ligne" : "Réseau lent, copie hors ligne") + (MAJ ? " – données du " + fmt(D(MAJ)) : "");
 }
 window.addEventListener("online", horsLigne); window.addEventListener("offline", horsLigne);
 
@@ -1533,4 +1536,8 @@ window.addEventListener("online", horsLigne); window.addEventListener("offline",
   }
 })();
 if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost"))
-  window.addEventListener("load", () => navigator.serviceWorker.register(RACINE + "sw.js").catch(() => {}));
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register(RACINE + "sw.js").catch(() => {});
+    // Demande que la copie hors ligne ne soit pas effacée par le système (sans effet si le navigateur refuse).
+    try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {}); } catch (_) {}
+  });
