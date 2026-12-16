@@ -1077,5 +1077,15 @@
   "billetterie": null,
   "tarifJeune": "",
   "adresse": "16 place Stalingrad, 92150 Suresnes"
+ },
+ "bnf-richelieu": {
+  "nom": "BnF Richelieu",
+  "ville": "Paris",
+  "zone": "Paris",
+  "statut": "Public",
+  "site": "https://www.bnf.fr",
+  "billetterie": null,
+  "tarifJeune": "",
+  "adresse": "5 rue Vivienne, 75002 Paris"
  }
 }

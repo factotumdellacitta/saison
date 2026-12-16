@@ -275,12 +275,6 @@
    "vu-un-tramway-nomme-desir"
   ]
  },
- "ambre-febvre": {
-  "nom": "Ambre Febvre",
-  "sorties": [
-   "ces-filles-qu-on-attend"
-  ]
- },
  "ambre-kahan": {
   "nom": "Ambre Kahan",
   "sorties": [
@@ -451,12 +445,6 @@
    "turandot"
   ]
  },
- "annabelle-simon": {
-  "nom": "Annabelle Simon",
-  "sorties": [
-   "ces-filles-qu-on-attend"
-  ]
- },
  "anne-barbot": {
   "nom": "Anne Barbot",
   "sorties": [
@@ -469,29 +457,16 @@
    "vu-lexperience-theatrale"
   ]
  },
- "anne-brochet": {
-  "nom": "Anne Brochet",
-  "sorties": [
-   "madame-de-sade"
-  ]
- },
  "anne-cecile-vandalem": {
   "nom": "Anne-Cécile Vandalem",
   "sorties": [
-   "la-belle-et-la-bete-glass",
-   "la-fete"
+   "la-belle-et-la-bete-glass"
   ]
  },
  "anne-dufourmantelle": {
   "nom": "Anne Dufourmantelle",
   "sorties": [
    "a-la-renverse"
-  ]
- },
- "anne-pascale-clairembourg": {
-  "nom": "Anne-Pascale Clairembourg",
-  "sorties": [
-   "la-fete"
   ]
  },
  "anne-roumanoff": {
@@ -520,18 +495,6 @@
   "nom": "Annie Ernaux",
   "sorties": [
    "l-evenement"
-  ]
- },
- "anthony-bambury": {
-  "nom": "Anthony Bambury",
-  "sorties": [
-   "piano-man"
-  ]
- },
- "antoine-heuillet": {
-  "nom": "Antoine Heuillet",
-  "sorties": [
-   "madeleine-tornade"
   ]
  },
  "anton-tchekhov": {
@@ -609,12 +572,6 @@
    "vu-le-fusible"
   ]
  },
- "arne-de-tremerie": {
-  "nom": "Arne De Tremerie",
-  "sorties": [
-   "la-fete"
-  ]
- },
  "art-garfunkel": {
   "nom": "Art Garfunkel",
   "sorties": [
@@ -650,12 +607,6 @@
   "nom": "Astrid Bayiha",
   "sorties": [
    "la-guerre-n-a-pas-un-visage-de-femme"
-  ]
- },
- "atsuo-kanze": {
-  "nom": "Atsuo Kanze",
-  "sorties": [
-   "noh-climax"
   ]
  },
  "aurora": {
@@ -710,8 +661,7 @@
  "back-to-back-theatre": {
   "nom": "Back to Back Theatre",
   "sorties": [
-   "food-court",
-   "neanderthal-repetitions-publiques"
+   "food-court"
   ]
  },
  "bakary-sangare": {
@@ -792,12 +742,6 @@
    "werther"
   ]
  },
- "benjamin-britten": {
-  "nom": "Benjamin Britten",
-  "sorties": [
-   "war-requiem-alsop"
-  ]
- },
  "benjamin-grangier": {
   "nom": "Benjamin Grangier",
   "sorties": [
@@ -822,12 +766,6 @@
   "nom": "Benjamin Tholozan",
   "sorties": [
    "le-silence"
-  ]
- },
- "benoit-seguin": {
-  "nom": "Benoît Seguin",
-  "sorties": [
-   "ces-filles-qu-on-attend"
   ]
  },
  "benoit-soles": {
@@ -960,17 +898,10 @@
    "anna-netrebko-brian-jagde-george-petean"
   ]
  },
- "bridget-o-loughlin": {
-  "nom": "Bridget O’Loughlin",
-  "sorties": [
-   "piano-man"
-  ]
- },
  "bruce-gladwin": {
   "nom": "Bruce Gladwin",
   "sorties": [
-   "food-court",
-   "neanderthal-repetitions-publiques"
+   "food-court"
   ]
  },
  "bruno-de-sa": {
@@ -1110,6 +1041,12 @@
    "vu-solidays-2023-dimanche"
   ]
  },
+ "chance-the-rapper": {
+  "nom": "Chance The Rapper",
+  "sorties": [
+   "chance-the-rapper-elysee-montmartre"
+  ]
+ },
  "charles-ferdinand-ramuz": {
   "nom": "Charles-Ferdinand Ramuz",
   "sorties": [
@@ -1191,8 +1128,7 @@
   "nom": "Chœur de l’Orchestre de Paris",
   "sorties": [
    "mahler-symphonie-des-mille-makela",
-   "missa-solemnis-makela",
-   "war-requiem-alsop"
+   "missa-solemnis-makela"
   ]
  },
  "choeur-de-radio-france": {
@@ -1327,7 +1263,6 @@
  "claire-toubin": {
   "nom": "Claire Toubin",
   "sorties": [
-   "madame-de-sade",
    "race-d-ep"
   ]
  },
@@ -1362,22 +1297,10 @@
    "vu-le-malade-imaginaire"
   ]
  },
- "claude-vanessa": {
-  "nom": "Claude Vanessa",
-  "sorties": [
-   "diskoteekki"
-  ]
- },
  "claudia-mahnke": {
   "nom": "Claudia Mahnke",
   "sorties": [
    "vu-cosi-fan-tutte"
-  ]
- },
- "claudine-galea": {
-  "nom": "Claudine Galea",
-  "sorties": [
-   "ces-filles-qu-on-attend"
   ]
  },
  "claudio-monteverdi": {
@@ -1573,12 +1496,6 @@
    "romeo-et-juliette-steibelt"
   ]
  },
- "dalila-belaza": {
-  "nom": "Dalila Belaza",
-  "sorties": [
-   "un-peu-pour-mon-cur"
-  ]
- },
  "damiaan-de-schrijver": {
   "nom": "Damiaan De Schrijver",
   "sorties": [
@@ -1602,12 +1519,6 @@
   "sorties": [
    "vu-damso-la-defense-arena-2026",
    "vu-solidays-2025-vendredi"
-  ]
- },
- "daniel-jeanneteau": {
-  "nom": "Daniel Jeanneteau",
-  "sorties": [
-   "et-jamais-nous-ne-serons-separes"
   ]
  },
  "daniel-steibelt": {
@@ -1771,12 +1682,6 @@
    "diplomatie"
   ]
  },
- "dominique-reymond": {
-  "nom": "Dominique Reymond",
-  "sorties": [
-   "et-jamais-nous-ne-serons-separes"
-  ]
- },
  "double-jeu": {
   "nom": "Double Jeu",
   "sorties": [
@@ -1818,6 +1723,12 @@
   "nom": "Édouard Lalo",
   "sorties": [
    "rituels-lifar"
+  ]
+ },
+ "edouard-vuillard": {
+  "nom": "Édouard Vuillard",
+  "sorties": [
+   "vuillard-theatres-intimes"
   ]
  },
  "el-conde-de-torrefiel": {
@@ -1874,7 +1785,6 @@
  "elsa-granat": {
   "nom": "Elsa Granat",
   "sorties": [
-   "ces-filles-qu-on-attend",
    "vu-une-mouette"
   ]
  },
@@ -2018,12 +1928,6 @@
    "erykah-badu-zenith-2027"
   ]
  },
- "esdeekid": {
-  "nom": "EsDeeKid",
-  "sorties": [
-   "esdeekid"
-  ]
- },
  "estelle-lefebure": {
   "nom": "Estelle Lefébure",
   "sorties": [
@@ -2133,6 +2037,12 @@
    "la-tour-de-constance"
   ]
  },
+ "felix-vallotton": {
+  "nom": "Félix Vallotton",
+  "sorties": [
+   "vallotton-la-comedie-humaine"
+  ]
+ },
  "feu-chatterton": {
   "nom": "Feu! Chatterton",
   "sorties": [
@@ -2213,12 +2123,6 @@
   "nom": "François Berléand",
   "sorties": [
    "vu-lexperience-theatrale"
-  ]
- },
- "francois-ebouele": {
-  "nom": "François Ebouele",
-  "sorties": [
-   "la-fete"
   ]
  },
  "francois-praud": {
@@ -2639,12 +2543,6 @@
    "les-sept-peches-capitaux"
   ]
  },
- "habib-ben-tanfous": {
-  "nom": "Habib Ben Tanfous",
-  "sorties": [
-   "la-fete"
-  ]
- },
  "hadrien-raccah": {
   "nom": "Hadrien Raccah",
   "sorties": [
@@ -2726,17 +2624,17 @@
    "didon-et-enee"
   ]
  },
+ "herbie-hancock": {
+  "nom": "Herbie Hancock",
+  "sorties": [
+   "herbie-hancock-pleyel-2027"
+  ]
+ },
  "hippolyte-orillard": {
   "nom": "Hippolyte Orillard",
   "sorties": [
    "l-avare",
    "l-ecole-de-danse"
-  ]
- },
- "hiroshi-sugimoto": {
-  "nom": "Hiroshi Sugimoto",
-  "sorties": [
-   "noh-climax"
   ]
  },
  "hisham-abu-jabal": {
@@ -3110,12 +3008,6 @@
    "jeanne-added-olympia-2027"
   ]
  },
- "jeanne-alechinsky": {
-  "nom": "Jeanne Alechinsky",
-  "sorties": [
-   "diskoteekki"
-  ]
- },
  "jeanne-candel": {
   "nom": "Jeanne Candel",
   "sorties": [
@@ -3134,6 +3026,13 @@
    "le-cid",
    "vu-angels-in-america",
    "vu-une-mouette"
+  ]
+ },
+ "jennifer-lopez": {
+  "nom": "Jennifer Lopez",
+  "sorties": [
+   "jennifer-lopez-accor-arena-2027",
+   "jennifer-lopez-plenitude-arena-2027"
   ]
  },
  "jeremie-lippmann": {
@@ -3198,12 +3097,6 @@
    "chiens"
   ]
  },
- "joelle-sambi": {
-  "nom": "Joëlle Sambi",
-  "sorties": [
-   "la-fete"
-  ]
- },
  "joey-mckneely": {
   "nom": "Joey McKneely",
   "sorties": [
@@ -3234,6 +3127,12 @@
    "josef-nadj-dialogues-dans-le-reve"
   ]
  },
+ "john-legend": {
+  "nom": "John Legend",
+  "sorties": [
+   "john-legend-olympia-2027"
+  ]
+ },
  "john-summit": {
   "nom": "John Summit",
   "sorties": [
@@ -3250,12 +3149,6 @@
   "nom": "Jolente De Keersmaeker",
   "sorties": [
    "vu-1-2-3-pocquelin"
-  ]
- },
- "jon-fosse": {
-  "nom": "Jon Fosse",
-  "sorties": [
-   "et-jamais-nous-ne-serons-separes"
   ]
  },
  "jonas-kaufmann": {
@@ -3359,12 +3252,6 @@
   "nom": "Julie Fuchs",
   "sorties": [
    "magdalena-creation"
-  ]
- },
- "julie-pouillon": {
-  "nom": "Julie Pouillon",
-  "sorties": [
-   "madame-de-sade"
   ]
  },
  "julie-sicard": {
@@ -3618,12 +3505,6 @@
    "histoire-du-soldat-tce"
   ]
  },
- "lamya-regragui": {
-  "nom": "Lamya Regragui",
-  "sorties": [
-   "madame-de-sade"
-  ]
- },
  "lang-lang": {
   "nom": "Lang Lang",
   "sorties": [
@@ -3793,6 +3674,12 @@
    "werther"
   ]
  },
+ "leon-bridges": {
+  "nom": "Leon Bridges",
+  "sorties": [
+   "leon-bridges-zenith-2027"
+  ]
+ },
  "leon-tolstoi": {
   "nom": "Léon Tolstoï",
   "sorties": [
@@ -3852,12 +3739,6 @@
   "sorties": [
    "hippolyte-et-aricie",
    "les-pecheurs-de-perles"
-  ]
- },
- "les-percussions-de-strasbourg": {
-  "nom": "Les Percussions de Strasbourg",
-  "sorties": [
-   "diskoteekki"
   ]
  },
  "les-siecles": {
@@ -4048,6 +3929,12 @@
    "vu-solidays-2024"
   ]
  },
+ "louise-bourgeois": {
+  "nom": "Louise Bourgeois",
+  "sorties": [
+   "louise-bourgeois-extreme-tension"
+  ]
+ },
  "louise-hemon": {
   "nom": "Louise Hémon",
   "sorties": [
@@ -4150,12 +4037,6 @@
    "le-canard-sauvage"
   ]
  },
- "mammar-benranou": {
-  "nom": "Mammar Benranou",
-  "sorties": [
-   "et-jamais-nous-ne-serons-separes"
-  ]
- },
  "manon-xardel": {
   "nom": "Manon Xardel",
   "sorties": [
@@ -4223,12 +4104,6 @@
    "oum"
   ]
  },
- "marcus-lindeen": {
-  "nom": "Marcus Lindeen",
-  "sorties": [
-   "piano-man"
-  ]
- },
  "marguerite-duras": {
   "nom": "Marguerite Duras",
   "sorties": [
@@ -4241,12 +4116,6 @@
   "sorties": [
    "berlin-mon-garcon",
    "miroir-de-nos-peines"
-  ]
- },
- "marianne-segol": {
-  "nom": "Marianne Ségol",
-  "sorties": [
-   "piano-man"
   ]
  },
  "marie-armelle-deguy": {
@@ -4301,12 +4170,6 @@
    "la-guerre-n-a-pas-un-visage-de-femme"
   ]
  },
- "marin-alsop": {
-  "nom": "Marin Alsop",
-  "sorties": [
-   "war-requiem-alsop"
-  ]
- },
  "marina-hands": {
   "nom": "Marina Hands",
   "sorties": [
@@ -4327,12 +4190,6 @@
    "marina-rebeka-jonas-kaufmann"
   ]
  },
- "marion-gomar": {
-  "nom": "Marion Gomar",
-  "sorties": [
-   "diskoteekki"
-  ]
- },
  "marius-von-mayenburg": {
   "nom": "Marius von Mayenburg",
   "sorties": [
@@ -4344,12 +4201,6 @@
   "nom": "Marivaux",
   "sorties": [
    "les-fausses-confidences"
-  ]
- },
- "markus-werba": {
-  "nom": "Markus Werba",
-  "sorties": [
-   "war-requiem-alsop"
   ]
  },
  "marlon-hoffstadt": {
@@ -4478,12 +4329,6 @@
    "mc-solaar-accor-arena-2028"
   ]
  },
- "melanie-thierry": {
-  "nom": "Mélanie Thierry",
-  "sorties": [
-   "madame-de-sade"
-  ]
- },
  "melissa-petit": {
   "nom": "Mélissa Petit",
   "sorties": [
@@ -4549,6 +4394,12 @@
    "une-odyssee"
   ]
  },
+ "michel-polnareff": {
+  "nom": "Michel Polnareff",
+  "sorties": [
+   "michel-polnareff-accor-arena-2027"
+  ]
+ },
  "michel-vuillermoz": {
   "nom": "Michel Vuillermoz",
   "sorties": [
@@ -4605,12 +4456,6 @@
    "vu-le-proces-pelicot"
   ]
  },
- "minh-tam-nguyen": {
-  "nom": "Minh-Tâm Nguyen",
-  "sorties": [
-   "diskoteekki"
-  ]
- },
  "miriam-feuersinger": {
   "nom": "Miriam Feuersinger",
   "sorties": [
@@ -4658,12 +4503,6 @@
    "la-fournaise",
    "les-fourberies-de-scapin",
    "ruy-blas"
-  ]
- },
- "morrissey": {
-  "nom": "Morrissey",
-  "sorties": [
-   "morrissey-seine-musicale"
   ]
  },
  "mosimann": {
@@ -4729,22 +4568,10 @@
    "romeo-et-juliette-jolly"
   ]
  },
- "nans-laborde-jourdaa": {
-  "nom": "Nans Laborde-Jourdàa",
-  "sorties": [
-   "piano-man"
-  ]
- },
  "natalia-bacalov": {
   "nom": "Natalia Bacalov",
   "sorties": [
    "vu-roberto-zucco"
-  ]
- },
- "natalya-romaniw": {
-  "nom": "Natalya Romaniw",
-  "sorties": [
-   "war-requiem-alsop"
   ]
  },
  "nathalie-garraud": {
@@ -4817,12 +4644,6 @@
    "faust"
   ]
  },
- "nicole-genovese": {
-  "nom": "Nicole Genovese",
-  "sorties": [
-   "diskoteekki"
-  ]
- },
  "nikolai-erdman": {
   "nom": "Nikolaï Erdman",
   "sorties": [
@@ -4843,10 +4664,10 @@
    "les-sept-peches-capitaux"
   ]
  },
- "niranjani-iyer": {
-  "nom": "Niranjani Iyer",
+ "ninho": {
+  "nom": "Ninho",
   "sorties": [
-   "piano-man"
+   "ninho-stade-de-france-2028"
   ]
  },
  "niska": {
@@ -4988,8 +4809,7 @@
    "joe-hisaishi-symphonique",
    "mahler-symphonie-des-mille-makela",
    "makela-argerich-capucon-triple-concerto",
-   "missa-solemnis-makela",
-   "war-requiem-alsop"
+   "missa-solemnis-makela"
   ]
  },
  "orchestre-du-conservatoire-de-paris": {
@@ -5024,12 +4844,6 @@
   "sorties": [
    "orelsan-accor-arena-2026",
    "vu-we-love-green-2023-vendredi"
-  ]
- },
- "oscar-van-rompay": {
-  "nom": "Oscar Van Rompay",
-  "sorties": [
-   "la-fete"
   ]
  },
  "oulaya-amamra": {
@@ -5266,12 +5080,6 @@
   "nom": "Philippe Torreton",
   "sorties": [
    "le-discours-d-un-roi"
-  ]
- },
- "phoebe-bridgers": {
-  "nom": "Phoebe Bridgers",
-  "sorties": [
-   "phoebe-bridgers-adidas-arena"
   ]
  },
  "phoenix": {
@@ -5690,8 +5498,7 @@
  "sarah-mainwaring": {
   "nom": "Sarah Mainwaring",
   "sorties": [
-   "food-court",
-   "neanderthal-repetitions-publiques"
+   "food-court"
   ]
  },
  "sasha-rau": {
@@ -5741,20 +5548,13 @@
  "scott-price": {
   "nom": "Scott Price",
   "sorties": [
-   "food-court",
-   "neanderthal-repetitions-publiques"
+   "food-court"
   ]
  },
  "sdm": {
   "nom": "SDM",
   "sorties": [
    "sdm-stade-de-france-2027"
-  ]
- },
- "sebastien-chassagne": {
-  "nom": "Sébastien Chassagne",
-  "sorties": [
-   "diskoteekki"
   ]
  },
  "sebastien-eveno": {
@@ -5899,12 +5699,6 @@
    "vu-art-majeur"
   ]
  },
- "simon-laherty": {
-  "nom": "Simon Laherty",
-  "sorties": [
-   "neanderthal-repetitions-publiques"
-  ]
- },
  "simon-rattle": {
   "nom": "Simon Rattle",
   "sorties": [
@@ -5956,22 +5750,10 @@
    "vu-brel"
   ]
  },
- "solene-arbel": {
-  "nom": "Solène Arbel",
-  "sorties": [
-   "et-jamais-nous-ne-serons-separes"
-  ]
- },
  "sophie-botte": {
   "nom": "Sophie Botte",
   "sorties": [
    "le-chien"
-  ]
- },
- "sophie-mihran": {
-  "nom": "Sophie Mihran",
-  "sorties": [
-   "madame-de-sade"
   ]
  },
  "sophie-verbeeck": {
@@ -5998,12 +5780,6 @@
   "nom": "Stan Douglas",
   "sorties": [
    "stan-douglas-parallax"
-  ]
- },
- "stanislas-nordey": {
-  "nom": "Stanislas Nordey",
-  "sorties": [
-   "madame-de-sade"
   ]
  },
  "stefan-astakhov": {
@@ -6220,12 +5996,6 @@
    "vu-un-tramway-nomme-desir"
   ]
  },
- "teruhisa-oshima": {
-  "nom": "Teruhisa Oshima",
-  "sorties": [
-   "noh-climax"
-  ]
- },
  "tg-stan": {
   "nom": "tg STAN",
   "sorties": [
@@ -6260,6 +6030,12 @@
   "nom": "The Necks",
   "sorties": [
    "food-court"
+  ]
+ },
+ "the-smashing-pumpkins": {
+  "nom": "The Smashing Pumpkins",
+  "sorties": [
+   "smashing-pumpkins-seine-musicale-2027"
   ]
  },
  "the-strokes": {
@@ -6302,6 +6078,7 @@
  "theodora": {
   "nom": "Theodora",
   "sorties": [
+   "theodora-accor-arena-2027",
    "vu-fete-de-l-humanite-2025-vendredi",
    "vu-theodora-zenith-2026"
   ]
@@ -6338,12 +6115,6 @@
   "nom": "Thierry Malandain",
   "sorties": [
    "correspondances-nocturnes"
-  ]
- },
- "thomas-atkins": {
-  "nom": "Thomas Atkins",
-  "sorties": [
-   "war-requiem-alsop"
   ]
  },
  "thomas-dolie": {
@@ -6729,12 +6500,6 @@
    "vu-la-parabole-du-seum-avignon"
   ]
  },
- "yann-boudaud": {
-  "nom": "Yann Boudaud",
-  "sorties": [
-   "et-jamais-nous-ne-serons-separes"
-  ]
- },
  "yoann-bourgeois": {
   "nom": "Yoann Bourgeois",
   "sorties": [
@@ -6746,12 +6511,6 @@
   "sorties": [
    "le-suicide",
    "ruy-blas"
-  ]
- },
- "youn-sun-nah": {
-  "nom": "Youn Sun Nah",
-  "sorties": [
-   "youn-sun-nah-seine-musicale-2026"
   ]
  },
  "yousef-sbieh": {
@@ -6775,7 +6534,6 @@
  "yukio-mishima": {
   "nom": "Yukio Mishima",
   "sorties": [
-   "madame-de-sade",
    "seppuku"
   ]
  },

@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-04",
+ "maj": "2026-12-16",
  "sorties": [
   {
    "id": "10-000-langages-pour-en-faire-un",
@@ -801,52 +801,6 @@
    ]
   },
   {
-   "id": "ces-filles-qu-on-attend",
-   "titre": "Ces filles qu'on attend",
-   "categorie": "Théâtre",
-   "artistes": [
-    {
-     "nom": "Claudine Galea",
-     "role": "auteur"
-    },
-    {
-     "nom": "Elsa Granat",
-     "role": "mise en scène"
-    },
-    {
-     "nom": "Ambre Febvre",
-     "role": "interprète"
-    },
-    {
-     "nom": "Benoît Seguin",
-     "role": "interprète"
-    },
-    {
-     "nom": "Annabelle Simon",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "tgp",
-   "salle": "",
-   "debut": "2026-11-18",
-   "fin": "2026-11-29",
-   "datesTexte": "18 – 29 nov. 2026, relâche le mardi",
-   "horaires": "20h, sam. 17h30, dim. 15h30 ; 1h15",
-   "note": 2,
-   "calcul": "C1 N1 H0",
-   "pronostic": true,
-   "pourquoi": "Création.",
-   "lien": "https://tgp.theatregerardphilipe.com/spectacle/ces-filles-quon-attend-2/",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": [],
-   "relaches": [
-    "mar"
-   ]
-  },
-  {
    "id": "chante-et-tais-toi",
    "titre": "Chante et tais-toi",
    "categorie": "Comédie musicale",
@@ -1353,57 +1307,6 @@
    ]
   },
   {
-   "id": "diskoteekki",
-   "titre": "Diskoteekki",
-   "categorie": "Théâtre",
-   "artistes": [
-    {
-     "nom": "Nicole Genovese",
-     "role": "auteur"
-    },
-    {
-     "nom": "Claude Vanessa",
-     "role": "mise en scène"
-    },
-    {
-     "nom": "Minh-Tâm Nguyen",
-     "role": "compositeur"
-    },
-    {
-     "nom": "Jeanne Alechinsky",
-     "role": "chorégraphie"
-    },
-    {
-     "nom": "Les Percussions de Strasbourg",
-     "role": "interprète"
-    },
-    {
-     "nom": "Sébastien Chassagne",
-     "role": "interprète"
-    },
-    {
-     "nom": "Marion Gomar",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "rond-point",
-   "salle": "",
-   "debut": "2026-11-18",
-   "fin": "2026-11-22",
-   "datesTexte": "18 – 22 nov. 2026",
-   "horaires": "21h, sam. 20h, dim. 17h",
-   "note": 2,
-   "calcul": "C1 N1 H0",
-   "pronostic": true,
-   "pourquoi": "Théâtre musical avec les Percussions de Strasbourg.",
-   "lien": "https://www.theatredurondpoint.fr/fr/programmation/saison-26-27/theatre/diskoteekki-1",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": []
-  },
-  {
    "id": "don-giovanni",
    "titre": "Don Giovanni",
    "categorie": "Opéra",
@@ -1539,80 +1442,6 @@
    "relaches": [
     "lun"
    ]
-  },
-  {
-   "id": "esdeekid",
-   "titre": "EsDeeKid",
-   "categorie": "Concert",
-   "artistes": [
-    {
-     "nom": "EsDeeKid",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "olympia",
-   "salle": "",
-   "debut": "2026-11-27",
-   "fin": "2026-11-27",
-   "datesTexte": "ven. 27 nov. 2026",
-   "horaires": "20h",
-   "note": 2,
-   "calcul": "C1 N1 H1",
-   "pronostic": false,
-   "pourquoi": "Le rappeur de Liverpool en concert à l’Olympia.",
-   "lien": "https://www.olympiahall.com/agenda/esdeekid/",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": []
-  },
-  {
-   "id": "et-jamais-nous-ne-serons-separes",
-   "titre": "Et jamais nous ne serons séparés",
-   "categorie": "Théâtre",
-   "artistes": [
-    {
-     "nom": "Jon Fosse",
-     "role": "auteur"
-    },
-    {
-     "nom": "Daniel Jeanneteau",
-     "role": "mise en scène"
-    },
-    {
-     "nom": "Mammar Benranou",
-     "role": "mise en scène"
-    },
-    {
-     "nom": "Solène Arbel",
-     "role": "interprète"
-    },
-    {
-     "nom": "Yann Boudaud",
-     "role": "interprète"
-    },
-    {
-     "nom": "Dominique Reymond",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "t2g",
-   "salle": "",
-   "debut": "2026-11-27",
-   "fin": "2026-12-03",
-   "datesTexte": "27 nov. – 3 déc. 2026",
-   "horaires": "1h30",
-   "note": 2,
-   "calcul": "C1 N2 H0",
-   "pronostic": false,
-   "pourquoi": "1h30.",
-   "lien": "https://theatredegennevilliers.fr/la-saison/programmation/et-jamais-nous-ne-serons-separes-2",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": []
   },
   {
    "id": "faust",
@@ -2779,65 +2608,6 @@
    "pronostic": false,
    "pourquoi": "",
    "lien": "https://www.operadeparis.fr/saison-26-27/opera/la-clemence-de-titus",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": []
-  },
-  {
-   "id": "la-fete",
-   "titre": "La Fête",
-   "categorie": "Théâtre",
-   "artistes": [
-    {
-     "nom": "Anne-Cécile Vandalem",
-     "role": "mise en scène"
-    },
-    {
-     "nom": "Anne-Cécile Vandalem",
-     "role": "auteur"
-    },
-    {
-     "nom": "Joëlle Sambi",
-     "role": "auteur"
-    },
-    {
-     "nom": "Anne-Cécile Vandalem",
-     "role": "interprète"
-    },
-    {
-     "nom": "Habib Ben Tanfous",
-     "role": "interprète"
-    },
-    {
-     "nom": "Anne-Pascale Clairembourg",
-     "role": "interprète"
-    },
-    {
-     "nom": "Arne De Tremerie",
-     "role": "interprète"
-    },
-    {
-     "nom": "François Ebouele",
-     "role": "interprète"
-    },
-    {
-     "nom": "Oscar Van Rompay",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "nanterre-amandiers",
-   "salle": "Grande Salle",
-   "debut": "2026-11-19",
-   "fin": "2026-11-29",
-   "datesTexte": "19 – 29 nov. 2026",
-   "horaires": "2h45 environ ; dès 15 ans",
-   "note": 2,
-   "calcul": "C1 N2 H1",
-   "pronostic": true,
-   "pourquoi": "Grande salle.",
-   "lien": "https://nanterre-amandiers.com/saison/saison-2026-2027/la-fete",
    "billetterie": null,
    "publicJeune": false,
    "leonardYVa": false,
@@ -4519,91 +4289,6 @@
    ]
   },
   {
-   "id": "madame-de-sade",
-   "titre": "Madame de Sade",
-   "categorie": "Théâtre",
-   "artistes": [
-    {
-     "nom": "Yukio Mishima",
-     "role": "auteur"
-    },
-    {
-     "nom": "Stanislas Nordey",
-     "role": "mise en scène"
-    },
-    {
-     "nom": "Mélanie Thierry",
-     "role": "interprète"
-    },
-    {
-     "nom": "Anne Brochet",
-     "role": "interprète"
-    },
-    {
-     "nom": "Sophie Mihran",
-     "role": "interprète"
-    },
-    {
-     "nom": "Julie Pouillon",
-     "role": "interprète"
-    },
-    {
-     "nom": "Lamya Regragui",
-     "role": "interprète"
-    },
-    {
-     "nom": "Claire Toubin",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "bouffes-du-nord",
-   "salle": "",
-   "debut": "2026-11-17",
-   "fin": "2026-11-22",
-   "datesTexte": "jusqu’au 22 nov. 2026, relâche le lundi",
-   "horaires": "20h, dim. 16h",
-   "note": 2,
-   "calcul": "C1 N2 H0",
-   "pronostic": false,
-   "pourquoi": "Mishima, par Anne Brochet.",
-   "lien": "https://www.bouffesdunord.com/fr/la-saison/madame-de-sade",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": [],
-   "relaches": [
-    "lun"
-   ]
-  },
-  {
-   "id": "madeleine-tornade",
-   "titre": "Mais où est donc passée Madeleine Tornade ?",
-   "categorie": "Théâtre",
-   "artistes": [
-    {
-     "nom": "Antoine Heuillet",
-     "role": "mise en scène"
-    }
-   ],
-   "lieuId": "nanterre-amandiers",
-   "salle": "Petite Salle",
-   "debut": "2026-11-26",
-   "fin": "2026-12-05",
-   "datesTexte": "26 nov. – 5 déc. 2026",
-   "horaires": "1h",
-   "note": 1,
-   "calcul": "C0 N0 H0",
-   "pronostic": true,
-   "pourquoi": "Petite salle.",
-   "lien": "https://nanterre-amandiers.com/saison/saison-2026-2027/mais-ou-est-donc-passee-madeleine-tornade",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "ecarte",
-   "offres": []
-  },
-  {
    "id": "magdalena-creation",
    "titre": "Magdalena",
    "categorie": "Opéra",
@@ -5039,49 +4724,6 @@
    "offres": []
   },
   {
-   "id": "neanderthal-repetitions-publiques",
-   "titre": "NEANDERTHAL, répétitions publiques",
-   "categorie": "Théâtre",
-   "artistes": [
-    {
-     "nom": "Back to Back Theatre",
-     "role": "compagnie"
-    },
-    {
-     "nom": "Bruce Gladwin",
-     "role": "mise en scène"
-    },
-    {
-     "nom": "Simon Laherty",
-     "role": "interprète"
-    },
-    {
-     "nom": "Scott Price",
-     "role": "interprète"
-    },
-    {
-     "nom": "Sarah Mainwaring",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "odeon",
-   "salle": "Odéon Paris 6",
-   "debut": "2026-11-10",
-   "fin": "2026-11-28",
-   "datesTexte": "10 – 28 nov. 2026, 14h – 16h",
-   "horaires": "14h – 16h",
-   "note": 2,
-   "calcul": "C1 N2 H0",
-   "pronostic": false,
-   "pourquoi": "Gratuit sur réservation.",
-   "lien": "https://www.festival-automne.com/en/edition-2026/back-to-back-theatre-neanderthal-histoires-du-theatre-viii",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": []
-  },
-  {
    "id": "nocturne-parade",
    "titre": "Nocturne (Parade)",
    "categorie": "Théâtre",
@@ -5116,41 +4758,6 @@
    "lien": "https://theatredegennevilliers.fr/la-saison/programmation/nocturne-parade",
    "billetterie": null,
    "publicJeune": true,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": []
-  },
-  {
-   "id": "noh-climax",
-   "titre": "Noh Climax",
-   "categorie": "Théâtre",
-   "artistes": [
-    {
-     "nom": "Hiroshi Sugimoto",
-     "role": "mise en scène"
-    },
-    {
-     "nom": "Atsuo Kanze",
-     "role": "interprète"
-    },
-    {
-     "nom": "Teruhisa Oshima",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "theatre-de-la-ville",
-   "salle": "Abbesses",
-   "debut": "2026-12-03",
-   "fin": "2026-12-06",
-   "datesTexte": "3 – 6 déc. 2026",
-   "horaires": "20h, matinées sam. et dim. à 15h",
-   "note": 3,
-   "calcul": "C1 N3 H1",
-   "pronostic": true,
-   "pourquoi": "Création mondiale, avec Atsuo Kanze.",
-   "lien": "https://www.theatredelaville-paris.com/fr/spectacles/saison-26-27/theatre/hiroshi-sugimoto-noh-climax",
-   "billetterie": null,
-   "publicJeune": false,
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": []
@@ -5344,57 +4951,6 @@
    "pronostic": false,
    "pourquoi": "Six danseurs et deux musiciens autour d'Oum Kalthoum.",
    "lien": "https://www.theatredurondpoint.fr/fr/programmation/saison-26-27/danse/oum",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": []
-  },
-  {
-   "id": "piano-man",
-   "titre": "Piano Man",
-   "categorie": "Théâtre",
-   "artistes": [
-    {
-     "nom": "Marcus Lindeen",
-     "role": "mise en scène"
-    },
-    {
-     "nom": "Marianne Ségol",
-     "role": "artiste"
-    },
-    {
-     "nom": "Marcus Lindeen",
-     "role": "auteur"
-    },
-    {
-     "nom": "Nans Laborde-Jourdàa",
-     "role": "interprète"
-    },
-    {
-     "nom": "Niranjani Iyer",
-     "role": "interprète"
-    },
-    {
-     "nom": "Anthony Bambury",
-     "role": "interprète"
-    },
-    {
-     "nom": "Bridget O’Loughlin",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "nanterre-amandiers",
-   "salle": "Petite Salle",
-   "debut": "2026-11-12",
-   "fin": "2026-11-22",
-   "datesTexte": "12 – 22 nov. 2026",
-   "horaires": "1h20 ; sam. 14 et 21 à 18h30, dim. 22 à 15h30",
-   "note": 2,
-   "calcul": "C1 N1 H0",
-   "pronostic": false,
-   "pourquoi": "Théâtre documentaire.",
-   "lien": "https://nanterre-amandiers.com/saison/saison-2026-2027/piano-man",
    "billetterie": null,
    "publicJeune": false,
    "leonardYVa": false,
@@ -6660,32 +6216,6 @@
    ]
   },
   {
-   "id": "un-peu-pour-mon-cur",
-   "titre": "Un peu pour mon cœur…",
-   "categorie": "Danse",
-   "artistes": [
-    {
-     "nom": "Dalila Belaza",
-     "role": "chorégraphie"
-    }
-   ],
-   "lieuId": "chaillot",
-   "salle": "",
-   "debut": "2026-11-25",
-   "fin": "2026-11-28",
-   "datesTexte": "25 – 28 nov. 2026",
-   "note": 2,
-   "calcul": "C1 N1 H0",
-   "pronostic": true,
-   "pourquoi": "Création, au Théâtre de la Ville.",
-   "lien": "https://theatre-chaillot.fr/fr/programmation",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": []
-  },
-  {
    "id": "une-odyssee",
    "titre": "Une odyssée",
    "categorie": "Théâtre",
@@ -7797,57 +7327,6 @@
     "2027-02-24"
    ],
    "etat": "dernieres-places"
-  },
-  {
-   "id": "war-requiem-alsop",
-   "titre": "War Requiem",
-   "categorie": "Concert",
-   "sousGenre": "Musique sacrée",
-   "artistes": [
-    {
-     "nom": "Benjamin Britten",
-     "role": "compositeur"
-    },
-    {
-     "nom": "Marin Alsop",
-     "role": "direction musicale"
-    },
-    {
-     "nom": "Orchestre de Paris",
-     "role": "interprète"
-    },
-    {
-     "nom": "Chœur de l’Orchestre de Paris",
-     "role": "interprète"
-    },
-    {
-     "nom": "Natalya Romaniw",
-     "role": "interprète"
-    },
-    {
-     "nom": "Thomas Atkins",
-     "role": "interprète"
-    },
-    {
-     "nom": "Markus Werba",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "philharmonie",
-   "salle": "Grande salle Pierre Boulez",
-   "debut": "2026-11-26",
-   "fin": "2026-11-27",
-   "horaires": "20h",
-   "note": 3,
-   "calcul": "C1 N2 H1 +Chef-d’œuvre",
-   "pronostic": true,
-   "pourquoi": "Le requiem pacifiste de Britten, rarement donné, par Marin Alsop et l’Orchestre de Paris.",
-   "lien": "https://philharmoniedeparis.fr/fr/node/7098",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": []
   },
   {
    "id": "lso-rattle-john-adams",
@@ -11189,34 +10668,6 @@
    "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/355668-bonobo-in-concert-in-paris-two-dates-in-march-2027"
   },
   {
-   "id": "youn-sun-nah-seine-musicale-2026",
-   "titre": "Youn Sun Nah – Lost Pieces",
-   "categorie": "Concert",
-   "sousGenre": "Jazz",
-   "artistes": [
-    {
-     "nom": "Youn Sun Nah",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "seine-musicale",
-   "salle": "",
-   "debut": "2026-11-25",
-   "fin": "2026-11-25",
-   "note": 2,
-   "calcul": "C1 N2 H1",
-   "pronostic": true,
-   "pourquoi": "La chanteuse coréenne et son quartet à l’Auditorium de La Seine Musicale, un soir.",
-   "lien": "https://www.laseinemusicale.com/",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": [],
-   "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/358370-youn-sun-nah-and-her-quartet-at-la-seine-musicale-the-pop-turn-of-lost-pieces",
-   "horaires": "20h30"
-  },
-  {
    "id": "ricky-gervais-legend",
    "titre": "Ricky Gervais – Legend",
    "categorie": "Humour",
@@ -11889,7 +11340,6 @@
     }
    ],
    "billetterie": "https://www.ticketmaster.fr/fr/manifestation/diana-krall-billet/idmanif/679739/idseance/4464424",
-   "nouveau": true,
    "pronostic": true,
    "id": "diana-krall-olympia-2027",
    "titre": "Diana Krall",
@@ -11929,7 +11379,6 @@
     }
    ],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": true,
    "id": "mika-live-in-cartoon-motion-2027",
    "titre": "Mika – Live in Cartoon Motion",
@@ -11957,7 +11406,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": true,
    "id": "veronique-sanson-seine-musicale-2026",
    "titre": "Véronique Sanson",
@@ -11991,7 +11439,6 @@
     }
    ],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": true,
    "id": "veronique-sanson-seine-musicale-2027",
    "titre": "Véronique Sanson",
@@ -12013,34 +11460,6 @@
    "source": "https://www.jamapp.fr/salle/la-seine-musicale-grande-seine"
   },
   {
-   "sousGenre": "Folk-rock",
-   "salle": "",
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": [],
-   "billetterie": null,
-   "nouveau": true,
-   "pronostic": false,
-   "id": "phoebe-bridgers-adidas-arena",
-   "titre": "Phoebe Bridgers",
-   "categorie": "Concert",
-   "artistes": [
-    {
-     "nom": "Phoebe Bridgers",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "adidas-arena",
-   "debut": "2026-12-04",
-   "fin": "2026-12-04",
-   "note": 3,
-   "calcul": "C2 N2 H1",
-   "pourquoi": "Seule date française de la tournée européenne de la songwriter américaine.",
-   "lien": "https://www.ticketmaster.fr/fr/manifestation/resultat?ipSearch=Phoebe%20Bridgers",
-   "source": "https://www.jamapp.fr/salle/adidas-arena"
-  },
-  {
    "sousGenre": "Jazz",
    "salle": "",
    "publicJeune": false,
@@ -12048,7 +11467,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": false,
    "id": "ezra-collective-zenith",
    "titre": "Ezra Collective",
@@ -12077,7 +11495,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": false,
    "id": "hayley-williams-zenith",
    "titre": "Hayley Williams",
@@ -12098,34 +11515,6 @@
    "source": "https://www.jamapp.fr/salle/zenith-paris-la-villette"
   },
   {
-   "sousGenre": "Rock",
-   "salle": "Grande Seine",
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": [],
-   "billetterie": null,
-   "nouveau": true,
-   "pronostic": true,
-   "id": "morrissey-seine-musicale",
-   "titre": "Morrissey",
-   "categorie": "Concert",
-   "artistes": [
-    {
-     "nom": "Morrissey",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "seine-musicale",
-   "debut": "2026-12-03",
-   "fin": "2026-12-03",
-   "note": 2,
-   "calcul": "C0 N3 H1",
-   "pourquoi": "Seule date française de l’ancien chanteur des Smiths.",
-   "lien": "https://www.ticketmaster.fr/fr/manifestation/resultat?ipSearch=Morrissey",
-   "source": "https://www.jamapp.fr/salle/la-seine-musicale-grande-seine"
-  },
-  {
    "sousGenre": "Pop",
    "salle": "",
    "publicJeune": false,
@@ -12133,7 +11522,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": true,
    "id": "sebastien-tellier-pleyel",
    "titre": "Sébastien Tellier",
@@ -12161,7 +11549,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": true,
    "id": "take-that-zenith-2027",
    "titre": "Take That",
@@ -12195,7 +11582,6 @@
     }
    ],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": true,
    "id": "pleymo-zenith-2027",
    "titre": "Pleymo",
@@ -12235,7 +11621,6 @@
     }
    ],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": true,
    "id": "chase-atlantic-accor-arena",
    "titre": "Chase Atlantic – Don’t Look Down Tour",
@@ -12264,7 +11649,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": true,
    "id": "king-gizzard-zenith-2027",
    "titre": "King Gizzard & The Lizard Wizard",
@@ -12293,7 +11677,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": true,
    "id": "roberto-alagna-partenopeo",
    "titre": "Roberto Alagna – Partenopeo",
@@ -12326,7 +11709,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": true,
    "id": "valerie-lemercier-olympia-2026",
    "titre": "Valérie Lemercier",
@@ -12362,7 +11744,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": true,
    "id": "gla55-de-keersmaeker",
    "titre": "GLA55",
@@ -12409,7 +11790,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": false,
    "id": "brel-de-keersmaeker-suresnes",
    "titre": "Brel",
@@ -12446,7 +11826,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": false,
    "id": "kurt-schwitters-le-chaos-monde",
    "titre": "Kurt Schwitters. Le chaos-monde. 1918-1948",
@@ -12486,7 +11865,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": false,
    "id": "gustave-fayet-flv",
    "titre": "Gustave Fayet. Collectionneur – Créateur",
@@ -12538,7 +11916,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": true,
    "id": "mika-ninagawa-grand-palais",
    "titre": "Mika Ninagawa with EiM. Alive with Shadows",
@@ -12585,7 +11962,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": true,
    "id": "le-monde-de-viktor-rolf",
    "titre": "Le monde de Viktor&Rolf. 30 ans de haute couture",
@@ -12625,7 +12001,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": true,
    "id": "we-love-green-2027",
    "titre": "We Love Green 2027 – vendredi",
@@ -12673,7 +12048,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": false,
    "id": "we-love-green-2027-samedi",
    "titre": "We Love Green 2027 – samedi",
@@ -12713,7 +12087,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": true,
    "id": "off-track-2027-vendredi",
    "titre": "Off Track 2027 – vendredi",
@@ -12756,7 +12129,6 @@
     }
    ],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": true,
    "id": "noah-kahan-off-track-2027",
    "titre": "Off Track 2027 – samedi",
@@ -12792,7 +12164,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": true,
    "id": "off-track-2027-mardi",
    "titre": "Off Track 2027 – mardi",
@@ -12820,7 +12191,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": true,
    "id": "off-track-2027",
    "titre": "Off Track 2027 – jeudi",
@@ -12849,7 +12219,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": true,
    "id": "hyper-weekend-festival-2027",
    "titre": "Hyper Weekend Festival 2027 – vendredi",
@@ -12889,7 +12258,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": true,
    "id": "hyper-weekend-festival-2027-samedi",
    "titre": "Hyper Weekend Festival 2027 – samedi",
@@ -12929,7 +12297,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": true,
    "id": "hyper-weekend-festival-2027-dimanche",
    "titre": "Hyper Weekend Festival 2027 – dimanche",
@@ -12948,6 +12315,481 @@
    "pourquoi": "Pomme crée « Chansons (tristes) pour 4 harpes ».",
    "lien": "https://www.maisondelaradioetdelamusique.fr/lhyper-weekend-festival-de-radio-france-2027",
    "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/265366-hyper-weekend-festival-2027-in-paris-pomme-syd-matters-and-more-of-the-lineup"
+  },
+  {
+   "sousGenre": "Pop",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [
+    {
+     "type": "Vente générale",
+     "vente": "2026-12-16T15:00",
+     "venteApprox": false
+    }
+   ],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "theodora-accor-arena-2027",
+   "titre": "Theodora – Sexy Tour 4 Life",
+   "categorie": "Concert",
+   "artistes": [
+    {
+     "nom": "Theodora",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "accor-arena",
+   "debut": "2027-12-13",
+   "fin": "2027-12-14",
+   "horaires": "20h",
+   "note": 2,
+   "calcul": "C1 N2 H1",
+   "pourquoi": "Deux soirs à l’Accor Arena, un an après ses Zénith.",
+   "lien": "https://www.ticketmaster.fr/fr/manifestation/theodora-billet/idmanif/681961/idseance/4482853",
+   "source": "https://www.jamapp.fr/salle/accor-arena"
+  },
+  {
+   "sousGenre": "Rap",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "ninho-stade-de-france-2028",
+   "titre": "Ninho au Stade de France",
+   "categorie": "Concert",
+   "artistes": [
+    {
+     "nom": "Ninho",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "stade-de-france",
+   "debut": "2028-04-15",
+   "fin": "2028-04-23",
+   "relaches": [
+    "2028-04-17",
+    "2028-04-18",
+    "2028-04-19"
+   ],
+   "datesTexte": "15, 16, 20, 21, 22 et 23 avr. 2028",
+   "horaires": "20h",
+   "note": 3,
+   "calcul": "C1 N2 H2",
+   "pourquoi": "Six soirs annoncés au Stade de France en avril 2028.",
+   "lien": "https://www.ticketmaster.fr/fr/manifestation/ninho-billet/idmanif/680648",
+   "source": "https://www.jamapp.fr/salle/stade-de-france"
+  },
+  {
+   "sousGenre": "Soul",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "john-legend-olympia-2027",
+   "titre": "John Legend – Muse Tour",
+   "categorie": "Concert",
+   "artistes": [
+    {
+     "nom": "John Legend",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "olympia",
+   "debut": "2027-05-03",
+   "fin": "2027-05-04",
+   "note": 3,
+   "calcul": "C1 N3 H2",
+   "pourquoi": "Deux soirs à l’Olympia, une salle rare pour la star américaine.",
+   "lien": "https://www.ticketmaster.fr/fr/manifestation/john-legend-muse-tour-billet/idmanif/676145/idseance/4474346",
+   "source": "https://www.jamapp.fr/salle/l-olympia"
+  },
+  {
+   "sousGenre": "Jazz",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "herbie-hancock-pleyel-2027",
+   "titre": "Herbie Hancock",
+   "categorie": "Concert",
+   "artistes": [
+    {
+     "nom": "Herbie Hancock",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "salle-pleyel",
+   "debut": "2027-06-21",
+   "fin": "2027-06-21",
+   "note": 3,
+   "calcul": "C1 N3 H1",
+   "pourquoi": "Le pianiste, légende du jazz, à la Salle Pleyel.",
+   "lien": "https://www.ticketmaster.fr/fr/manifestation/herbie-hancock-billet/idmanif/680533/idseance/4468341",
+   "source": "https://www.jamapp.fr/salle/salle-pleyel"
+  },
+  {
+   "sousGenre": "Soul",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [
+    {
+     "type": "Vente générale",
+     "vente": "2026-12-17T10:00",
+     "venteApprox": false
+    }
+   ],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "leon-bridges-zenith-2027",
+   "titre": "Leon Bridges",
+   "categorie": "Concert",
+   "artistes": [
+    {
+     "nom": "Leon Bridges",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "zenith-paris",
+   "debut": "2027-07-05",
+   "fin": "2027-07-05",
+   "horaires": "20h",
+   "note": 2,
+   "calcul": "C1 N2 H1",
+   "pourquoi": "Seule date parisienne du chanteur soul texan.",
+   "lien": "https://www.ticketmaster.fr/fr/manifestation/leon-bridges-billet/idmanif/682120/idseance/4483232",
+   "source": "https://www.jamapp.fr/billetterie"
+  },
+  {
+   "sousGenre": "Pop",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "jennifer-lopez-accor-arena-2027",
+   "titre": "Jennifer Lopez",
+   "categorie": "Concert",
+   "artistes": [
+    {
+     "nom": "Jennifer Lopez",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "accor-arena",
+   "debut": "2027-06-14",
+   "fin": "2027-06-14",
+   "note": 2,
+   "calcul": "C0 N3 H1",
+   "pourquoi": "Retour de la star américaine à Bercy.",
+   "lien": "https://www.ticketmaster.fr/fr/manifestation/jennifer-lopez-billet/idmanif/680780/idseance/4469704",
+   "source": "https://www.jamapp.fr/salle/accor-arena"
+  },
+  {
+   "sousGenre": "Pop",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "jennifer-lopez-plenitude-arena-2027",
+   "titre": "Jennifer Lopez",
+   "categorie": "Concert",
+   "artistes": [
+    {
+     "nom": "Jennifer Lopez",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "paris-la-defense-arena",
+   "debut": "2027-06-24",
+   "fin": "2027-06-24",
+   "horaires": "20h",
+   "note": 2,
+   "calcul": "C0 N3 H1",
+   "pourquoi": "Seconde date francilienne, à Nanterre.",
+   "lien": "https://www.ticketmaster.fr/fr/manifestation/jennifer-lopez-billet/idmanif/681675",
+   "source": "https://www.jamapp.fr/salle/plenitude-arena"
+  },
+  {
+   "sousGenre": "Chanson",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "michel-polnareff-accor-arena-2027",
+   "titre": "Michel Polnareff",
+   "categorie": "Concert",
+   "artistes": [
+    {
+     "nom": "Michel Polnareff",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "accor-arena",
+   "debut": "2027-11-04",
+   "fin": "2027-11-04",
+   "note": 2,
+   "calcul": "C0 N3 H1",
+   "pourquoi": "Retour à Bercy de la légende de la chanson française.",
+   "lien": "https://www.ticketmaster.fr/fr/resultat?ipSearch=Michel%20Polnareff",
+   "source": "https://www.jamapp.fr/salle/accor-arena"
+  },
+  {
+   "sousGenre": "Rock",
+   "salle": "Grande Seine",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "smashing-pumpkins-seine-musicale-2027",
+   "titre": "The Smashing Pumpkins",
+   "categorie": "Concert",
+   "artistes": [
+    {
+     "nom": "The Smashing Pumpkins",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "seine-musicale",
+   "debut": "2027-06-22",
+   "fin": "2027-06-22",
+   "note": 2,
+   "calcul": "C0 N3 H1",
+   "pourquoi": "Le groupe de Billy Corgan à La Seine Musicale.",
+   "lien": "https://www.ticketmaster.fr/fr/resultat?ipSearch=Smashing%20Pumpkins",
+   "source": "https://www.jamapp.fr/salle/la-seine-musicale-grande-seine"
+  },
+  {
+   "sousGenre": "Rap",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [
+    {
+     "type": "Vente générale",
+     "vente": "2026-12-16T10:00",
+     "venteApprox": false
+    }
+   ],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "chance-the-rapper-elysee-montmartre",
+   "titre": "Chance The Rapper",
+   "categorie": "Concert",
+   "artistes": [
+    {
+     "nom": "Chance The Rapper",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "elysee-montmartre",
+   "debut": "2027-04-29",
+   "fin": "2027-04-29",
+   "horaires": "20h",
+   "note": 3,
+   "calcul": "C1 N2 H2",
+   "pourquoi": "Le rappeur de Chicago dans une salle de 1 200 places.",
+   "lien": "https://www.ticketmaster.fr/fr/resultat?ipSearch=Chance%20The%20Rapper",
+   "source": "https://www.jamapp.fr/salle/elysee-montmartre"
+  },
+  {
+   "sousGenre": "Dessin",
+   "salle": "Galeries Mansart et Pigott",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": false,
+   "id": "louise-bourgeois-extreme-tension",
+   "titre": "Louise Bourgeois. Extrême tension. Dessins et gravures",
+   "categorie": "Exposition",
+   "artistes": [
+    {
+     "nom": "Louise Bourgeois",
+     "role": "artiste"
+    }
+   ],
+   "lieuId": "bnf-richelieu",
+   "debut": "2026-10-20",
+   "fin": "2027-02-21",
+   "relaches": [
+    "lun",
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "horaires": "mar. 10h–20h, mer.–dim. 10h–18h",
+   "note": 3,
+   "calcul": "C1 N3 H1",
+   "pourquoi": "Dessins et gravures de Louise Bourgeois, avec le Centre Pompidou.",
+   "lien": "https://www.bnf.fr/fr/agenda/louise-bourgeois-extreme-tension",
+   "expo": {
+    "type": "musee",
+    "nocturnes": [
+     "mar"
+    ],
+    "gratuit": false,
+    "jeunes": null,
+    "creneau": false,
+    "source": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/349031-louise-bourgeois-exhibition-at-the-bnf-drawings-etchings-and-nerves-laid-bare",
+    "ajouteLe": "2026-12-16",
+    "tarif": "15 €"
+   },
+   "source": "https://www.bnf.fr/fr/agenda/louise-bourgeois-extreme-tension"
+  },
+  {
+   "sousGenre": "Peinture",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "vallotton-la-comedie-humaine",
+   "titre": "Vallotton. La comédie humaine",
+   "categorie": "Exposition",
+   "artistes": [
+    {
+     "nom": "Félix Vallotton",
+     "role": "artiste"
+    }
+   ],
+   "lieuId": "jacquemart-andre",
+   "debut": "2027-02-26",
+   "fin": "2027-08-01",
+   "note": 2,
+   "calcul": "C1 N2 H1",
+   "pourquoi": "Une soixantaine de peintures, gravures et illustrations sur les rapports humains vus par Vallotton.",
+   "lien": "https://www.musee-jacquemart-andre.com/fr",
+   "expo": {
+    "type": "musee",
+    "nocturnes": [],
+    "gratuit": false,
+    "jeunes": null,
+    "creneau": false,
+    "source": "https://www.parisbouge.com/events/350931",
+    "ajouteLe": "2026-12-16"
+   },
+   "source": "https://www.musee-jacquemart-andre.com/fr"
+  },
+  {
+   "sousGenre": "Peinture",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "vuillard-theatres-intimes",
+   "titre": "Vuillard. Théâtres intimes",
+   "categorie": "Exposition",
+   "artistes": [
+    {
+     "nom": "Édouard Vuillard",
+     "role": "artiste"
+    }
+   ],
+   "lieuId": "musee-orsay",
+   "debut": "2027-03-23",
+   "fin": "2027-07-25",
+   "relaches": [
+    "lun"
+   ],
+   "note": 2,
+   "calcul": "C1 N2 H1",
+   "pourquoi": "Vuillard et sa passion pour le théâtre.",
+   "lien": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/edouard-vuillard",
+   "expo": {
+    "type": "musee",
+    "nocturnes": [
+     "jeu"
+    ],
+    "gratuit": false,
+    "jeunes": "gratuit-ue-18-25",
+    "creneau": false,
+    "source": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/358453-vuillard-at-the-musee-d-orsay-a-major-exhibition-on-his-passion-for-theater",
+    "ajouteLe": "2026-12-16"
+   },
+   "source": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/edouard-vuillard"
+  },
+  {
+   "sousGenre": "Peinture",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [
+    {
+     "type": "Ouverture de la billetterie",
+     "vente": "2027-01-19",
+     "venteApprox": false
+    }
+   ],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "id": "collection-bemberg-grand-palais",
+   "titre": "Collection Bemberg. Chefs-d’œuvre de Véronèse à Bonnard",
+   "categorie": "Exposition",
+   "artistes": [],
+   "lieuId": "grand-palais",
+   "debut": "2027-05-12",
+   "fin": "2027-09-12",
+   "relaches": [
+    "lun"
+   ],
+   "note": 2,
+   "calcul": "C1 N2 H1",
+   "pourquoi": "La collection de la fondation toulousaine, de Véronèse à Bonnard, présentée à Paris.",
+   "lien": "https://www.grandpalais.fr/fr/programme",
+   "expo": {
+    "type": "musee",
+    "nocturnes": [],
+    "gratuit": false,
+    "jeunes": null,
+    "creneau": false,
+    "source": "https://www.paris.fr/evenements/collection-bemberg-chefs-d-oeuvre-de-veronese-a-bonnard-127408",
+    "ajouteLe": "2026-12-16"
+   },
+   "source": "https://www.grandpalais.fr/fr/programme"
   }
  ]
 }

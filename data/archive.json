@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29",
+ "maj": "2026-12-16",
  "sorties": [
   {
    "id": "la-jalousie",
@@ -579,6 +579,609 @@
    "offres": [],
    "source": "https://www.sortiraparis.com/scenes/concert-musique/articles/353849-tiakola-a-la-philharmonie-de-paris-un-concert-avec-l-orchestre-lamoureux",
    "etat": "complet"
+  },
+  {
+   "id": "ces-filles-qu-on-attend",
+   "titre": "Ces filles qu'on attend",
+   "categorie": "Théâtre",
+   "artistes": [
+    {
+     "nom": "Claudine Galea",
+     "role": "auteur"
+    },
+    {
+     "nom": "Elsa Granat",
+     "role": "mise en scène"
+    },
+    {
+     "nom": "Ambre Febvre",
+     "role": "interprète"
+    },
+    {
+     "nom": "Benoît Seguin",
+     "role": "interprète"
+    },
+    {
+     "nom": "Annabelle Simon",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "tgp",
+   "salle": "",
+   "debut": "2026-11-18",
+   "fin": "2026-11-29",
+   "datesTexte": "18 – 29 nov. 2026, relâche le mardi",
+   "horaires": "20h, sam. 17h30, dim. 15h30 ; 1h15",
+   "note": 2,
+   "calcul": "C1 N1 H0",
+   "pronostic": true,
+   "pourquoi": "Création.",
+   "lien": "https://tgp.theatregerardphilipe.com/spectacle/ces-filles-quon-attend-2/",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": [],
+   "relaches": [
+    "mar"
+   ]
+  },
+  {
+   "id": "diskoteekki",
+   "titre": "Diskoteekki",
+   "categorie": "Théâtre",
+   "artistes": [
+    {
+     "nom": "Nicole Genovese",
+     "role": "auteur"
+    },
+    {
+     "nom": "Claude Vanessa",
+     "role": "mise en scène"
+    },
+    {
+     "nom": "Minh-Tâm Nguyen",
+     "role": "compositeur"
+    },
+    {
+     "nom": "Jeanne Alechinsky",
+     "role": "chorégraphie"
+    },
+    {
+     "nom": "Les Percussions de Strasbourg",
+     "role": "interprète"
+    },
+    {
+     "nom": "Sébastien Chassagne",
+     "role": "interprète"
+    },
+    {
+     "nom": "Marion Gomar",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "rond-point",
+   "salle": "",
+   "debut": "2026-11-18",
+   "fin": "2026-11-22",
+   "datesTexte": "18 – 22 nov. 2026",
+   "horaires": "21h, sam. 20h, dim. 17h",
+   "note": 2,
+   "calcul": "C1 N1 H0",
+   "pronostic": true,
+   "pourquoi": "Théâtre musical avec les Percussions de Strasbourg.",
+   "lien": "https://www.theatredurondpoint.fr/fr/programmation/saison-26-27/theatre/diskoteekki-1",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": []
+  },
+  {
+   "id": "esdeekid",
+   "titre": "EsDeeKid",
+   "categorie": "Concert",
+   "artistes": [
+    {
+     "nom": "EsDeeKid",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "olympia",
+   "salle": "",
+   "debut": "2026-11-27",
+   "fin": "2026-11-27",
+   "datesTexte": "ven. 27 nov. 2026",
+   "horaires": "20h",
+   "note": 2,
+   "calcul": "C1 N1 H1",
+   "pronostic": false,
+   "pourquoi": "Le rappeur de Liverpool en concert à l’Olympia.",
+   "lien": "https://www.olympiahall.com/agenda/esdeekid/",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": []
+  },
+  {
+   "id": "et-jamais-nous-ne-serons-separes",
+   "titre": "Et jamais nous ne serons séparés",
+   "categorie": "Théâtre",
+   "artistes": [
+    {
+     "nom": "Jon Fosse",
+     "role": "auteur"
+    },
+    {
+     "nom": "Daniel Jeanneteau",
+     "role": "mise en scène"
+    },
+    {
+     "nom": "Mammar Benranou",
+     "role": "mise en scène"
+    },
+    {
+     "nom": "Solène Arbel",
+     "role": "interprète"
+    },
+    {
+     "nom": "Yann Boudaud",
+     "role": "interprète"
+    },
+    {
+     "nom": "Dominique Reymond",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "t2g",
+   "salle": "",
+   "debut": "2026-11-27",
+   "fin": "2026-12-03",
+   "datesTexte": "27 nov. – 3 déc. 2026",
+   "horaires": "1h30",
+   "note": 2,
+   "calcul": "C1 N2 H0",
+   "pronostic": false,
+   "pourquoi": "1h30.",
+   "lien": "https://theatredegennevilliers.fr/la-saison/programmation/et-jamais-nous-ne-serons-separes-2",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": []
+  },
+  {
+   "id": "la-fete",
+   "titre": "La Fête",
+   "categorie": "Théâtre",
+   "artistes": [
+    {
+     "nom": "Anne-Cécile Vandalem",
+     "role": "mise en scène"
+    },
+    {
+     "nom": "Anne-Cécile Vandalem",
+     "role": "auteur"
+    },
+    {
+     "nom": "Joëlle Sambi",
+     "role": "auteur"
+    },
+    {
+     "nom": "Anne-Cécile Vandalem",
+     "role": "interprète"
+    },
+    {
+     "nom": "Habib Ben Tanfous",
+     "role": "interprète"
+    },
+    {
+     "nom": "Anne-Pascale Clairembourg",
+     "role": "interprète"
+    },
+    {
+     "nom": "Arne De Tremerie",
+     "role": "interprète"
+    },
+    {
+     "nom": "François Ebouele",
+     "role": "interprète"
+    },
+    {
+     "nom": "Oscar Van Rompay",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "nanterre-amandiers",
+   "salle": "Grande Salle",
+   "debut": "2026-11-19",
+   "fin": "2026-11-29",
+   "datesTexte": "19 – 29 nov. 2026",
+   "horaires": "2h45 environ ; dès 15 ans",
+   "note": 2,
+   "calcul": "C1 N2 H1",
+   "pronostic": true,
+   "pourquoi": "Grande salle.",
+   "lien": "https://nanterre-amandiers.com/saison/saison-2026-2027/la-fete",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": []
+  },
+  {
+   "id": "madame-de-sade",
+   "titre": "Madame de Sade",
+   "categorie": "Théâtre",
+   "artistes": [
+    {
+     "nom": "Yukio Mishima",
+     "role": "auteur"
+    },
+    {
+     "nom": "Stanislas Nordey",
+     "role": "mise en scène"
+    },
+    {
+     "nom": "Mélanie Thierry",
+     "role": "interprète"
+    },
+    {
+     "nom": "Anne Brochet",
+     "role": "interprète"
+    },
+    {
+     "nom": "Sophie Mihran",
+     "role": "interprète"
+    },
+    {
+     "nom": "Julie Pouillon",
+     "role": "interprète"
+    },
+    {
+     "nom": "Lamya Regragui",
+     "role": "interprète"
+    },
+    {
+     "nom": "Claire Toubin",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "bouffes-du-nord",
+   "salle": "",
+   "debut": "2026-11-17",
+   "fin": "2026-11-22",
+   "datesTexte": "jusqu’au 22 nov. 2026, relâche le lundi",
+   "horaires": "20h, dim. 16h",
+   "note": 2,
+   "calcul": "C1 N2 H0",
+   "pronostic": false,
+   "pourquoi": "Mishima, par Anne Brochet.",
+   "lien": "https://www.bouffesdunord.com/fr/la-saison/madame-de-sade",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": [],
+   "relaches": [
+    "lun"
+   ]
+  },
+  {
+   "id": "madeleine-tornade",
+   "titre": "Mais où est donc passée Madeleine Tornade ?",
+   "categorie": "Théâtre",
+   "artistes": [
+    {
+     "nom": "Antoine Heuillet",
+     "role": "mise en scène"
+    }
+   ],
+   "lieuId": "nanterre-amandiers",
+   "salle": "Petite Salle",
+   "debut": "2026-11-26",
+   "fin": "2026-12-05",
+   "datesTexte": "26 nov. – 5 déc. 2026",
+   "horaires": "1h",
+   "note": 1,
+   "calcul": "C0 N0 H0",
+   "pronostic": true,
+   "pourquoi": "Petite salle.",
+   "lien": "https://nanterre-amandiers.com/saison/saison-2026-2027/mais-ou-est-donc-passee-madeleine-tornade",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": []
+  },
+  {
+   "id": "neanderthal-repetitions-publiques",
+   "titre": "NEANDERTHAL, répétitions publiques",
+   "categorie": "Théâtre",
+   "artistes": [
+    {
+     "nom": "Back to Back Theatre",
+     "role": "compagnie"
+    },
+    {
+     "nom": "Bruce Gladwin",
+     "role": "mise en scène"
+    },
+    {
+     "nom": "Simon Laherty",
+     "role": "interprète"
+    },
+    {
+     "nom": "Scott Price",
+     "role": "interprète"
+    },
+    {
+     "nom": "Sarah Mainwaring",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "odeon",
+   "salle": "Odéon Paris 6",
+   "debut": "2026-11-10",
+   "fin": "2026-11-28",
+   "datesTexte": "10 – 28 nov. 2026, 14h – 16h",
+   "horaires": "14h – 16h",
+   "note": 2,
+   "calcul": "C1 N2 H0",
+   "pronostic": false,
+   "pourquoi": "Gratuit sur réservation.",
+   "lien": "https://www.festival-automne.com/en/edition-2026/back-to-back-theatre-neanderthal-histoires-du-theatre-viii",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": []
+  },
+  {
+   "id": "noh-climax",
+   "titre": "Noh Climax",
+   "categorie": "Théâtre",
+   "artistes": [
+    {
+     "nom": "Hiroshi Sugimoto",
+     "role": "mise en scène"
+    },
+    {
+     "nom": "Atsuo Kanze",
+     "role": "interprète"
+    },
+    {
+     "nom": "Teruhisa Oshima",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "theatre-de-la-ville",
+   "salle": "Abbesses",
+   "debut": "2026-12-03",
+   "fin": "2026-12-06",
+   "datesTexte": "3 – 6 déc. 2026",
+   "horaires": "20h, matinées sam. et dim. à 15h",
+   "note": 3,
+   "calcul": "C1 N3 H1",
+   "pronostic": true,
+   "pourquoi": "Création mondiale, avec Atsuo Kanze.",
+   "lien": "https://www.theatredelaville-paris.com/fr/spectacles/saison-26-27/theatre/hiroshi-sugimoto-noh-climax",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": []
+  },
+  {
+   "id": "piano-man",
+   "titre": "Piano Man",
+   "categorie": "Théâtre",
+   "artistes": [
+    {
+     "nom": "Marcus Lindeen",
+     "role": "mise en scène"
+    },
+    {
+     "nom": "Marianne Ségol",
+     "role": "artiste"
+    },
+    {
+     "nom": "Marcus Lindeen",
+     "role": "auteur"
+    },
+    {
+     "nom": "Nans Laborde-Jourdàa",
+     "role": "interprète"
+    },
+    {
+     "nom": "Niranjani Iyer",
+     "role": "interprète"
+    },
+    {
+     "nom": "Anthony Bambury",
+     "role": "interprète"
+    },
+    {
+     "nom": "Bridget O’Loughlin",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "nanterre-amandiers",
+   "salle": "Petite Salle",
+   "debut": "2026-11-12",
+   "fin": "2026-11-22",
+   "datesTexte": "12 – 22 nov. 2026",
+   "horaires": "1h20 ; sam. 14 et 21 à 18h30, dim. 22 à 15h30",
+   "note": 2,
+   "calcul": "C1 N1 H0",
+   "pronostic": false,
+   "pourquoi": "Théâtre documentaire.",
+   "lien": "https://nanterre-amandiers.com/saison/saison-2026-2027/piano-man",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": []
+  },
+  {
+   "id": "un-peu-pour-mon-cur",
+   "titre": "Un peu pour mon cœur…",
+   "categorie": "Danse",
+   "artistes": [
+    {
+     "nom": "Dalila Belaza",
+     "role": "chorégraphie"
+    }
+   ],
+   "lieuId": "chaillot",
+   "salle": "",
+   "debut": "2026-11-25",
+   "fin": "2026-11-28",
+   "datesTexte": "25 – 28 nov. 2026",
+   "note": 2,
+   "calcul": "C1 N1 H0",
+   "pronostic": true,
+   "pourquoi": "Création, au Théâtre de la Ville.",
+   "lien": "https://theatre-chaillot.fr/fr/programmation",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": []
+  },
+  {
+   "id": "war-requiem-alsop",
+   "titre": "War Requiem",
+   "categorie": "Concert",
+   "sousGenre": "Musique sacrée",
+   "artistes": [
+    {
+     "nom": "Benjamin Britten",
+     "role": "compositeur"
+    },
+    {
+     "nom": "Marin Alsop",
+     "role": "direction musicale"
+    },
+    {
+     "nom": "Orchestre de Paris",
+     "role": "interprète"
+    },
+    {
+     "nom": "Chœur de l’Orchestre de Paris",
+     "role": "interprète"
+    },
+    {
+     "nom": "Natalya Romaniw",
+     "role": "interprète"
+    },
+    {
+     "nom": "Thomas Atkins",
+     "role": "interprète"
+    },
+    {
+     "nom": "Markus Werba",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "philharmonie",
+   "salle": "Grande salle Pierre Boulez",
+   "debut": "2026-11-26",
+   "fin": "2026-11-27",
+   "horaires": "20h",
+   "note": 3,
+   "calcul": "C1 N2 H1 +Chef-d’œuvre",
+   "pronostic": true,
+   "pourquoi": "Le requiem pacifiste de Britten, rarement donné, par Marin Alsop et l’Orchestre de Paris.",
+   "lien": "https://philharmoniedeparis.fr/fr/node/7098",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": []
+  },
+  {
+   "id": "youn-sun-nah-seine-musicale-2026",
+   "titre": "Youn Sun Nah – Lost Pieces",
+   "categorie": "Concert",
+   "sousGenre": "Jazz",
+   "artistes": [
+    {
+     "nom": "Youn Sun Nah",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "seine-musicale",
+   "salle": "",
+   "debut": "2026-11-25",
+   "fin": "2026-11-25",
+   "note": 2,
+   "calcul": "C1 N2 H1",
+   "pronostic": true,
+   "pourquoi": "La chanteuse coréenne et son quartet à l’Auditorium de La Seine Musicale, un soir.",
+   "lien": "https://www.laseinemusicale.com/",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": [],
+   "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/358370-youn-sun-nah-and-her-quartet-at-la-seine-musicale-the-pop-turn-of-lost-pieces",
+   "horaires": "20h30"
+  },
+  {
+   "sousGenre": "Folk-rock",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": [],
+   "billetterie": null,
+   "pronostic": false,
+   "id": "phoebe-bridgers-adidas-arena",
+   "titre": "Phoebe Bridgers",
+   "categorie": "Concert",
+   "artistes": [
+    {
+     "nom": "Phoebe Bridgers",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "adidas-arena",
+   "debut": "2026-12-04",
+   "fin": "2026-12-04",
+   "note": 3,
+   "calcul": "C2 N2 H1",
+   "pourquoi": "Seule date française de la tournée européenne de la songwriter américaine.",
+   "lien": "https://www.ticketmaster.fr/fr/manifestation/resultat?ipSearch=Phoebe%20Bridgers",
+   "source": "https://www.jamapp.fr/salle/adidas-arena"
+  },
+  {
+   "sousGenre": "Rock",
+   "salle": "Grande Seine",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": [],
+   "billetterie": null,
+   "pronostic": true,
+   "id": "morrissey-seine-musicale",
+   "titre": "Morrissey",
+   "categorie": "Concert",
+   "artistes": [
+    {
+     "nom": "Morrissey",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "seine-musicale",
+   "debut": "2026-12-03",
+   "fin": "2026-12-03",
+   "note": 2,
+   "calcul": "C0 N3 H1",
+   "pourquoi": "Seule date française de l’ancien chanteur des Smiths.",
+   "lien": "https://www.ticketmaster.fr/fr/manifestation/resultat?ipSearch=Morrissey",
+   "source": "https://www.jamapp.fr/salle/la-seine-musicale-grande-seine"
   }
  ]
 }

@@ -12,9 +12,11 @@
    "gracie-abrams-accor-arena-2027",
    "guy2bezbar-accor-arena-2027",
    "jamiroquai-accor-arena-2027",
+   "jennifer-lopez-accor-arena-2027",
    "jorja-smith-accor-arena-2027",
    "les-folies-de-jarry",
    "mc-solaar-accor-arena-2028",
+   "michel-polnareff-accor-arena-2027",
    "mika-live-in-cartoon-motion-2027",
    "mosimann-dream-tour-finale",
    "orelsan-accor-arena-2026",
@@ -25,6 +27,7 @@
    "tame-impala",
    "tayc-joya-tour-2027",
    "thea-accor-arena-2028",
+   "theodora-accor-arena-2027",
    "vianney-accor-arena-2027",
    "vu-adele-bercy-2016",
    "vu-celine-dion-bercy-2016",
@@ -34,9 +37,7 @@
   ]
  },
  "adidas-arena": {
-  "sorties": [
-   "phoebe-bridgers-adidas-arena"
-  ]
+  "sorties": []
  },
  "alhambra": {
   "sorties": [
@@ -103,6 +104,11 @@
    "miguel-rothschild-chroniques-de-la-mer"
   ]
  },
+ "bnf-richelieu": {
+  "sorties": [
+   "louise-bourgeois-extreme-tension"
+  ]
+ },
  "bobino": {
   "sorties": [
    "anne-roumanoff-l-age-libre"
@@ -111,7 +117,6 @@
  "bouffes-du-nord": {
   "sorties": [
    "les-surs-hilton",
-   "madame-de-sade",
    "vu-un-soir-de-gala"
   ]
  },
@@ -139,7 +144,6 @@
    "muette",
    "rave-l-age-d-or",
    "thrice",
-   "un-peu-pour-mon-cur",
    "vertige-manhattan-transfer",
    "vu-rosas-danst-rosas"
   ]
@@ -223,6 +227,7 @@
  },
  "elysee-montmartre": {
   "sorties": [
+   "chance-the-rapper-elysee-montmartre",
    "vu-miki-elysee-montmartre-2026"
   ]
  },
@@ -269,6 +274,7 @@
  "grand-palais": {
   "sorties": [
    "cezanne-et-nous",
+   "collection-bemberg-grand-palais",
    "etienne-daho-grand-palais-2027",
    "girls-grand-palais",
    "ludovico-einaudi-grand-palais-2027",
@@ -309,7 +315,8 @@
  },
  "jacquemart-andre": {
   "sorties": [
-   "eternel-tintoret"
+   "eternel-tintoret",
+   "vallotton-la-comedie-humaine"
   ]
  },
  "jardin-des-tuileries": {
@@ -450,7 +457,8 @@
  "musee-orsay": {
   "sorties": [
    "gustave-le-gray-peintre-photographe",
-   "mary-cassatt-l-independante"
+   "mary-cassatt-l-independante",
+   "vuillard-theatres-intimes"
   ]
  },
  "musee-picasso": {
@@ -463,10 +471,7 @@
    "ceci-n-est-pas-nous",
    "ivanov",
    "l-amant",
-   "la-fete",
    "le-chien",
-   "madeleine-tornade",
-   "piano-man",
    "une-odyssee"
   ]
  },
@@ -482,7 +487,6 @@
    "food-court",
    "la-nuee",
    "maldoror",
-   "neanderthal-repetitions-publiques",
    "oedipe-roi",
    "seppuku",
    "vampire-s-mountain",
@@ -495,9 +499,9 @@
    "art-garfunkel-olympia-2027",
    "dany-boon-clown-n-est-pas-un-metier",
    "diana-krall-olympia-2027",
-   "esdeekid",
    "jack-johnson-olympia-2027",
    "jeanne-added-olympia-2027",
+   "john-legend-olympia-2027",
    "pomme-olympia-2027",
    "the-flaming-lips-olympia-2027",
    "valerie-lemercier-olympia-2026"
@@ -550,6 +554,7 @@
    "gims-paris-la-defense-arena",
    "harry-styles-together-together",
    "ibrahim-maalouf-paris-la-defense-arena",
+   "jennifer-lopez-plenitude-arena-2027",
    "karol-g-paris-la-defense-arena",
    "l2b-paris-la-defense-arena-2027",
    "leto-paris-la-defense-arena-2027",
@@ -592,8 +597,7 @@
    "passion-selon-saint-matthieu-rattle",
    "siegfried-zurich",
    "trifonov-berliner-barock-solisten",
-   "trifonov-recital-2027",
-   "war-requiem-alsop"
+   "trifonov-recital-2027"
   ]
  },
  "poche-montparnasse": {
@@ -624,7 +628,6 @@
  "rond-point": {
   "sorties": [
    "delay-the-sadness",
-   "diskoteekki",
    "ellen-babic",
    "mon-vrai-nom-est-elisabeth",
    "oum"
@@ -639,6 +642,7 @@
  "salle-pleyel": {
   "sorties": [
    "bonobo-salle-pleyel-2027",
+   "herbie-hancock-pleyel-2027",
    "sebastien-tellier-pleyel",
    "vu-patrick-timsit-on-ne-peut-pas-rire-de-tout"
   ]
@@ -651,12 +655,11 @@
  "seine-musicale": {
   "sorties": [
    "jean-michel-jarre-oxygene-2027",
-   "morrissey-seine-musicale",
+   "smashing-pumpkins-seine-musicale-2027",
    "veronique-sanson-seine-musicale-2026",
    "veronique-sanson-seine-musicale-2027",
    "vu-bejart-et-nous-loiseau-de-feu-bolero",
-   "vu-west-side-story-seine-musicale",
-   "youn-sun-nah-seine-musicale-2026"
+   "vu-west-side-story-seine-musicale"
   ]
  },
  "solidays": {
@@ -673,6 +676,7 @@
  "stade-de-france": {
   "sorties": [
    "kaaris-stade-de-france-2027",
+   "ninho-stade-de-france-2028",
    "oasis-stade-de-france-2027",
    "sch-stade-de-france-2027",
    "sdm-stade-de-france-2027",
@@ -686,7 +690,6 @@
  },
  "t2g": {
   "sorties": [
-   "et-jamais-nous-ne-serons-separes",
    "la-tour-de-constance",
    "nocturne-parade",
    "race-d-ep"
@@ -726,7 +729,6 @@
   "sorties": [
    "a-la-renverse",
    "capra-une-chevre",
-   "ces-filles-qu-on-attend",
    "le-birgit-kabarett-7",
    "le-ventre-de-paris"
   ]
@@ -784,7 +786,6 @@
    "dipe-antigone",
    "le-cercle-de-craie-caucasien",
    "mary-said-what-she-said",
-   "noh-climax",
    "restart",
    "rhinoceros",
    "saigon",
@@ -886,6 +887,7 @@
    "jarry-bonhomme-zenith",
    "john-summit-zenith-2027",
    "king-gizzard-zenith-2027",
+   "leon-bridges-zenith-2027",
    "nono",
    "pleymo-zenith-2027",
    "purple-disco-machine-zenith-2027",
