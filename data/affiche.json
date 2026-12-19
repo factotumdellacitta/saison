@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16",
+ "maj": "2026-12-19",
  "sorties": [
   {
    "id": "10-000-langages-pour-en-faire-un",
@@ -278,10 +278,11 @@
    "offres": [
     {
      "type": "Ouverture des ventes",
-     "vente": "2027-01-27",
-     "venteApprox": true
+     "vente": "2027-01-19",
+     "venteApprox": false
     }
-   ]
+   ],
+   "source": "https://www.comedie-francaise.fr/comment-reserver"
   },
   {
    "id": "aria-da-capo",
@@ -725,10 +726,11 @@
    "offres": [
     {
      "type": "Ouverture des ventes",
-     "vente": "2027-01-27",
-     "venteApprox": true
+     "vente": "2027-01-19",
+     "venteApprox": false
     }
-   ]
+   ],
+   "source": "https://www.comedie-francaise.fr/comment-reserver"
   },
   {
    "id": "ceci-n-est-pas-nous",
@@ -2289,8 +2291,8 @@
    "offres": [
     {
      "type": "Dates à partir du 1er mars",
-     "vente": "2027-01-27",
-     "venteApprox": true
+     "vente": "2027-01-19",
+     "venteApprox": false
     }
    ],
    "relaches": [
@@ -2341,7 +2343,8 @@
     "2027-02-24",
     "2027-02-25",
     "2027-02-26"
-   ]
+   ],
+   "source": "https://www.comedie-francaise.fr/comment-reserver"
   },
   {
    "id": "l-elixir-d-amour",
@@ -2430,10 +2433,11 @@
    "offres": [
     {
      "type": "Ouverture des ventes",
-     "vente": "2027-01-27",
-     "venteApprox": true
+     "vente": "2027-01-19",
+     "venteApprox": false
     }
-   ]
+   ],
+   "source": "https://www.comedie-francaise.fr/comment-reserver"
   },
   {
    "id": "l-evenement",
@@ -2922,10 +2926,11 @@
    "offres": [
     {
      "type": "Ouverture des ventes",
-     "vente": "2027-01-27",
-     "venteApprox": true
+     "vente": "2027-01-19",
+     "venteApprox": false
     }
-   ]
+   ],
+   "source": "https://www.comedie-francaise.fr/comment-reserver"
   },
   {
    "id": "la-tour-de-constance",
@@ -3062,10 +3067,11 @@
    "offres": [
     {
      "type": "Ouverture des ventes",
-     "vente": "2027-01-27",
-     "venteApprox": true
+     "vente": "2027-01-19",
+     "venteApprox": false
     }
-   ]
+   ],
+   "source": "https://www.comedie-francaise.fr/comment-reserver"
   },
   {
    "id": "la-rose-la-bete-et-l-enfant",
@@ -3103,10 +3109,11 @@
    "offres": [
     {
      "type": "Ouverture des ventes",
-     "vente": "2027-01-27",
-     "venteApprox": true
+     "vente": "2027-01-19",
+     "venteApprox": false
     }
-   ]
+   ],
+   "source": "https://www.comedie-francaise.fr/comment-reserver"
   },
   {
    "id": "polyeucte-soiree-repertoire",
@@ -3141,10 +3148,11 @@
    "offres": [
     {
      "type": "Ouverture des ventes",
-     "vente": "2027-01-27",
-     "venteApprox": true
+     "vente": "2027-01-19",
+     "venteApprox": false
     }
-   ]
+   ],
+   "source": "https://www.comedie-francaise.fr/comment-reserver"
   },
   {
    "id": "lady-macbeth-de-mzensk",
@@ -3260,10 +3268,11 @@
    "offres": [
     {
      "type": "Ouverture des ventes",
-     "vente": "2027-01-27",
-     "venteApprox": true
+     "vente": "2027-01-19",
+     "venteApprox": false
     }
-   ]
+   ],
+   "source": "https://www.comedie-francaise.fr/comment-reserver"
   },
   {
    "id": "le-canard-sauvage",
@@ -3551,8 +3560,8 @@
    "offres": [
     {
      "type": "Dates à partir du 1er mars",
-     "vente": "2027-01-27",
-     "venteApprox": true
+     "vente": "2027-01-19",
+     "venteApprox": false
     }
    ],
    "relaches": [
@@ -3584,7 +3593,8 @@
     "2027-02-23",
     "2027-02-25",
     "2027-02-27"
-   ]
+   ],
+   "source": "https://www.comedie-francaise.fr/comment-reserver"
   },
   {
    "id": "le-discours-d-un-roi",
@@ -4050,10 +4060,11 @@
    "offres": [
     {
      "type": "Ouverture des ventes",
-     "vente": "2027-01-27",
-     "venteApprox": true
+     "vente": "2027-01-19",
+     "venteApprox": false
     }
-   ]
+   ],
+   "source": "https://www.comedie-francaise.fr/comment-reserver"
   },
   {
    "id": "les-femmes-savantes",
@@ -4091,10 +4102,11 @@
    "offres": [
     {
      "type": "Ouverture des ventes",
-     "vente": "2027-01-27",
-     "venteApprox": true
+     "vente": "2027-01-19",
+     "venteApprox": false
     }
-   ]
+   ],
+   "source": "https://www.comedie-francaise.fr/comment-reserver"
   },
   {
    "id": "les-miserables",
@@ -6933,8 +6945,8 @@
    "offres": [
     {
      "type": "Dates à partir du 1er mars",
-     "vente": "2027-01-27",
-     "venteApprox": true
+     "vente": "2027-01-19",
+     "venteApprox": false
     }
    ],
    "horaires": "20h30, matinées 14h (mer., jeu., sam., dim.) ; 2h sans entracte",
@@ -7002,7 +7014,8 @@
     "2027-02-25",
     "2027-02-26"
    ],
-   "etat": "dernieres-places"
+   "etat": "dernieres-places",
+   "source": "https://www.comedie-francaise.fr/comment-reserver"
   },
   {
    "id": "les-fourberies-de-scapin",
@@ -7300,8 +7313,8 @@
    "offres": [
     {
      "type": "Dates à partir du 1er mars",
-     "vente": "2027-01-27",
-     "venteApprox": true
+     "vente": "2027-01-19",
+     "venteApprox": false
     }
    ],
    "horaires": "20h30, matinées 14h (dim.) ; 2h05 sans entracte",
@@ -7326,7 +7339,8 @@
     "2027-02-23",
     "2027-02-24"
    ],
-   "etat": "dernieres-places"
+   "etat": "dernieres-places",
+   "source": "https://www.comedie-francaise.fr/comment-reserver"
   },
   {
    "id": "lso-rattle-john-adams",
