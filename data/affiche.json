@@ -10962,7 +10962,7 @@
    "sousGenre": "",
    "salle": "Sarah Bernhardt, Grande salle",
    "publicJeune": false,
-   "leonardYVa": false,
+   "leonardYVa": true,
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
