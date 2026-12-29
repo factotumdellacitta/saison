@@ -263,7 +263,7 @@ Tableau de bord : **payé par moi** = places de Moi en `moi` + places de tiers e
 ## Fichiers générés (`node tools/build.mjs`)
 - `index-artistes.json` (`{slug: {nom, sorties}}`), `index-lieux.json` (`{lieuId: {sorties}}`) et `radar.atom` (flux des rapports), même sans mot de passe. L’archive n’entre pas dans les index.
 - `dispo.json` (réservations, `soirs` et agenda Apple fondus en une liste `pris`), `envies.json`, flux agenda, flux ventes : avec `SAISON_MDP` (ou `_prive.json` ouvert). Les flux `.ics` restent hors du dépôt.
-- Flux ventes : un événement de 15 min à l'heure d'ouverture (10h si inconnue, « ~ » si approximative), alarme 15 min avant, pour toute offre dont la sortie est en envie, réservée, notée 4, ou de type avant-première, et pour toutes les offres des concerts et festivals de musiques actuelles notés (Concert ou Festival sans compositeur ni direction musicale crédités : c’est ainsi que `build.mjs` distingue le classique).
+- Flux ventes : un événement d’1 h 30 à l'heure d'ouverture (lisible dans le calendrier) (10h si inconnue, « ~ » si approximative), alarme 15 min avant, pour toute offre dont la sortie est en envie, réservée, notée 4, ou de type avant-première, et pour toutes les offres des concerts et festivals de musiques actuelles notés (Concert ou Festival sans compositeur ni direction musicale crédités : c’est ainsi que `build.mjs` distingue le classique).
 - L'action « Publier le site » relance `build.mjs` à chaque passage (avec le secret) et commite les fichiers générés. Sortie déterministe : pas de commit si rien n'a changé.
 
 ## Mode admin (site, onglet cadenas)

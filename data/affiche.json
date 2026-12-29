@@ -280,6 +280,11 @@
      "type": "Ouverture des ventes",
      "vente": "2027-01-19T11:00",
      "venteApprox": false
+    },
+    {
+     "type": "Vente générale",
+     "vente": "2027-01-26T11:00",
+     "venteApprox": false
     }
    ],
    "source": "https://www.comedie-francaise.fr/sites/default/files/2026-12/COMEDIE-FRA-Calendrier_2ePartie2627.pdf",
@@ -738,6 +743,11 @@
     {
      "type": "Ouverture des ventes",
      "vente": "2027-01-19T11:00",
+     "venteApprox": false
+    },
+    {
+     "type": "Vente générale",
+     "vente": "2027-01-26T11:00",
      "venteApprox": false
     }
    ],
@@ -2324,6 +2334,11 @@
      "type": "Dates à partir du 1er mars",
      "vente": "2027-01-19T11:00",
      "venteApprox": false
+    },
+    {
+     "type": "Vente générale",
+     "vente": "2027-01-26T11:00",
+     "venteApprox": false
     }
    ],
    "relaches": [
@@ -2481,6 +2496,11 @@
     {
      "type": "Ouverture des ventes",
      "vente": "2027-01-19T11:00",
+     "venteApprox": false
+    },
+    {
+     "type": "Vente générale",
+     "vente": "2027-01-26T11:00",
      "venteApprox": false
     }
    ],
@@ -3002,6 +3022,11 @@
      "type": "Ouverture des ventes",
      "vente": "2027-01-19T11:00",
      "venteApprox": false
+    },
+    {
+     "type": "Vente générale",
+     "vente": "2027-01-26T11:00",
+     "venteApprox": false
     }
    ],
    "source": "https://www.comedie-francaise.fr/sites/default/files/2026-12/COMEDIE-FRA-Calendrier_2ePartie2627.pdf",
@@ -3179,6 +3204,11 @@
      "type": "Ouverture des ventes",
      "vente": "2027-01-19T11:00",
      "venteApprox": false
+    },
+    {
+     "type": "Vente générale",
+     "vente": "2027-01-26T11:00",
+     "venteApprox": false
     }
    ],
    "source": "https://www.comedie-francaise.fr/sites/default/files/2026-12/COMEDIE-FRA-Calendrier_2ePartie2627.pdf",
@@ -3285,6 +3315,11 @@
      "type": "Ouverture des ventes",
      "vente": "2027-01-19T11:00",
      "venteApprox": false
+    },
+    {
+     "type": "Vente générale",
+     "vente": "2027-01-26T11:00",
+     "venteApprox": false
     }
    ],
    "source": "https://www.comedie-francaise.fr/sites/default/files/2026-12/COMEDIE-FRA-Calendrier_2ePartie2627.pdf",
@@ -3344,6 +3379,11 @@
     {
      "type": "Ouverture des ventes",
      "vente": "2027-01-19T11:00",
+     "venteApprox": false
+    },
+    {
+     "type": "Vente générale",
+     "vente": "2027-01-26T11:00",
      "venteApprox": false
     }
    ],
@@ -3464,6 +3504,11 @@
     {
      "type": "Ouverture des ventes",
      "vente": "2027-01-19T11:00",
+     "venteApprox": false
+    },
+    {
+     "type": "Vente générale",
+     "vente": "2027-01-26T11:00",
      "venteApprox": false
     }
    ],
@@ -3818,6 +3863,11 @@
     {
      "type": "Dates à partir du 1er mars",
      "vente": "2027-01-19T11:00",
+     "venteApprox": false
+    },
+    {
+     "type": "Vente générale",
+     "vente": "2027-01-26T11:00",
      "venteApprox": false
     }
    ],
@@ -4392,6 +4442,11 @@
      "type": "Ouverture des ventes",
      "vente": "2027-01-19T11:00",
      "venteApprox": false
+    },
+    {
+     "type": "Vente générale",
+     "vente": "2027-01-26T11:00",
+     "venteApprox": false
     }
    ],
    "source": "https://www.comedie-francaise.fr/sites/default/files/2026-12/COMEDIE-FRA-Calendrier_2ePartie2627.pdf",
@@ -4463,6 +4518,11 @@
     {
      "type": "Ouverture des ventes",
      "vente": "2027-01-19T11:00",
+     "venteApprox": false
+    },
+    {
+     "type": "Vente générale",
+     "vente": "2027-01-26T11:00",
      "venteApprox": false
     }
    ],
@@ -7387,6 +7447,11 @@
      "type": "Dates à partir du 1er mars",
      "vente": "2027-01-19T11:00",
      "venteApprox": false
+    },
+    {
+     "type": "Vente générale",
+     "vente": "2027-01-26T11:00",
+     "venteApprox": false
     }
    ],
    "horaires": "20h30, matinées 14h (mer., jeu., sam., dim.) ; 2h sans entracte",
@@ -7760,6 +7825,11 @@
     {
      "type": "Dates à partir du 1er mars",
      "vente": "2027-01-19T11:00",
+     "venteApprox": false
+    },
+    {
+     "type": "Vente générale",
+     "vente": "2027-01-26T11:00",
      "venteApprox": false
     }
    ],

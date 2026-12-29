@@ -267,7 +267,7 @@ async function main() {
       nVe++;
       ve.push(
         "BEGIN:VEVENT", `UID:vente-${s.id}-${i}-${slug(o.type || "offre")}@saison`, `DTSTAMP:${DTSTAMP}`,
-        `DTSTART;TZID=Europe/Paris:${stamp(d, h || "10:00")}`, `DTEND;TZID=Europe/Paris:${plus(d, h || "10:00", 15)}`,
+        `DTSTART;TZID=Europe/Paris:${stamp(d, h || "10:00")}`, `DTEND;TZID=Europe/Paris:${plus(d, h || "10:00", 90)}`,
         `SUMMARY:${esc(`${approx ? "~ " : ""}Vente : ${o.type || "offre"} – ${s.titre}`)}`,
         `DESCRIPTION:${esc(desc)}`,
         ...(s.billetterie || s.lien ? [`URL:${s.billetterie || s.lien}`] : []),
