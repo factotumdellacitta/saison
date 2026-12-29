@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28",
+ "maj": "2026-12-29",
  "sorties": [
   {
    "id": "10-000-langages-pour-en-faire-un",
@@ -265,7 +265,7 @@
    "salle": "Vieux-Colombier",
    "debut": "2027-04-21",
    "fin": "2027-05-30",
-   "datesTexte": "21 avril – 30 mai 2027 ; dates précises publiées en janvier 2027",
+   "datesTexte": "21 avril – 30 mai 2027",
    "note": 2,
    "calcul": "C1 N1 H1",
    "pronostic": true,
@@ -278,11 +278,21 @@
    "offres": [
     {
      "type": "Ouverture des ventes",
-     "vente": "2027-01-19",
+     "vente": "2027-01-19T11:00",
      "venteApprox": false
     }
    ],
-   "source": "https://www.comedie-francaise.fr/comment-reserver"
+   "source": "https://www.comedie-francaise.fr/sites/default/files/2026-12/COMEDIE-FRA-Calendrier_2ePartie2627.pdf",
+   "relaches": [
+    "2027-04-26",
+    "2027-04-28",
+    "2027-05-01",
+    "2027-05-03",
+    "2027-05-10",
+    "2027-05-17",
+    "2027-05-24"
+   ],
+   "horaires": "20h30, matinées 15h (dim.), 19h (mar., jeu., ven., sam.)"
   },
   {
    "id": "aria-da-capo",
@@ -482,7 +492,8 @@
     "2027-03-15",
     "2027-03-22"
    ],
-   "etat": "dernieres-places"
+   "etat": "dernieres-places",
+   "source": "https://www.comedie-francaise.fr/sites/default/files/2026-12/COMEDIE-FRA-Calendrier_2ePartie2627.pdf"
   },
   {
    "id": "c-est-beau",
@@ -712,8 +723,8 @@
    "salle": "Studio-Théâtre",
    "debut": "2027-06-02",
    "fin": "2027-07-04",
-   "datesTexte": "2 juin – 4 juill. 2027 ; dates précises publiées en janvier 2027",
-   "horaires": "1h15",
+   "datesTexte": "2 juin – 4 juill. 2027",
+   "horaires": "18h30 ; 1h15",
    "note": 3,
    "calcul": "C2 N2 H1",
    "pronostic": false,
@@ -726,11 +737,31 @@
    "offres": [
     {
      "type": "Ouverture des ventes",
-     "vente": "2027-01-19",
+     "vente": "2027-01-19T11:00",
      "venteApprox": false
     }
    ],
-   "source": "https://www.comedie-francaise.fr/comment-reserver"
+   "source": "https://www.comedie-francaise.fr/sites/default/files/2026-12/COMEDIE-FRA-Calendrier_2ePartie2627.pdf",
+   "relaches": [
+    "2027-06-07",
+    "2027-06-08",
+    "2027-06-09",
+    "2027-06-10",
+    "2027-06-11",
+    "2027-06-12",
+    "2027-06-13",
+    "2027-06-14",
+    "2027-06-15",
+    "2027-06-21",
+    "2027-06-22",
+    "2027-06-23",
+    "2027-06-24",
+    "2027-06-25",
+    "2027-06-26",
+    "2027-06-27",
+    "2027-06-28",
+    "2027-06-29"
+   ]
   },
   {
    "id": "ceci-n-est-pas-nous",
@@ -2277,7 +2308,7 @@
    "salle": "Richelieu",
    "debut": "2026-12-18",
    "fin": "2027-03-22",
-   "datesTexte": "18 déc. 2026 – 22 mars 2027, en alternance ; dates à partir du 1er mars publiées en janvier 2027",
+   "datesTexte": "18 déc. – 22 mars 2027, en alternance",
    "horaires": "20h30, matinées 14h (mer., ven., sam., dim.) ; 2h sans entracte",
    "note": 3,
    "calcul": "C2 N3 H1",
@@ -2291,7 +2322,7 @@
    "offres": [
     {
      "type": "Dates à partir du 1er mars",
-     "vente": "2027-01-19",
+     "vente": "2027-01-19T11:00",
      "venteApprox": false
     }
    ],
@@ -2342,9 +2373,25 @@
     "2027-02-22",
     "2027-02-24",
     "2027-02-25",
-    "2027-02-26"
+    "2027-02-26",
+    "2027-03-01",
+    "2027-03-03",
+    "2027-03-04",
+    "2027-03-05",
+    "2027-03-07",
+    "2027-03-09",
+    "2027-03-10",
+    "2027-03-11",
+    "2027-03-12",
+    "2027-03-14",
+    "2027-03-15",
+    "2027-03-16",
+    "2027-03-17",
+    "2027-03-18",
+    "2027-03-19",
+    "2027-03-20"
    ],
-   "source": "https://www.comedie-francaise.fr/comment-reserver"
+   "source": "https://www.comedie-francaise.fr/sites/default/files/2026-12/COMEDIE-FRA-Calendrier_2ePartie2627.pdf"
   },
   {
    "id": "l-elixir-d-amour",
@@ -2419,8 +2466,8 @@
    "salle": "Studio-Théâtre",
    "debut": "2027-05-27",
    "fin": "2027-06-27",
-   "datesTexte": "27 mai – 27 juin 2027 ; dates précises publiées en janvier 2027",
-   "horaires": "1h20",
+   "datesTexte": "27 mai – 27 juin 2027",
+   "horaires": "18h30 ; 1h20",
    "note": 2,
    "calcul": "C1 N2 H0",
    "pronostic": false,
@@ -2433,11 +2480,31 @@
    "offres": [
     {
      "type": "Ouverture des ventes",
-     "vente": "2027-01-19",
+     "vente": "2027-01-19T11:00",
      "venteApprox": false
     }
    ],
-   "source": "https://www.comedie-francaise.fr/comment-reserver"
+   "source": "https://www.comedie-francaise.fr/sites/default/files/2026-12/COMEDIE-FRA-Calendrier_2ePartie2627.pdf",
+   "relaches": [
+    "2027-05-31",
+    "2027-06-01",
+    "2027-06-02",
+    "2027-06-03",
+    "2027-06-04",
+    "2027-06-05",
+    "2027-06-06",
+    "2027-06-07",
+    "2027-06-08",
+    "2027-06-14",
+    "2027-06-15",
+    "2027-06-16",
+    "2027-06-17",
+    "2027-06-18",
+    "2027-06-19",
+    "2027-06-20",
+    "2027-06-21",
+    "2027-06-22"
+   ]
   },
   {
    "id": "l-evenement",
@@ -2737,7 +2804,8 @@
     "2027-03-08",
     "2027-03-09"
    ],
-   "etat": "dernieres-places"
+   "etat": "dernieres-places",
+   "source": "https://www.comedie-francaise.fr/sites/default/files/2026-12/COMEDIE-FRA-Calendrier_2ePartie2627.pdf"
   },
   {
    "id": "la-guerre-n-a-pas-un-visage-de-femme",
@@ -2918,8 +2986,8 @@
    "salle": "Vieux-Colombier",
    "debut": "2027-06-09",
    "fin": "2027-07-18",
-   "datesTexte": "9 juin – 18 juill. 2027 ; dates précises publiées en janvier 2027",
-   "horaires": "1h40",
+   "datesTexte": "9 juin – 18 juill. 2027",
+   "horaires": "20h30 (mer., jeu., ven., sam.), matinées 15h (dim.), 19h (mar.) ; 1h40",
    "note": 2,
    "calcul": "C1 N1 H1 +Chef-d’œuvre",
    "pronostic": false,
@@ -2932,11 +3000,19 @@
    "offres": [
     {
      "type": "Ouverture des ventes",
-     "vente": "2027-01-19",
+     "vente": "2027-01-19T11:00",
      "venteApprox": false
     }
    ],
-   "source": "https://www.comedie-francaise.fr/comment-reserver"
+   "source": "https://www.comedie-francaise.fr/sites/default/files/2026-12/COMEDIE-FRA-Calendrier_2ePartie2627.pdf",
+   "relaches": [
+    "2027-06-14",
+    "2027-06-21",
+    "2027-06-28",
+    "2027-07-05",
+    "2027-07-12",
+    "2027-07-14"
+   ]
   },
   {
    "id": "la-tour-de-constance",
@@ -3012,17 +3088,41 @@
     {
      "nom": "Comédie-Française",
      "role": "compagnie"
+    },
+    {
+     "nom": "Marina Hands",
+     "role": "interprète"
+    },
+    {
+     "nom": "Loïc Corbery",
+     "role": "interprète"
+    },
+    {
+     "nom": "Christian Hecq",
+     "role": "interprète"
+    },
+    {
+     "nom": "Christian Gonon",
+     "role": "interprète"
+    },
+    {
+     "nom": "Nicolas Lormeau",
+     "role": "interprète"
+    },
+    {
+     "nom": "Jérémy Lopez",
+     "role": "interprète"
     }
    ],
    "lieuId": "comedie-francaise",
-   "salle": "Jardin des Tuileries",
-   "debut": "2027-07-06",
-   "fin": "2027-07-31",
-   "datesTexte": "6 – 31 juill. 2027, Jardin des Tuileries (festival Paris l’été)",
+   "salle": "Richelieu",
+   "debut": "2027-07-21",
+   "fin": "2027-07-27",
+   "datesTexte": "Six avant-premières, 21 – 27 juill. 2027 ; création salle Richelieu en septembre 2027",
    "note": 3,
    "calcul": "C1 N3 H2",
    "pronostic": true,
-   "pourquoi": "Plein air, entrée au Répertoire.",
+   "pourquoi": "Avant-premières de la mise en scène de Thomas Jolly, initialement prévue au Jardin des Tuileries et créée salle Richelieu en septembre 2027.",
    "lien": "https://comedie-francaise.fr/2026-2027/la-tour-de-nesle",
    "billetterie": null,
    "publicJeune": true,
@@ -3031,11 +3131,15 @@
    "offres": [
     {
      "type": "Ouverture des ventes",
-     "vente": "2027-05-03",
-     "venteApprox": true,
-     "condition": "Sur le site du festival Paris l’été"
+     "vente": "2027-06-01",
+     "venteApprox": true
     }
-   ]
+   ],
+   "relaches": [
+    "2027-07-25"
+   ],
+   "horaires": "20h30",
+   "source": "https://www.comedie-francaise.fr/sites/default/files/2026-12/COMEDIE-FRA-Calendrier_2ePartie2627.pdf"
   },
   {
    "id": "la-vie-est-un-songe",
@@ -3058,9 +3162,9 @@
    "lieuId": "comedie-francaise",
    "salle": "Richelieu",
    "debut": "2027-03-11",
-   "fin": "2027-06-20",
-   "datesTexte": "11 mars – 20 juin 2027, en alternance ; dates précises publiées en janvier 2027",
-   "horaires": "2h20 sans entracte",
+   "fin": "2027-06-07",
+   "datesTexte": "11 mars – 7 juin 2027, en alternance",
+   "horaires": "20h30, matinées 14h (sam., dim.) ; 2h20 sans entracte",
    "note": 3,
    "calcul": "C1 N2 H1 +Chef-d’œuvre",
    "pronostic": true,
@@ -3073,11 +3177,75 @@
    "offres": [
     {
      "type": "Ouverture des ventes",
-     "vente": "2027-01-19",
+     "vente": "2027-01-19T11:00",
      "venteApprox": false
     }
    ],
-   "source": "https://www.comedie-francaise.fr/comment-reserver"
+   "source": "https://www.comedie-francaise.fr/sites/default/files/2026-12/COMEDIE-FRA-Calendrier_2ePartie2627.pdf",
+   "relaches": [
+    "2027-03-13",
+    "2027-03-14",
+    "2027-03-17",
+    "2027-03-18",
+    "2027-03-20",
+    "2027-03-21",
+    "2027-03-22",
+    "2027-03-24",
+    "2027-03-25",
+    "2027-03-26",
+    "2027-03-27",
+    "2027-03-29",
+    "2027-03-30",
+    "2027-04-01",
+    "2027-04-02",
+    "2027-04-04",
+    "2027-04-05",
+    "2027-04-06",
+    "2027-04-08",
+    "2027-04-09",
+    "2027-04-11",
+    "2027-04-13",
+    "2027-04-14",
+    "2027-04-15",
+    "2027-04-16",
+    "2027-04-18",
+    "2027-04-19",
+    "2027-04-20",
+    "2027-04-22",
+    "2027-04-23",
+    "2027-04-24",
+    "2027-04-26",
+    "2027-04-28",
+    "2027-04-30",
+    "2027-05-01",
+    "2027-05-02",
+    "2027-05-03",
+    "2027-05-04",
+    "2027-05-06",
+    "2027-05-09",
+    "2027-05-10",
+    "2027-05-11",
+    "2027-05-12",
+    "2027-05-13",
+    "2027-05-14",
+    "2027-05-16",
+    "2027-05-17",
+    "2027-05-18",
+    "2027-05-19",
+    "2027-05-21",
+    "2027-05-22",
+    "2027-05-24",
+    "2027-05-25",
+    "2027-05-26",
+    "2027-05-27",
+    "2027-05-28",
+    "2027-05-31",
+    "2027-06-01",
+    "2027-06-02",
+    "2027-06-03",
+    "2027-06-04",
+    "2027-06-06"
+   ]
   },
   {
    "id": "la-rose-la-bete-et-l-enfant",
@@ -3105,7 +3273,7 @@
    "salle": "Studio-Théâtre",
    "debut": "2027-04-01",
    "fin": "2027-05-23",
-   "datesTexte": "1er avril – 23 mai 2027 ; dates précises publiées en janvier 2027",
+   "datesTexte": "1er avril – 23 mai 2027",
    "note": 2,
    "calcul": "C1 N1 H0",
    "pronostic": true,
@@ -3115,11 +3283,32 @@
    "offres": [
     {
      "type": "Ouverture des ventes",
-     "vente": "2027-01-19",
+     "vente": "2027-01-19T11:00",
      "venteApprox": false
     }
    ],
-   "source": "https://www.comedie-francaise.fr/comment-reserver"
+   "source": "https://www.comedie-francaise.fr/sites/default/files/2026-12/COMEDIE-FRA-Calendrier_2ePartie2627.pdf",
+   "relaches": [
+    "2027-04-05",
+    "2027-04-06",
+    "2027-04-12",
+    "2027-04-13",
+    "2027-04-19",
+    "2027-04-20",
+    "2027-04-24",
+    "2027-04-25",
+    "2027-04-26",
+    "2027-04-27",
+    "2027-04-28",
+    "2027-05-01",
+    "2027-05-03",
+    "2027-05-04",
+    "2027-05-10",
+    "2027-05-11",
+    "2027-05-17",
+    "2027-05-18"
+   ],
+   "horaires": "18h30"
   },
   {
    "id": "polyeucte-soiree-repertoire",
@@ -3144,7 +3333,7 @@
    "debut": "2027-06-10",
    "fin": "2027-06-10",
    "datesTexte": "jeu. 10 juin 2027",
-   "horaires": "19h, présentation (salle Mounet-Sully) puis lecture",
+   "horaires": "20h30, précédée d’une présentation à 19h",
    "note": 3,
    "calcul": "C1 N2 H1 +Chef-d’œuvre",
    "pronostic": true,
@@ -3154,11 +3343,11 @@
    "offres": [
     {
      "type": "Ouverture des ventes",
-     "vente": "2027-01-19",
+     "vente": "2027-01-19T11:00",
      "venteApprox": false
     }
    ],
-   "source": "https://www.comedie-francaise.fr/comment-reserver"
+   "source": "https://www.comedie-francaise.fr/sites/default/files/2026-12/COMEDIE-FRA-Calendrier_2ePartie2627.pdf"
   },
   {
    "id": "lady-macbeth-de-mzensk",
@@ -3259,9 +3448,9 @@
    "lieuId": "comedie-francaise",
    "salle": "Richelieu",
    "debut": "2027-04-16",
-   "fin": "2027-07-25",
-   "datesTexte": "16 avril – 25 juill. 2027, en alternance ; dates précises publiées en janvier 2027",
-   "horaires": "2h20 sans entracte",
+   "fin": "2027-07-19",
+   "datesTexte": "16 avril – 19 juill. 2027, en alternance",
+   "horaires": "20h30, matinées 14h (sam., dim.) ; 2h20 sans entracte",
    "note": 3,
    "calcul": "C2 N2 H1 +Chef-d’œuvre",
    "pronostic": false,
@@ -3274,11 +3463,73 @@
    "offres": [
     {
      "type": "Ouverture des ventes",
-     "vente": "2027-01-19",
+     "vente": "2027-01-19T11:00",
      "venteApprox": false
     }
    ],
-   "source": "https://www.comedie-francaise.fr/comment-reserver"
+   "source": "https://www.comedie-francaise.fr/sites/default/files/2026-12/COMEDIE-FRA-Calendrier_2ePartie2627.pdf",
+   "relaches": [
+    "2027-04-17",
+    "2027-04-20",
+    "2027-04-21",
+    "2027-04-22",
+    "2027-04-23",
+    "2027-04-25",
+    "2027-04-26",
+    "2027-04-28",
+    "2027-04-29",
+    "2027-05-01",
+    "2027-05-04",
+    "2027-05-05",
+    "2027-05-07",
+    "2027-05-10",
+    "2027-05-11",
+    "2027-05-12",
+    "2027-05-13",
+    "2027-05-15",
+    "2027-05-18",
+    "2027-05-19",
+    "2027-05-20",
+    "2027-05-22",
+    "2027-05-25",
+    "2027-05-27",
+    "2027-05-29",
+    "2027-06-01",
+    "2027-06-02",
+    "2027-06-03",
+    "2027-06-04",
+    "2027-06-05",
+    "2027-06-07",
+    "2027-06-08",
+    "2027-06-09",
+    "2027-06-10",
+    "2027-06-11",
+    "2027-06-13",
+    "2027-06-15",
+    "2027-06-16",
+    "2027-06-17",
+    "2027-06-18",
+    "2027-06-20",
+    "2027-06-22",
+    "2027-06-23",
+    "2027-06-24",
+    "2027-06-27",
+    "2027-06-29",
+    "2027-06-30",
+    "2027-07-01",
+    "2027-07-04",
+    "2027-07-05",
+    "2027-07-06",
+    "2027-07-07",
+    "2027-07-08",
+    "2027-07-10",
+    "2027-07-11",
+    "2027-07-12",
+    "2027-07-14",
+    "2027-07-15",
+    "2027-07-17",
+    "2027-07-18"
+   ]
   },
   {
    "id": "le-canard-sauvage",
@@ -3552,7 +3803,7 @@
    "salle": "Richelieu",
    "debut": "2027-01-15",
    "fin": "2027-06-01",
-   "datesTexte": "15 janv. – 1er juin 2027, en alternance ; dates à partir du 1er mars publiées en janvier 2027",
+   "datesTexte": "15 janv. – 1er juin 2027, en alternance",
    "horaires": "20h30, matinées 14h (sam., dim.) ; 2h30 sans entracte",
    "note": 3,
    "calcul": "C1 N2 H1 +Chef-d’œuvre",
@@ -3566,7 +3817,7 @@
    "offres": [
     {
      "type": "Dates à partir du 1er mars",
-     "vente": "2027-01-19",
+     "vente": "2027-01-19T11:00",
      "venteApprox": false
     }
    ],
@@ -3598,9 +3849,82 @@
     "2027-02-22",
     "2027-02-23",
     "2027-02-25",
-    "2027-02-27"
+    "2027-02-27",
+    "2027-03-01",
+    "2027-03-02",
+    "2027-03-04",
+    "2027-03-05",
+    "2027-03-07",
+    "2027-03-08",
+    "2027-03-09",
+    "2027-03-10",
+    "2027-03-11",
+    "2027-03-12",
+    "2027-03-15",
+    "2027-03-16",
+    "2027-03-17",
+    "2027-03-18",
+    "2027-03-19",
+    "2027-03-22",
+    "2027-03-23",
+    "2027-03-24",
+    "2027-03-25",
+    "2027-03-26",
+    "2027-03-27",
+    "2027-03-30",
+    "2027-03-31",
+    "2027-04-02",
+    "2027-04-03",
+    "2027-04-05",
+    "2027-04-06",
+    "2027-04-07",
+    "2027-04-08",
+    "2027-04-09",
+    "2027-04-10",
+    "2027-04-12",
+    "2027-04-13",
+    "2027-04-14",
+    "2027-04-15",
+    "2027-04-16",
+    "2027-04-17",
+    "2027-04-18",
+    "2027-04-19",
+    "2027-04-20",
+    "2027-04-21",
+    "2027-04-22",
+    "2027-04-24",
+    "2027-04-25",
+    "2027-04-27",
+    "2027-04-28",
+    "2027-04-29",
+    "2027-04-30",
+    "2027-05-01",
+    "2027-05-02",
+    "2027-05-03",
+    "2027-05-04",
+    "2027-05-05",
+    "2027-05-07",
+    "2027-05-08",
+    "2027-05-09",
+    "2027-05-10",
+    "2027-05-11",
+    "2027-05-13",
+    "2027-05-14",
+    "2027-05-15",
+    "2027-05-17",
+    "2027-05-18",
+    "2027-05-20",
+    "2027-05-21",
+    "2027-05-23",
+    "2027-05-24",
+    "2027-05-26",
+    "2027-05-27",
+    "2027-05-28",
+    "2027-05-29",
+    "2027-05-30",
+    "2027-05-31"
    ],
-   "source": "https://www.comedie-francaise.fr/comment-reserver"
+   "source": "https://www.comedie-francaise.fr/sites/default/files/2026-12/COMEDIE-FRA-Calendrier_2ePartie2627.pdf"
   },
   {
    "id": "le-discours-d-un-roi",
@@ -4053,7 +4377,7 @@
    "salle": "Richelieu",
    "debut": "2027-06-03",
    "fin": "2027-07-25",
-   "datesTexte": "3 juin – 25 juill. 2027, en alternance ; dates précises publiées en janvier 2027",
+   "datesTexte": "3 juin – 25 juill. 2027, en alternance",
    "note": 3,
    "calcul": "C1 N3 H1 +Chef-d’œuvre",
    "pronostic": true,
@@ -4066,11 +4390,41 @@
    "offres": [
     {
      "type": "Ouverture des ventes",
-     "vente": "2027-01-19",
+     "vente": "2027-01-19T11:00",
      "venteApprox": false
     }
    ],
-   "source": "https://www.comedie-francaise.fr/comment-reserver"
+   "source": "https://www.comedie-francaise.fr/sites/default/files/2026-12/COMEDIE-FRA-Calendrier_2ePartie2627.pdf",
+   "relaches": [
+    "2027-06-05",
+    "2027-06-07",
+    "2027-06-10",
+    "2027-06-12",
+    "2027-06-14",
+    "2027-06-16",
+    "2027-06-17",
+    "2027-06-18",
+    "2027-06-21",
+    "2027-06-23",
+    "2027-06-25",
+    "2027-06-28",
+    "2027-06-30",
+    "2027-07-02",
+    "2027-07-03",
+    "2027-07-06",
+    "2027-07-08",
+    "2027-07-09",
+    "2027-07-13",
+    "2027-07-14",
+    "2027-07-16",
+    "2027-07-19",
+    "2027-07-20",
+    "2027-07-21",
+    "2027-07-22",
+    "2027-07-23",
+    "2027-07-24"
+   ],
+   "horaires": "20h30, matinées 14h (sam., dim.)"
   },
   {
    "id": "les-femmes-savantes",
@@ -4093,9 +4447,9 @@
    "lieuId": "comedie-francaise",
    "salle": "Richelieu",
    "debut": "2027-04-02",
-   "fin": "2027-07-24",
-   "datesTexte": "2 avril – 24 juill. 2027, en alternance ; dates précises publiées en janvier 2027",
-   "horaires": "2h10 sans entracte",
+   "fin": "2027-07-25",
+   "datesTexte": "2 avril – 25 juill. 2027, en alternance",
+   "horaires": "20h30, matinées 14h (lun., mer., sam., dim.), 18h30 (dim.) ; 2h10 sans entracte",
    "note": 3,
    "calcul": "C1 N2 H1 +Chef-d’œuvre",
    "pronostic": false,
@@ -4108,11 +4462,91 @@
    "offres": [
     {
      "type": "Ouverture des ventes",
-     "vente": "2027-01-19",
+     "vente": "2027-01-19T11:00",
      "venteApprox": false
     }
    ],
-   "source": "https://www.comedie-francaise.fr/comment-reserver"
+   "source": "https://www.comedie-francaise.fr/sites/default/files/2026-12/COMEDIE-FRA-Calendrier_2ePartie2627.pdf",
+   "relaches": [
+    "2027-04-03",
+    "2027-04-05",
+    "2027-04-07",
+    "2027-04-09",
+    "2027-04-12",
+    "2027-04-13",
+    "2027-04-15",
+    "2027-04-16",
+    "2027-04-18",
+    "2027-04-19",
+    "2027-04-21",
+    "2027-04-23",
+    "2027-04-26",
+    "2027-04-27",
+    "2027-04-28",
+    "2027-04-29",
+    "2027-04-30",
+    "2027-05-01",
+    "2027-05-03",
+    "2027-05-05",
+    "2027-05-06",
+    "2027-05-07",
+    "2027-05-08",
+    "2027-05-10",
+    "2027-05-11",
+    "2027-05-12",
+    "2027-05-14",
+    "2027-05-16",
+    "2027-05-19",
+    "2027-05-20",
+    "2027-05-21",
+    "2027-05-23",
+    "2027-05-24",
+    "2027-05-25",
+    "2027-05-26",
+    "2027-05-27",
+    "2027-05-28",
+    "2027-05-30",
+    "2027-05-31",
+    "2027-06-01",
+    "2027-06-02",
+    "2027-06-03",
+    "2027-06-04",
+    "2027-06-06",
+    "2027-06-07",
+    "2027-06-08",
+    "2027-06-09",
+    "2027-06-10",
+    "2027-06-11",
+    "2027-06-14",
+    "2027-06-15",
+    "2027-06-17",
+    "2027-06-18",
+    "2027-06-19",
+    "2027-06-21",
+    "2027-06-22",
+    "2027-06-24",
+    "2027-06-25",
+    "2027-06-26",
+    "2027-06-28",
+    "2027-06-29",
+    "2027-07-01",
+    "2027-07-02",
+    "2027-07-03",
+    "2027-07-05",
+    "2027-07-07",
+    "2027-07-09",
+    "2027-07-10",
+    "2027-07-12",
+    "2027-07-13",
+    "2027-07-15",
+    "2027-07-16",
+    "2027-07-17",
+    "2027-07-19",
+    "2027-07-20",
+    "2027-07-21",
+    "2027-07-22",
+    "2027-07-23"
+   ]
   },
   {
    "id": "les-miserables",
@@ -6942,7 +7376,7 @@
    "salle": "Richelieu",
    "debut": "2026-11-30",
    "fin": "2027-03-09",
-   "datesTexte": "30 nov. 2026 – 9 mars 2027, en alternance ; dates à partir du 1er mars publiées en janvier 2027",
+   "datesTexte": "30 nov. – 9 mars 2027, en alternance",
    "note": 2,
    "calcul": "C1 N2 H0 +Chef-d’œuvre",
    "pronostic": false,
@@ -6951,7 +7385,7 @@
    "offres": [
     {
      "type": "Dates à partir du 1er mars",
-     "vente": "2027-01-19",
+     "vente": "2027-01-19T11:00",
      "venteApprox": false
     }
    ],
@@ -7018,10 +7452,16 @@
     "2027-02-23",
     "2027-02-24",
     "2027-02-25",
-    "2027-02-26"
+    "2027-02-26",
+    "2027-03-01",
+    "2027-03-02",
+    "2027-03-03",
+    "2027-03-05",
+    "2027-03-06",
+    "2027-03-08"
    ],
    "etat": "dernieres-places",
-   "source": "https://www.comedie-francaise.fr/comment-reserver"
+   "source": "https://www.comedie-francaise.fr/sites/default/files/2026-12/COMEDIE-FRA-Calendrier_2ePartie2627.pdf"
   },
   {
    "id": "les-fourberies-de-scapin",
@@ -7310,7 +7750,7 @@
    "salle": "Richelieu",
    "debut": "2027-01-28",
    "fin": "2027-04-18",
-   "datesTexte": "28 janv. – 18 avril 2027, en alternance ; dates à partir du 1er mars publiées en janvier 2027",
+   "datesTexte": "28 janv. – 18 avril 2027, en alternance",
    "note": 3,
    "calcul": "C2 N3 H1",
    "pronostic": false,
@@ -7319,7 +7759,7 @@
    "offres": [
     {
      "type": "Dates à partir du 1er mars",
-     "vente": "2027-01-19",
+     "vente": "2027-01-19T11:00",
      "venteApprox": false
     }
    ],
@@ -7343,10 +7783,45 @@
     "2027-02-20",
     "2027-02-22",
     "2027-02-23",
-    "2027-02-24"
+    "2027-02-24",
+    "2027-03-02",
+    "2027-03-03",
+    "2027-03-04",
+    "2027-03-06",
+    "2027-03-08",
+    "2027-03-09",
+    "2027-03-10",
+    "2027-03-11",
+    "2027-03-12",
+    "2027-03-13",
+    "2027-03-15",
+    "2027-03-16",
+    "2027-03-17",
+    "2027-03-19",
+    "2027-03-21",
+    "2027-03-22",
+    "2027-03-23",
+    "2027-03-25",
+    "2027-03-26",
+    "2027-03-27",
+    "2027-03-28",
+    "2027-03-31",
+    "2027-04-01",
+    "2027-04-02",
+    "2027-04-04",
+    "2027-04-06",
+    "2027-04-07",
+    "2027-04-08",
+    "2027-04-10",
+    "2027-04-11",
+    "2027-04-12",
+    "2027-04-14",
+    "2027-04-15",
+    "2027-04-16",
+    "2027-04-17"
    ],
    "etat": "dernieres-places",
-   "source": "https://www.comedie-francaise.fr/comment-reserver"
+   "source": "https://www.comedie-francaise.fr/sites/default/files/2026-12/COMEDIE-FRA-Calendrier_2ePartie2627.pdf"
   },
   {
    "id": "lso-rattle-john-adams",
