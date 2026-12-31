@@ -36,12 +36,6 @@
    "didon-et-enee"
   ]
  },
- "adele-joulin": {
-  "nom": "Adèle Joulin",
-  "sorties": [
-   "aria-da-capo"
-  ]
- },
  "adeline-d-hermy": {
   "nom": "Adeline d’Hermy",
   "sorties": [
@@ -67,6 +61,12 @@
   "nom": "Agathe Peyrard",
   "sorties": [
    "le-ventre-de-paris"
+  ]
+ },
+ "agnes-obel": {
+  "nom": "Agnes Obel",
+  "sorties": [
+   "agnes-obel-olympia-2027"
   ]
  },
  "agneta-eichenholz": {
@@ -261,6 +261,12 @@
   "nom": "Alondra de la Parra",
   "sorties": [
    "joyaux"
+  ]
+ },
+ "alpha-wann": {
+  "nom": "Alpha Wann",
+  "sorties": [
+   "alpha-wann-accor-arena-2027"
   ]
  },
  "alyssa-grace": {
@@ -472,7 +478,6 @@
  "anne-roumanoff": {
   "nom": "Anne Roumanoff",
   "sorties": [
-   "anne-roumanoff-l-age-libre",
    "vu-anne-roumanoff-aimons-nous"
   ]
  },
@@ -480,7 +485,6 @@
   "nom": "Anne Teresa De Keersmaeker",
   "sorties": [
    "brel-de-keersmaeker-suresnes",
-   "gla55-de-keersmaeker",
    "vu-brel",
    "vu-rosas-danst-rosas"
   ]
@@ -521,18 +525,6 @@
   "nom": "Antonio Vivaldi",
   "sorties": [
    "la-griselda"
-  ]
- },
- "anyma": {
-  "nom": "Anyma",
-  "sorties": [
-   "anyma-paris-la-defense-arena"
-  ]
- },
- "areski-moreira": {
-  "nom": "Areski Moreira",
-  "sorties": [
-   "aria-da-capo"
   ]
  },
  "ariane-ascaride": {
@@ -633,6 +625,12 @@
    "vu-avalon-bloom-point-ephemere-2025"
   ]
  },
+ "avishai-cohen": {
+  "nom": "Avishai Cohen",
+  "sorties": [
+   "avishai-cohen-pleyel-2027"
+  ]
+ },
  "axel-auriant": {
   "nom": "Axel Auriant",
   "sorties": [
@@ -652,16 +650,16 @@
    "race-d-ep"
   ]
  },
+ "aziz-ansari": {
+  "nom": "Aziz Ansari",
+  "sorties": [
+   "aziz-ansari-casino-de-paris-2027"
+  ]
+ },
  "bachar-mar-khalife": {
   "nom": "Bachar Mar-Khalifé",
   "sorties": [
    "vu-taire"
-  ]
- },
- "back-to-back-theatre": {
-  "nom": "Back to Back Theatre",
-  "sorties": [
-   "food-court"
   ]
  },
  "bakary-sangare": {
@@ -825,12 +823,6 @@
    "vu-une-mouette"
   ]
  },
- "bl-ndman": {
-  "nom": "Bl!ndman",
-  "sorties": [
-   "gla55-de-keersmaeker"
-  ]
- },
  "black-eyed-peas": {
   "nom": "Black Eyed Peas",
   "sorties": [
@@ -898,12 +890,6 @@
    "anna-netrebko-brian-jagde-george-petean"
   ]
  },
- "bruce-gladwin": {
-  "nom": "Bruce Gladwin",
-  "sorties": [
-   "food-court"
-  ]
- },
  "bruno-de-sa": {
   "nom": "Bruno de Sá",
   "sorties": [
@@ -928,12 +914,6 @@
    "camille-grand-rex-2027"
   ]
  },
- "camille-de-toledo": {
-  "nom": "Camille de Toledo",
-  "sorties": [
-   "thesee-sa-vie-nouvelle"
-  ]
- },
  "camille-delaforge": {
   "nom": "Camille Delaforge",
   "sorties": [
@@ -943,7 +923,6 @@
  "camille-leon-fucien": {
   "nom": "Camille Léon-Fucien",
   "sorties": [
-   "la-parabole-du-seum",
    "vu-la-parabole-du-seum-avignon"
   ]
  },
@@ -1017,7 +996,6 @@
  "celine-champinot": {
   "nom": "Céline Champinot",
   "sorties": [
-   "la-parabole-du-seum",
    "vu-la-parabole-du-seum-avignon"
   ]
  },
@@ -1516,6 +1494,12 @@
    "thrice"
   ]
  },
+ "damien-rice": {
+  "nom": "Damien Rice",
+  "sorties": [
+   "damien-rice-grand-rex-2027"
+  ]
+ },
  "damso": {
   "nom": "Damso",
   "sorties": [
@@ -1587,12 +1571,6 @@
   "nom": "Davide Luciano",
   "sorties": [
    "don-giovanni"
-  ]
- },
- "deborah-lary": {
-  "nom": "Deborah Lary",
-  "sorties": [
-   "fondre-gourfink"
   ]
  },
  "denis-diderot": {
@@ -1719,6 +1697,12 @@
   "sorties": [
    "le-suicide",
    "vu-les-bonnes"
+  ]
+ },
+ "editors": {
+  "nom": "Editors",
+  "sorties": [
+   "editors-cigale-2027"
   ]
  },
  "edouard-lalo": {
@@ -2030,6 +2014,7 @@
  "fave": {
   "nom": "Favé",
   "sorties": [
+   "fave-accor-arena-2028",
    "vu-solidays-2023-dimanche"
   ]
  },
@@ -2226,12 +2211,6 @@
    "maria-stuarda"
   ]
  },
- "gai-behar": {
-  "nom": "Gai Behar",
-  "sorties": [
-   "delay-the-sadness"
-  ]
- },
  "garance-bocobza": {
   "nom": "Garance Bocobza",
   "sorties": [
@@ -2383,7 +2362,7 @@
  "gims": {
   "nom": "Gims",
   "sorties": [
-   "gims-paris-la-defense-arena",
+   "gims-paris-la-defense-arena-2027",
    "vu-solidays-2025-dimanche"
   ]
  },
@@ -2430,12 +2409,6 @@
   "nom": "Grégoire Hetzel",
   "sorties": [
    "giselle"
-  ]
- },
- "guilain-desenclos": {
-  "nom": "Guilain Desenclos",
-  "sorties": [
-   "aria-da-capo"
   ]
  },
  "guillaume-barbot": {
@@ -2521,12 +2494,6 @@
    "remember-me-bourse-de-commerce"
   ]
  },
- "guy-cassiers": {
-  "nom": "Guy Cassiers",
-  "sorties": [
-   "thesee-sa-vie-nouvelle"
-  ]
- },
  "guy2bezbar": {
   "nom": "Guy2Bezbar",
   "sorties": [
@@ -2579,7 +2546,6 @@
  "hassan-gourniz": {
   "nom": "Hassan Gourniz",
   "sorties": [
-   "la-parabole-du-seum",
    "vu-la-parabole-du-seum-avignon"
   ]
  },
@@ -2645,6 +2611,12 @@
    "shabaab"
   ]
  },
+ "hot-chip": {
+  "nom": "Hot Chip",
+  "sorties": [
+   "hot-chip-bataclan-2027"
+  ]
+ },
  "hubert-colas": {
   "nom": "Hubert Colas",
   "sorties": [
@@ -2679,12 +2651,6 @@
   "nom": "Ichiro Sugae",
   "sorties": [
    "seppuku"
-  ]
- },
- "ictus": {
-  "nom": "Ictus",
-  "sorties": [
-   "gla55-de-keersmaeker"
   ]
  },
  "igor-stravinsky": {
@@ -2753,16 +2719,16 @@
    "mary-said-what-she-said"
   ]
  },
- "isabelle-lafon": {
-  "nom": "Isabelle Lafon",
-  "sorties": [
-   "celle-qui-doute"
-  ]
- },
  "isabelle-mouchard": {
   "nom": "Isabelle Mouchard",
   "sorties": [
    "zero"
+  ]
+ },
+ "isaiah-rashad": {
+  "nom": "Isaiah Rashad",
+  "sorties": [
+   "isaiah-rashad-elysee-montmartre-2027"
   ]
  },
  "ismael-belabid-lenoir": {
@@ -2820,18 +2786,6 @@
    "vu-from-martin-to-eden"
   ]
  },
- "jacob-jonas": {
-  "nom": "Jacob Jonas",
-  "sorties": [
-   "restart"
-  ]
- },
- "jacob-jonas-the-company": {
-  "nom": "Jacob Jonas The Company",
-  "sorties": [
-   "restart"
-  ]
- },
  "jacques-brel": {
   "nom": "Jacques Brel",
   "sorties": [
@@ -2854,12 +2808,6 @@
   "nom": "Jain",
   "sorties": [
    "vu-solidays-2023-vendredi"
-  ]
- },
- "jalal-asapil": {
-  "nom": "Jalal Asapil",
-  "sorties": [
-   "food-court"
   ]
  },
  "james-bonas": {
@@ -2967,12 +2915,6 @@
    "jean-michel-jarre-oxygene-2027"
   ]
  },
- "jean-philippe-daguerre": {
-  "nom": "Jean-Philippe Daguerre",
-  "sorties": [
-   "du-charbon-dans-les-veines"
-  ]
- },
  "jean-philippe-francois": {
   "nom": "Jean-Philippe François",
   "sorties": [
@@ -3008,12 +2950,6 @@
   "nom": "Jeanne Added",
   "sorties": [
    "jeanne-added-olympia-2027"
-  ]
- },
- "jeanne-candel": {
-  "nom": "Jeanne Candel",
-  "sorties": [
-   "capra-une-chevre"
   ]
  },
  "jeanne-favre": {
@@ -3364,12 +3300,6 @@
    "rave-l-age-d-or"
   ]
  },
- "kasper-t-toeplitz": {
-  "nom": "Kasper T. Toeplitz",
-  "sorties": [
-   "fondre-gourfink"
-  ]
- },
  "kazan-tachimoto": {
   "nom": "Kazan Tachimoto",
   "sorties": [
@@ -3453,6 +3383,12 @@
    "les-sept-peches-capitaux"
   ]
  },
+ "kyo": {
+  "nom": "Kyo",
+  "sorties": [
+   "kyo-paris-la-defense-arena-2027"
+  ]
+ },
  "l2b": {
   "nom": "L2B",
   "sorties": [
@@ -3469,6 +3405,12 @@
   "nom": "La Femme",
   "sorties": [
    "vu-solidays-2023-dimanche"
+  ]
+ },
+ "la-feve": {
+  "nom": "La Fève",
+  "sorties": [
+   "la-feve-accor-arena-2027"
   ]
  },
  "la-horde": {
@@ -3519,12 +3461,6 @@
   "sorties": [
    "10-000-langages-pour-en-faire-un",
    "zero"
-  ]
- },
- "laure-mathis": {
-  "nom": "Laure Mathis",
-  "sorties": [
-   "capra-une-chevre"
   ]
  },
  "laurence-cote": {
@@ -3707,6 +3643,12 @@
    "l-ange-du-foyer"
   ]
  },
+ "leonor-fini": {
+  "nom": "Leonor Fini",
+  "sorties": [
+   "leonor-fini-mam-2027"
+  ]
+ },
  "leonore-vanier": {
   "nom": "Léonore Vanier",
   "sorties": [
@@ -3819,7 +3761,6 @@
  "living-smile-vidya": {
   "nom": "Living Smile Vidya",
   "sorties": [
-   "la-parabole-du-seum",
    "vu-la-parabole-du-seum-avignon"
   ]
  },
@@ -3948,7 +3889,6 @@
  "loulie-houmed": {
   "nom": "Loulie Houmed",
   "sorties": [
-   "la-parabole-du-seum",
    "vu-la-parabole-du-seum-avignon"
   ]
  },
@@ -4084,12 +4024,6 @@
    "a-la-renverse"
   ]
  },
- "marcel-bozonnet": {
-  "nom": "Marcel Bozonnet",
-  "sorties": [
-   "deux-trois-choses-qu-elle-nous-dit-d-elle"
-  ]
- },
  "marco-armiliato": {
   "nom": "Marco Armiliato",
   "sorties": [
@@ -4120,18 +4054,6 @@
   "sorties": [
    "berlin-mon-garcon",
    "miroir-de-nos-peines"
-  ]
- },
- "marie-armelle-deguy": {
-  "nom": "Marie-Armelle Deguy",
-  "sorties": [
-   "deux-trois-choses-qu-elle-nous-dit-d-elle"
-  ]
- },
- "marie-bourgeois": {
-  "nom": "Marie Bourgeois",
-  "sorties": [
-   "le-petit-cirque"
   ]
  },
  "marie-depoorter": {
@@ -4206,6 +4128,12 @@
   "nom": "Marivaux",
   "sorties": [
    "les-fausses-confidences"
+  ]
+ },
+ "mariza": {
+  "nom": "Mariza",
+  "sorties": [
+   "mariza-olympia-2027"
   ]
  },
  "marlon-hoffstadt": {
@@ -4423,12 +4351,6 @@
    "vu-solidays-2023-samedi"
   ]
  },
- "miguel-rothschild": {
-  "nom": "Miguel Rothschild",
-  "sorties": [
-   "miguel-rothschild-chroniques-de-la-mer"
-  ]
- },
  "mika": {
   "nom": "Mika",
   "sorties": [
@@ -4459,6 +4381,12 @@
   "nom": "Milo Rau",
   "sorties": [
    "vu-le-proces-pelicot"
+  ]
+ },
+ "ministry": {
+  "nom": "Ministry",
+  "sorties": [
+   "ministry-bataclan-2027"
   ]
  },
  "miriam-feuersinger": {
@@ -4534,12 +4462,6 @@
    "muse-paris-la-defense-arena"
   ]
  },
- "myriam-gourfink": {
-  "nom": "Myriam Gourfink",
-  "sorties": [
-   "fondre-gourfink"
-  ]
- },
  "myrthe-vermeulen": {
   "nom": "Myrthe Vermeulen",
   "sorties": [
@@ -4550,7 +4472,6 @@
  "nabila-mekkid": {
   "nom": "Nabila Mekkid",
   "sorties": [
-   "la-parabole-du-seum",
    "vu-la-parabole-du-seum-avignon"
   ]
  },
@@ -4679,6 +4600,7 @@
  "niska": {
   "nom": "Niska",
   "sorties": [
+   "niska-stade-de-france-2027",
    "vu-solidays-2025-samedi"
   ]
  },
@@ -4788,6 +4710,12 @@
    "olivia-rodrigo-unraveled-tour"
   ]
  },
+ "olivier-gabet": {
+  "nom": "Olivier Gabet",
+  "sorties": [
+   "l-objet-louvre-pompidou"
+  ]
+ },
  "olivier-saccomano": {
   "nom": "Olivier Saccomano",
   "sorties": [
@@ -4798,6 +4726,12 @@
   "nom": "Olivier Solivérès",
   "sorties": [
    "vu-le-cercle-des-poetes-disparus"
+  ]
+ },
+ "orbital": {
+  "nom": "Orbital",
+  "sorties": [
+   "orbital-bataclan-2027"
   ]
  },
  "orchestre-de-l-opera-de-zurich": {
@@ -4984,12 +4918,6 @@
    "vu-art-majeur"
   ]
  },
- "pauline-huruguen": {
-  "nom": "Pauline Huruguen",
-  "sorties": [
-   "capra-une-chevre"
-  ]
- },
  "pauline-susini": {
   "nom": "Pauline Susini",
   "sorties": [
@@ -5048,7 +4976,6 @@
  "philip-glass": {
   "nom": "Philip Glass",
   "sorties": [
-   "gla55-de-keersmaeker",
    "la-belle-et-la-bete-glass"
   ]
  },
@@ -5172,7 +5099,6 @@
   "nom": "Pomme",
   "sorties": [
    "hyper-weekend-festival-2027-dimanche",
-   "le-petit-cirque",
    "pomme-accor-arena-2027",
    "pomme-olympia-2027",
    "vu-solidays-2024",
@@ -5184,6 +5110,12 @@
   "sorties": [
    "l-elixir-d-amour",
    "les-pecheurs-de-perles"
+  ]
+ },
+ "public-image-ltd": {
+  "nom": "Public Image Ltd",
+  "sorties": [
+   "public-image-ltd-cigale-2027"
   ]
  },
  "purple-disco-machine": {
@@ -5231,7 +5163,6 @@
  "rebecca-chaillon": {
   "nom": "Rébecca Chaillon",
   "sorties": [
-   "la-parabole-du-seum",
    "vu-la-parabole-du-seum-avignon"
   ]
  },
@@ -5394,7 +5325,6 @@
   "nom": "Rosas",
   "sorties": [
    "brel-de-keersmaeker-suresnes",
-   "gla55-de-keersmaeker",
    "vu-brel",
    "vu-rosas-danst-rosas"
   ]
@@ -5403,6 +5333,12 @@
   "nom": "Roxanne Roux",
   "sorties": [
    "ellen-babic"
+  ]
+ },
+ "royal-blood": {
+  "nom": "Royal Blood",
+  "sorties": [
+   "royal-blood-zenith-2027"
   ]
  },
  "rudolf-noureev": {
@@ -5433,12 +5369,6 @@
   "nom": "Ryan Steele",
   "sorties": [
    "vu-un-americain-a-paris"
-  ]
- },
- "s-e-d": {
-  "nom": "S-E-D",
-  "sorties": [
-   "delay-the-sadness"
   ]
  },
  "sachiko-hara": {
@@ -5489,24 +5419,6 @@
    "santana-accor-arena-2027"
   ]
  },
- "sarah-goninon": {
-  "nom": "Sarah Goninon",
-  "sorties": [
-   "food-court"
-  ]
- },
- "sarah-le-picard": {
-  "nom": "Sarah Le Picard",
-  "sorties": [
-   "capra-une-chevre"
-  ]
- },
- "sarah-mainwaring": {
-  "nom": "Sarah Mainwaring",
-  "sorties": [
-   "food-court"
-  ]
- },
  "sasha-rau": {
   "nom": "Sasha Rau",
   "sorties": [
@@ -5551,12 +5463,6 @@
    "faust-castellucci"
   ]
  },
- "scott-price": {
-  "nom": "Scott Price",
-  "sorties": [
-   "food-court"
-  ]
- },
  "sdm": {
   "nom": "SDM",
   "sorties": [
@@ -5586,12 +5492,6 @@
   "sorties": [
    "ruy-blas",
    "vu-une-mouette"
-  ]
- },
- "sebastien-tellier": {
-  "nom": "Sébastien Tellier",
-  "sorties": [
-   "sebastien-tellier-pleyel"
   ]
  },
  "sefa-yeboah": {
@@ -5651,12 +5551,6 @@
    "rhinoceros"
   ]
  },
- "severine-chavrier": {
-  "nom": "Séverine Chavrier",
-  "sorties": [
-   "aria-da-capo"
-  ]
- },
  "shahar-binyamini": {
   "nom": "Shahar Binyamini",
   "sorties": [
@@ -5669,16 +5563,16 @@
    "vu-solidays-2023-dimanche"
   ]
  },
- "sharon-eyal": {
-  "nom": "Sharon Eyal",
-  "sorties": [
-   "delay-the-sadness"
-  ]
- },
  "shay": {
   "nom": "Shay",
   "sorties": [
    "vu-solidays-2025-vendredi"
+  ]
+ },
+ "shygirl": {
+  "nom": "Shygirl",
+  "sorties": [
+   "shygirl-elysee-montmartre-2027"
   ]
  },
  "simon-deletang": {
@@ -5715,14 +5609,19 @@
  "simone-de-beauvoir": {
   "nom": "Simone de Beauvoir",
   "sorties": [
-   "apres-guerre",
-   "deux-trois-choses-qu-elle-nous-dit-d-elle"
+   "apres-guerre"
   ]
  },
  "skrillex": {
   "nom": "Skrillex",
   "sorties": [
    "vu-we-love-green-2023-dimanche"
+  ]
+ },
+ "snarky-puppy": {
+  "nom": "Snarky Puppy",
+  "sorties": [
+   "snarky-puppy-pleyel-2027"
   ]
  },
  "sofia-andrukhovych": {
@@ -5891,6 +5790,12 @@
    "vu-le-soulier-de-satin"
   ]
  },
+ "supergrass": {
+  "nom": "Supergrass",
+  "sorties": [
+   "supergrass-casino-de-paris-2027"
+  ]
+ },
  "suzane": {
   "nom": "Suzane",
   "sorties": [
@@ -5966,12 +5871,6 @@
    "tame-impala"
   ]
  },
- "tamika-simpson": {
-  "nom": "Tamika Simpson",
-  "sorties": [
-   "food-court"
-  ]
- },
  "tanya-beyeler": {
   "nom": "Tanya Beyeler",
   "sorties": [
@@ -6032,12 +5931,6 @@
    "my-fierce-ignorant-step"
   ]
  },
- "the-necks": {
-  "nom": "The Necks",
-  "sorties": [
-   "food-court"
-  ]
- },
  "the-smashing-pumpkins": {
   "nom": "The Smashing Pumpkins",
   "sorties": [
@@ -6087,12 +5980,6 @@
    "theodora-accor-arena-2027",
    "vu-fete-de-l-humanite-2025-vendredi",
    "vu-theodora-zenith-2026"
-  ]
- },
- "thibault-perriard": {
-  "nom": "Thibault Perriard",
-  "sorties": [
-   "capra-une-chevre"
   ]
  },
  "thierry-de-mey": {
@@ -6208,7 +6095,14 @@
  "toto": {
   "nom": "Toto",
   "sorties": [
+   "toto-accor-arena-2027",
    "vu-toto-orange-2024"
+  ]
+ },
+ "trentem-ller": {
+  "nom": "Trentemøller",
+  "sorties": [
+   "trentemoller-cigale-2027"
   ]
  },
  "triangle-des-bermudes": {
@@ -6236,6 +6130,12 @@
    "une-odyssee"
   ]
  },
+ "two-door-cinema-club": {
+  "nom": "Two Door Cinema Club",
+  "sorties": [
+   "two-door-cinema-club-pleyel-2027"
+  ]
+ },
  "u2": {
   "nom": "U2",
   "sorties": [
@@ -6258,12 +6158,6 @@
   "nom": "Valérie Dashwood",
   "sorties": [
    "rhinoceros"
-  ]
- },
- "valerie-dreville": {
-  "nom": "Valérie Dréville",
-  "sorties": [
-   "thesee-sa-vie-nouvelle"
   ]
  },
  "valerie-lemercier": {
@@ -6314,7 +6208,6 @@
  "veronique-sanson": {
   "nom": "Véronique Sanson",
   "sorties": [
-   "veronique-sanson-seine-musicale-2026",
    "veronique-sanson-seine-musicale-2027"
   ]
  },
@@ -6326,22 +6219,10 @@
    "vu-art-majeur"
   ]
  },
- "veronique-weil": {
-  "nom": "Véronique Weil",
-  "sorties": [
-   "fondre-gourfink"
-  ]
- },
  "vianney": {
   "nom": "Vianney",
   "sorties": [
    "vianney-accor-arena-2027"
-  ]
- },
- "victor-gadin": {
-  "nom": "Victor Gadin",
-  "sorties": [
-   "aria-da-capo"
   ]
  },
  "victor-hugo": {
@@ -6411,7 +6292,6 @@
  "vladislav-galard": {
   "nom": "Vladislav Galard",
   "sorties": [
-   "capra-une-chevre",
    "chiens"
   ]
  },
@@ -6502,14 +6382,7 @@
  "yanis-boulahia": {
   "nom": "Yanis Boulahia",
   "sorties": [
-   "la-parabole-du-seum",
    "vu-la-parabole-du-seum-avignon"
-  ]
- },
- "yoann-bourgeois": {
-  "nom": "Yoann Bourgeois",
-  "sorties": [
-   "le-petit-cirque"
   ]
  },
  "yoann-gasiorowski": {

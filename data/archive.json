@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16",
+ "maj": "2026-12-31",
  "sorties": [
   {
    "id": "la-jalousie",
@@ -1182,6 +1182,754 @@
    "pourquoi": "Seule date française de l’ancien chanteur des Smiths.",
    "lien": "https://www.ticketmaster.fr/fr/manifestation/resultat?ipSearch=Morrissey",
    "source": "https://www.jamapp.fr/salle/la-seine-musicale-grande-seine"
+  },
+  {
+   "id": "aria-da-capo",
+   "titre": "Aria da Capo",
+   "categorie": "Théâtre",
+   "artistes": [
+    {
+     "nom": "Séverine Chavrier",
+     "role": "mise en scène"
+    },
+    {
+     "nom": "Guilain Desenclos",
+     "role": "interprète"
+    },
+    {
+     "nom": "Victor Gadin",
+     "role": "interprète"
+    },
+    {
+     "nom": "Adèle Joulin",
+     "role": "interprète"
+    },
+    {
+     "nom": "Areski Moreira",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "theatre-de-la-ville",
+   "salle": "Abbesses",
+   "debut": "2026-12-10",
+   "fin": "2026-12-18",
+   "datesTexte": "10 – 18 déc. 2026, relâche le dimanche",
+   "horaires": "20h",
+   "note": 2,
+   "calcul": "C1 N2 H0",
+   "pronostic": false,
+   "pourquoi": "",
+   "lien": "https://www.theatredelaville-paris.com/fr/spectacles/saison-26-27/theatre/aria-da-capo-severine-chavrier",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": [],
+   "relaches": [
+    "dim"
+   ]
+  },
+  {
+   "id": "capra-une-chevre",
+   "titre": "CAPRA (une chèvre)",
+   "categorie": "Théâtre",
+   "artistes": [
+    {
+     "nom": "Jeanne Candel",
+     "role": "mise en scène"
+    },
+    {
+     "nom": "Jeanne Candel",
+     "role": "auteur"
+    },
+    {
+     "nom": "Jeanne Candel",
+     "role": "interprète"
+    },
+    {
+     "nom": "Vladislav Galard",
+     "role": "interprète"
+    },
+    {
+     "nom": "Pauline Huruguen",
+     "role": "interprète"
+    },
+    {
+     "nom": "Sarah Le Picard",
+     "role": "interprète"
+    },
+    {
+     "nom": "Laure Mathis",
+     "role": "interprète"
+    },
+    {
+     "nom": "Thibault Perriard",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "tgp",
+   "salle": "",
+   "debut": "2026-12-02",
+   "fin": "2026-12-13",
+   "datesTexte": "2 – 13 déc. 2026, relâche le mardi",
+   "horaires": "19h30, sam. 17h, dim. 15h ; 2h",
+   "note": 2,
+   "calcul": "C1 N2 H0",
+   "pronostic": false,
+   "pourquoi": "Création.",
+   "lien": "https://tgp.theatregerardphilipe.com/spectacle/capra-une-chevre/",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": [],
+   "relaches": [
+    "mar"
+   ]
+  },
+  {
+   "id": "celle-qui-doute",
+   "titre": "Celle qui doute",
+   "categorie": "Théâtre",
+   "artistes": [
+    {
+     "nom": "Isabelle Lafon",
+     "role": "mise en scène"
+    },
+    {
+     "nom": "Isabelle Lafon",
+     "role": "auteur"
+    },
+    {
+     "nom": "Isabelle Lafon",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "la-colline",
+   "salle": "Petit théâtre",
+   "debut": "2026-11-12",
+   "fin": "2026-12-12",
+   "datesTexte": "12 nov. – 12 déc. 2026, relâche dimanche et lundi",
+   "horaires": "20h30, sam. 18h",
+   "note": 2,
+   "calcul": "C1 N1 H0",
+   "pronostic": true,
+   "pourquoi": "Seule en scène, 1h15. Nouveaux horaires : 20h30 en semaine, 18h le samedi.",
+   "lien": "https://www.colline.fr/spectacles/celle-qui-doute",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": [],
+   "relaches": [
+    "dim",
+    "lun"
+   ]
+  },
+  {
+   "id": "delay-the-sadness",
+   "titre": "Delay the Sadness",
+   "categorie": "Danse",
+   "artistes": [
+    {
+     "nom": "Sharon Eyal",
+     "role": "chorégraphie"
+    },
+    {
+     "nom": "Gai Behar",
+     "role": "chorégraphie"
+    },
+    {
+     "nom": "S-E-D",
+     "role": "compagnie"
+    }
+   ],
+   "lieuId": "rond-point",
+   "salle": "",
+   "debut": "2026-12-16",
+   "fin": "2026-12-19",
+   "datesTexte": "16 – 19 déc. 2026",
+   "horaires": "21h, sam. 20h",
+   "note": 3,
+   "calcul": "C2 N3 H1",
+   "pronostic": false,
+   "pourquoi": "Huit danseurs, pièce sur le deuil. Aussi aux Gémeaux fin novembre. Plus tôt qu'à Chaillot.",
+   "lien": "https://www.theatredurondpoint.fr/fr/programmation/saison-26-27/danse/delay-the-sadness",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": [],
+   "etat": "complet"
+  },
+  {
+   "id": "deux-trois-choses-qu-elle-nous-dit-d-elle",
+   "titre": "Deux trois choses qu'elle nous dit d'elle",
+   "categorie": "Théâtre",
+   "artistes": [
+    {
+     "nom": "Simone de Beauvoir",
+     "role": "auteur"
+    },
+    {
+     "nom": "Marie-Armelle Deguy",
+     "role": "interprète"
+    },
+    {
+     "nom": "Marcel Bozonnet",
+     "role": "mise en scène"
+    },
+    {
+     "nom": "Marie-Armelle Deguy",
+     "role": "mise en scène"
+    }
+   ],
+   "lieuId": "theatre-de-la-ville",
+   "salle": "Sarah Bernhardt, Studio",
+   "debut": "2026-12-01",
+   "fin": "2026-12-19",
+   "datesTexte": "1er – 19 déc. 2026, relâche les dimanches et les 5, 14, 15 et 17 déc.",
+   "horaires": "20h",
+   "note": 2,
+   "calcul": "C1 N1 H0",
+   "pronostic": true,
+   "pourquoi": "Création.",
+   "lien": "https://www.theatredelaville-paris.com/fr/spectacles/saison-26-27/theatre/simone-de-beauvoir-deux-trois-choses-quelle-nous-dit-delle",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": [],
+   "relaches": [
+    "dim",
+    "2026-12-05",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-17"
+   ],
+   "etat": "dernieres-places"
+  },
+  {
+   "id": "du-charbon-dans-les-veines",
+   "titre": "Du charbon dans les veines",
+   "categorie": "Théâtre",
+   "artistes": [
+    {
+     "nom": "Jean-Philippe Daguerre",
+     "role": "mise en scène"
+    },
+    {
+     "nom": "Jean-Philippe Daguerre",
+     "role": "auteur"
+    }
+   ],
+   "lieuId": "theatre-saint-georges",
+   "salle": "",
+   "debut": "2026-11-01",
+   "fin": "2026-12-20",
+   "datesTexte": "au moins jusqu'au 20 déc. 2026",
+   "note": 3,
+   "calcul": "C2 N1 H2 +Distinction",
+   "pronostic": false,
+   "pourquoi": "5 Molières 2025, conseillé dès 11 ans.",
+   "lien": "https://mag.agendaculturel.fr/blog/sortie-culturelle/pieces-de-theatre-a-voir-a-paris.html",
+   "billetterie": null,
+   "publicJeune": true,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": [],
+   "source": "https://www.fnacspectacles.com/artist/d-ucharbon-dans-les-veines/du-charbon-dans-les-veines-theatre-saint-georges-paris-4114288/"
+  },
+  {
+   "id": "fondre-gourfink",
+   "titre": "[Fondre] : Arche puis Almasty",
+   "categorie": "Danse",
+   "artistes": [
+    {
+     "nom": "Myriam Gourfink",
+     "role": "chorégraphie"
+    },
+    {
+     "nom": "Kasper T. Toeplitz",
+     "role": "compositeur"
+    },
+    {
+     "nom": "Deborah Lary",
+     "role": "interprète"
+    },
+    {
+     "nom": "Véronique Weil",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "odeon",
+   "salle": "Petit Odéon",
+   "debut": "2026-11-10",
+   "fin": "2026-12-10",
+   "datesTexte": "Arche du 10 au 21 nov., Almasty du 25 nov. au 10 déc. 2026",
+   "horaires": "1h10",
+   "note": 2,
+   "calcul": "C1 N1 H0",
+   "pronostic": false,
+   "pourquoi": "Danse, format intime, 1h10. Danse lente, format intime, 1h10.",
+   "lien": "https://www.theatre-odeon.eu/fr/saison-2026-2027/spectacles-2026-2027/myriam-gourfink-fondre-arche-s26-27",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": [],
+   "relaches": [
+    "dim",
+    "lun"
+   ]
+  },
+  {
+   "id": "food-court",
+   "titre": "Food Court",
+   "categorie": "Théâtre",
+   "artistes": [
+    {
+     "nom": "Back to Back Theatre",
+     "role": "compagnie"
+    },
+    {
+     "nom": "Bruce Gladwin",
+     "role": "mise en scène"
+    },
+    {
+     "nom": "Jalal Asapil",
+     "role": "interprète"
+    },
+    {
+     "nom": "Sarah Goninon",
+     "role": "interprète"
+    },
+    {
+     "nom": "Sarah Mainwaring",
+     "role": "interprète"
+    },
+    {
+     "nom": "Scott Price",
+     "role": "interprète"
+    },
+    {
+     "nom": "Tamika Simpson",
+     "role": "interprète"
+    },
+    {
+     "nom": "The Necks",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "odeon",
+   "salle": "Odéon Paris 6",
+   "debut": "2026-12-04",
+   "fin": "2026-12-19",
+   "datesTexte": "4 – 19 déc. 2026",
+   "horaires": "1h ; en anglais surtitré",
+   "note": 3,
+   "calcul": "C2 N2 H1",
+   "pronostic": false,
+   "pourquoi": "1h, musique de The Necks.",
+   "lien": "https://www.theatre-odeon.eu/fr/saison-2026-2027/spectacles-2026-2027/back-to-back-theatre-food-court-s26-27",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": [],
+   "relaches": [
+    "lun"
+   ]
+  },
+  {
+   "id": "la-parabole-du-seum",
+   "titre": "La Parabole du Seum",
+   "categorie": "Théâtre",
+   "artistes": [
+    {
+     "nom": "Rébecca Chaillon",
+     "role": "mise en scène"
+    },
+    {
+     "nom": "Céline Champinot",
+     "role": "mise en scène"
+    },
+    {
+     "nom": "Rébecca Chaillon",
+     "role": "auteur"
+    },
+    {
+     "nom": "Yanis Boulahia",
+     "role": "interprète"
+    },
+    {
+     "nom": "Hassan Gourniz",
+     "role": "interprète"
+    },
+    {
+     "nom": "Loulie Houmed",
+     "role": "interprète"
+    },
+    {
+     "nom": "Camille Léon-Fucien",
+     "role": "interprète"
+    },
+    {
+     "nom": "Living Smile Vidya",
+     "role": "interprète"
+    },
+    {
+     "nom": "Nabila Mekkid",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "theatre-public-montreuil",
+   "salle": "",
+   "debut": "2026-11-26",
+   "fin": "2026-12-12",
+   "datesTexte": "26 nov. – 12 déc. 2026, relâche le dimanche et les jeudis 3 et 10 déc.",
+   "horaires": "20h, sam. 18h ; 2h30",
+   "note": 2,
+   "calcul": "C1 N1 H0",
+   "pronostic": true,
+   "pourquoi": "",
+   "lien": "https://theatrepublicmontreuil.com/la-parabole-du-seum",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": [],
+   "relaches": [
+    "dim",
+    "2026-12-03",
+    "2026-12-10"
+   ]
+  },
+  {
+   "id": "le-petit-cirque",
+   "titre": "Le Petit Cirque",
+   "categorie": "Autre",
+   "sousGenre": "Cirque",
+   "artistes": [
+    {
+     "nom": "Marie Bourgeois",
+     "role": "mise en scène"
+    },
+    {
+     "nom": "Yoann Bourgeois",
+     "role": "mise en scène"
+    },
+    {
+     "nom": "Pomme",
+     "role": "interprète"
+    },
+    {
+     "nom": "Marie Bourgeois",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "les-gemeaux",
+   "salle": "",
+   "debut": "2026-12-16",
+   "fin": "2026-12-18",
+   "datesTexte": "16 – 18 déc. 2026",
+   "horaires": "20h, ven. 19h",
+   "note": 2,
+   "calcul": "C1 N2 H0",
+   "pronostic": false,
+   "pourquoi": "",
+   "lien": "https://www.lesgemeaux.com/spectacles/le-petit-cirque/",
+   "billetterie": null,
+   "publicJeune": true,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": []
+  },
+  {
+   "id": "restart",
+   "titre": "RESTART",
+   "categorie": "Danse",
+   "artistes": [
+    {
+     "nom": "Jacob Jonas",
+     "role": "chorégraphie"
+    },
+    {
+     "nom": "Jacob Jonas The Company",
+     "role": "compagnie"
+    }
+   ],
+   "lieuId": "theatre-de-la-ville",
+   "salle": "Sarah Bernhardt, Grande salle",
+   "debut": "2026-12-17",
+   "fin": "2026-12-19",
+   "datesTexte": "17 – 19 déc. 2026",
+   "horaires": "20h",
+   "note": 2,
+   "calcul": "C1 N1 H0",
+   "pronostic": true,
+   "pourquoi": "12 danseurs, première en France.",
+   "lien": "https://www.theatredelaville-paris.com/fr/spectacles/saison-26-27/danse/jacob-jonas-restart",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": []
+  },
+  {
+   "id": "thesee-sa-vie-nouvelle",
+   "titre": "Thésée, sa vie nouvelle",
+   "categorie": "Théâtre",
+   "artistes": [
+    {
+     "nom": "Camille de Toledo",
+     "role": "auteur"
+    },
+    {
+     "nom": "Guy Cassiers",
+     "role": "mise en scène"
+    },
+    {
+     "nom": "Valérie Dréville",
+     "role": "interprète"
+    },
+    {
+     "nom": "Valérie Dréville",
+     "role": "mise en scène"
+    }
+   ],
+   "lieuId": "les-gemeaux",
+   "salle": "",
+   "debut": "2026-12-09",
+   "fin": "2026-12-11",
+   "datesTexte": "9 – 11 déc. 2026 aux Gémeaux, puis 23 – 25 avril 2027 à Nanterre-Amandiers",
+   "horaires": "20h ; 1h30",
+   "note": 3,
+   "calcul": "C2 N2 H1",
+   "pronostic": false,
+   "pourquoi": "Guy Cassiers adapte le roman de Camille de Toledo, avec Valérie Dréville. TTT Télérama.",
+   "lien": "https://www.lesgemeaux.com/spectacles/thesee-sa-vie-nouvelle/",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": []
+  },
+  {
+   "id": "miguel-rothschild-chroniques-de-la-mer",
+   "titre": "Miguel Rothschild. Chroniques de la mer et d’une tempête",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": [],
+   "billetterie": null,
+   "categorie": "Exposition",
+   "sousGenre": "Photographie",
+   "artistes": [
+    {
+     "nom": "Miguel Rothschild",
+     "role": "artiste"
+    }
+   ],
+   "lieuId": "bendana-pinel",
+   "debut": "2026-11-07",
+   "fin": "2026-12-19",
+   "note": 1,
+   "calcul": "C0 N1 H0",
+   "pronostic": true,
+   "pourquoi": "Cinquième exposition personnelle de Miguel Rothschild à la galerie, autour de la photographie, du paysage marin et du temps.",
+   "lien": "https://www.bendana-pinel.com/fr/galerie",
+   "expo": {
+    "type": "galerie",
+    "nocturnes": [],
+    "gratuit": true,
+    "jeunes": null,
+    "creneau": false,
+    "source": "https://www.artrabbit.com/events/chroniques-de-la-mer-et-dune-temp%C3%AAte",
+    "ajouteLe": "2026-11-16"
+   }
+  },
+  {
+   "id": "anyma-paris-la-defense-arena",
+   "titre": "Anyma",
+   "categorie": "Concert",
+   "sousGenre": "Électro",
+   "artistes": [
+    {
+     "nom": "Anyma",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "paris-la-defense-arena",
+   "salle": "",
+   "debut": "2026-12-12",
+   "fin": "2026-12-12",
+   "note": 3,
+   "calcul": "C1 N2 H2",
+   "pronostic": true,
+   "pourquoi": "Le show audiovisuel d’Anyma dans la plus grande salle couverte d’Europe, un soir.",
+   "lien": "https://www.ticketmaster.fr/fr/manifestation/anyma-billet/idmanif/648904/idseance/4264375",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": [],
+   "source": "https://jamapp.fr/salle/plenitude-arena"
+  },
+  {
+   "id": "gims-paris-la-defense-arena",
+   "titre": "Gims",
+   "categorie": "Concert",
+   "sousGenre": "Pop",
+   "artistes": [
+    {
+     "nom": "Gims",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "paris-la-defense-arena",
+   "salle": "",
+   "debut": "2026-12-16",
+   "fin": "2026-12-17",
+   "note": 2,
+   "calcul": "C1 N2 H1",
+   "pronostic": true,
+   "pourquoi": "Deux soirs de Gims à La Défense Arena.",
+   "lien": "https://www.ticketmaster.fr/fr/manifestation/gims-billet/idmanif/645637/idseance/4237612",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": [],
+   "source": "https://jamapp.fr/salle/plenitude-arena"
+  },
+  {
+   "id": "anne-roumanoff-l-age-libre",
+   "titre": "Anne Roumanoff – L’âge libre",
+   "categorie": "Humour",
+   "sousGenre": "One-woman-show",
+   "artistes": [
+    {
+     "nom": "Anne Roumanoff",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "bobino",
+   "debut": "2026-12-15",
+   "fin": "2026-12-16",
+   "note": 2,
+   "calcul": "C0 N2 H0",
+   "pronostic": true,
+   "pourquoi": "Nouveau spectacle, deux soirs à Bobino.",
+   "lien": "https://www.fnacspectacles.com/event/anne-roumanoff-lage-libre-bobino-paris-bobino-paris-14-22156685/",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": [],
+   "source": "https://75.agendaculturel.fr/theatre/anne-roumanoff.html",
+   "horaires": "20h"
+  },
+  {
+   "sousGenre": "Chanson",
+   "salle": "Grande Seine",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": [],
+   "billetterie": null,
+   "pronostic": true,
+   "id": "veronique-sanson-seine-musicale-2026",
+   "titre": "Véronique Sanson",
+   "categorie": "Concert",
+   "artistes": [
+    {
+     "nom": "Véronique Sanson",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "seine-musicale",
+   "debut": "2026-12-16",
+   "fin": "2026-12-17",
+   "note": 2,
+   "calcul": "C1 N3 H0",
+   "pourquoi": "Deux soirs à La Seine Musicale.",
+   "lien": "https://www.ticketmaster.fr/fr/manifestation/veronique-sanson-billet/idmanif/655764/idtier/18864121",
+   "source": "https://www.jamapp.fr/salle/la-seine-musicale-grande-seine"
+  },
+  {
+   "sousGenre": "Pop",
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": [],
+   "billetterie": null,
+   "pronostic": true,
+   "id": "sebastien-tellier-pleyel",
+   "titre": "Sébastien Tellier",
+   "categorie": "Concert",
+   "artistes": [
+    {
+     "nom": "Sébastien Tellier",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "salle-pleyel",
+   "debut": "2026-12-15",
+   "fin": "2026-12-16",
+   "note": 2,
+   "calcul": "C1 N2 H1",
+   "pourquoi": "Deux soirs à la Salle Pleyel.",
+   "lien": "https://www.ticketmaster.fr/fr/manifestation/resultat?ipSearch=Sebastien%20Tellier",
+   "source": "https://www.jamapp.fr/salle/salle-pleyel"
+  },
+  {
+   "sousGenre": "",
+   "salle": "Nef sud",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "passe",
+   "offres": [],
+   "billetterie": null,
+   "pronostic": true,
+   "id": "gla55-de-keersmaeker",
+   "titre": "GLA55",
+   "categorie": "Danse",
+   "artistes": [
+    {
+     "nom": "Anne Teresa De Keersmaeker",
+     "role": "chorégraphie"
+    },
+    {
+     "nom": "Philip Glass",
+     "role": "compositeur"
+    },
+    {
+     "nom": "Rosas",
+     "role": "compagnie"
+    },
+    {
+     "nom": "Ictus",
+     "role": "compagnie"
+    },
+    {
+     "nom": "Bl!ndman",
+     "role": "compagnie"
+    }
+   ],
+   "lieuId": "grande-halle-villette",
+   "debut": "2026-12-11",
+   "fin": "2026-12-16",
+   "relaches": [
+    "2026-12-14"
+   ],
+   "note": 3,
+   "calcul": "C1 N3 H1",
+   "pourquoi": "Création d’Anne Teresa De Keersmaeker sur les premières œuvres de Philip Glass, jouées en direct, avec le Festival d’Automne.",
+   "lien": "https://www.lavillette.com/manifestations/anne-teresa-de-keersmaeker-rosas-philip-glass-ictus-blndman-26-27/",
+   "source": "https://www.lavillette.com/manifestations/anne-teresa-de-keersmaeker-rosas-philip-glass-ictus-blndman-26-27/"
   }
  ]
 }

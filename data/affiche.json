@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29",
+ "maj": "2026-12-31",
  "sorties": [
   {
    "id": "10-000-langages-pour-en-faire-un",
@@ -300,52 +300,6 @@
    "horaires": "20h30, matinées 15h (dim.), 19h (mar., jeu., ven., sam.)"
   },
   {
-   "id": "aria-da-capo",
-   "titre": "Aria da Capo",
-   "categorie": "Théâtre",
-   "artistes": [
-    {
-     "nom": "Séverine Chavrier",
-     "role": "mise en scène"
-    },
-    {
-     "nom": "Guilain Desenclos",
-     "role": "interprète"
-    },
-    {
-     "nom": "Victor Gadin",
-     "role": "interprète"
-    },
-    {
-     "nom": "Adèle Joulin",
-     "role": "interprète"
-    },
-    {
-     "nom": "Areski Moreira",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "theatre-de-la-ville",
-   "salle": "Abbesses",
-   "debut": "2026-12-10",
-   "fin": "2026-12-18",
-   "datesTexte": "10 – 18 déc. 2026, relâche le dimanche",
-   "horaires": "20h",
-   "note": 2,
-   "calcul": "C1 N2 H0",
-   "pronostic": false,
-   "pourquoi": "",
-   "lien": "https://www.theatredelaville-paris.com/fr/spectacles/saison-26-27/theatre/aria-da-capo-severine-chavrier",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": [],
-   "relaches": [
-    "dim"
-   ]
-  },
-  {
    "id": "asmik-grigorian-lukas-geniusas",
    "titre": "Asmik Grigorian, Lukas Geniušas",
    "categorie": "Récital",
@@ -614,64 +568,6 @@
    ]
   },
   {
-   "id": "capra-une-chevre",
-   "titre": "CAPRA (une chèvre)",
-   "categorie": "Théâtre",
-   "artistes": [
-    {
-     "nom": "Jeanne Candel",
-     "role": "mise en scène"
-    },
-    {
-     "nom": "Jeanne Candel",
-     "role": "auteur"
-    },
-    {
-     "nom": "Jeanne Candel",
-     "role": "interprète"
-    },
-    {
-     "nom": "Vladislav Galard",
-     "role": "interprète"
-    },
-    {
-     "nom": "Pauline Huruguen",
-     "role": "interprète"
-    },
-    {
-     "nom": "Sarah Le Picard",
-     "role": "interprète"
-    },
-    {
-     "nom": "Laure Mathis",
-     "role": "interprète"
-    },
-    {
-     "nom": "Thibault Perriard",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "tgp",
-   "salle": "",
-   "debut": "2026-12-02",
-   "fin": "2026-12-13",
-   "datesTexte": "2 – 13 déc. 2026, relâche le mardi",
-   "horaires": "19h30, sam. 17h, dim. 15h ; 2h",
-   "note": 2,
-   "calcul": "C1 N2 H0",
-   "pronostic": false,
-   "pourquoi": "Création.",
-   "lien": "https://tgp.theatregerardphilipe.com/spectacle/capra-une-chevre/",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": [],
-   "relaches": [
-    "mar"
-   ]
-  },
-  {
    "id": "capri",
    "titre": "Capri – L’Île des fugitifs",
    "categorie": "Théâtre",
@@ -803,45 +699,6 @@
    "leonardYVa": false,
    "statut": "ecarte",
    "offres": []
-  },
-  {
-   "id": "celle-qui-doute",
-   "titre": "Celle qui doute",
-   "categorie": "Théâtre",
-   "artistes": [
-    {
-     "nom": "Isabelle Lafon",
-     "role": "mise en scène"
-    },
-    {
-     "nom": "Isabelle Lafon",
-     "role": "auteur"
-    },
-    {
-     "nom": "Isabelle Lafon",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "la-colline",
-   "salle": "Petit théâtre",
-   "debut": "2026-11-12",
-   "fin": "2026-12-12",
-   "datesTexte": "12 nov. – 12 déc. 2026, relâche dimanche et lundi",
-   "horaires": "20h30, sam. 18h",
-   "note": 2,
-   "calcul": "C1 N1 H0",
-   "pronostic": true,
-   "pourquoi": "Seule en scène, 1h15. Nouveaux horaires : 20h30 en semaine, 18h le samedi.",
-   "lien": "https://www.colline.fr/spectacles/celle-qui-doute",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": [],
-   "relaches": [
-    "dim",
-    "lun"
-   ]
   },
   {
    "id": "chante-et-tais-toi",
@@ -1059,42 +916,6 @@
    "offres": []
   },
   {
-   "id": "delay-the-sadness",
-   "titre": "Delay the Sadness",
-   "categorie": "Danse",
-   "artistes": [
-    {
-     "nom": "Sharon Eyal",
-     "role": "chorégraphie"
-    },
-    {
-     "nom": "Gai Behar",
-     "role": "chorégraphie"
-    },
-    {
-     "nom": "S-E-D",
-     "role": "compagnie"
-    }
-   ],
-   "lieuId": "rond-point",
-   "salle": "",
-   "debut": "2026-12-16",
-   "fin": "2026-12-19",
-   "datesTexte": "16 – 19 déc. 2026",
-   "horaires": "21h, sam. 20h",
-   "note": 3,
-   "calcul": "C2 N3 H1",
-   "pronostic": false,
-   "pourquoi": "Huit danseurs, pièce sur le deuil. Aussi aux Gémeaux fin novembre. Plus tôt qu'à Chaillot.",
-   "lien": "https://www.theatredurondpoint.fr/fr/programmation/saison-26-27/danse/delay-the-sadness",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": [],
-   "etat": "complet"
-  },
-  {
    "id": "deshonoree",
    "titre": "Déshonorée",
    "categorie": "Théâtre",
@@ -1131,53 +952,6 @@
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": []
-  },
-  {
-   "id": "deux-trois-choses-qu-elle-nous-dit-d-elle",
-   "titre": "Deux trois choses qu'elle nous dit d'elle",
-   "categorie": "Théâtre",
-   "artistes": [
-    {
-     "nom": "Simone de Beauvoir",
-     "role": "auteur"
-    },
-    {
-     "nom": "Marie-Armelle Deguy",
-     "role": "interprète"
-    },
-    {
-     "nom": "Marcel Bozonnet",
-     "role": "mise en scène"
-    },
-    {
-     "nom": "Marie-Armelle Deguy",
-     "role": "mise en scène"
-    }
-   ],
-   "lieuId": "theatre-de-la-ville",
-   "salle": "Sarah Bernhardt, Studio",
-   "debut": "2026-12-01",
-   "fin": "2026-12-19",
-   "datesTexte": "1er – 19 déc. 2026, relâche les dimanches et les 5, 14, 15 et 17 déc.",
-   "horaires": "20h",
-   "note": 2,
-   "calcul": "C1 N1 H0",
-   "pronostic": true,
-   "pourquoi": "Création.",
-   "lien": "https://www.theatredelaville-paris.com/fr/spectacles/saison-26-27/theatre/simone-de-beauvoir-deux-trois-choses-quelle-nous-dit-delle",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": [],
-   "relaches": [
-    "dim",
-    "2026-12-05",
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-17"
-   ],
-   "etat": "dernieres-places"
   },
   {
    "id": "didon-et-enee",
@@ -1406,37 +1180,6 @@
    ]
   },
   {
-   "id": "du-charbon-dans-les-veines",
-   "titre": "Du charbon dans les veines",
-   "categorie": "Théâtre",
-   "artistes": [
-    {
-     "nom": "Jean-Philippe Daguerre",
-     "role": "mise en scène"
-    },
-    {
-     "nom": "Jean-Philippe Daguerre",
-     "role": "auteur"
-    }
-   ],
-   "lieuId": "theatre-saint-georges",
-   "salle": "",
-   "debut": "2026-11-01",
-   "fin": "2026-12-20",
-   "datesTexte": "au moins jusqu'au 20 déc. 2026",
-   "note": 3,
-   "calcul": "C2 N1 H2 +Distinction",
-   "pronostic": false,
-   "pourquoi": "5 Molières 2025, conseillé dès 11 ans.",
-   "lien": "https://mag.agendaculturel.fr/blog/sortie-culturelle/pieces-de-theatre-a-voir-a-paris.html",
-   "billetterie": null,
-   "publicJeune": true,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": [],
-   "source": "https://www.fnacspectacles.com/artist/d-ucharbon-dans-les-veines/du-charbon-dans-les-veines-theatre-saint-georges-paris-4114288/"
-  },
-  {
    "id": "ellen-babic",
    "titre": "Ellen Babić",
    "categorie": "Théâtre",
@@ -1535,107 +1278,6 @@
      "tarif": "20 €",
      "condition": "Carte Jeunes TCE, réservation ouverte"
     }
-   ]
-  },
-  {
-   "id": "fondre-gourfink",
-   "titre": "[Fondre] : Arche puis Almasty",
-   "categorie": "Danse",
-   "artistes": [
-    {
-     "nom": "Myriam Gourfink",
-     "role": "chorégraphie"
-    },
-    {
-     "nom": "Kasper T. Toeplitz",
-     "role": "compositeur"
-    },
-    {
-     "nom": "Deborah Lary",
-     "role": "interprète"
-    },
-    {
-     "nom": "Véronique Weil",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "odeon",
-   "salle": "Petit Odéon",
-   "debut": "2026-11-10",
-   "fin": "2026-12-10",
-   "datesTexte": "Arche du 10 au 21 nov., Almasty du 25 nov. au 10 déc. 2026",
-   "horaires": "1h10",
-   "note": 2,
-   "calcul": "C1 N1 H0",
-   "pronostic": false,
-   "pourquoi": "Danse, format intime, 1h10. Danse lente, format intime, 1h10.",
-   "lien": "https://www.theatre-odeon.eu/fr/saison-2026-2027/spectacles-2026-2027/myriam-gourfink-fondre-arche-s26-27",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": [],
-   "relaches": [
-    "dim",
-    "lun"
-   ]
-  },
-  {
-   "id": "food-court",
-   "titre": "Food Court",
-   "categorie": "Théâtre",
-   "artistes": [
-    {
-     "nom": "Back to Back Theatre",
-     "role": "compagnie"
-    },
-    {
-     "nom": "Bruce Gladwin",
-     "role": "mise en scène"
-    },
-    {
-     "nom": "Jalal Asapil",
-     "role": "interprète"
-    },
-    {
-     "nom": "Sarah Goninon",
-     "role": "interprète"
-    },
-    {
-     "nom": "Sarah Mainwaring",
-     "role": "interprète"
-    },
-    {
-     "nom": "Scott Price",
-     "role": "interprète"
-    },
-    {
-     "nom": "Tamika Simpson",
-     "role": "interprète"
-    },
-    {
-     "nom": "The Necks",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "odeon",
-   "salle": "Odéon Paris 6",
-   "debut": "2026-12-04",
-   "fin": "2026-12-19",
-   "datesTexte": "4 – 19 déc. 2026",
-   "horaires": "1h ; en anglais surtitré",
-   "note": 3,
-   "calcul": "C2 N2 H1",
-   "pronostic": false,
-   "pourquoi": "1h, musique de The Necks.",
-   "lien": "https://www.theatre-odeon.eu/fr/saison-2026-2027/spectacles-2026-2027/back-to-back-theatre-food-court-s26-27",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": [],
-   "relaches": [
-    "lun"
    ]
   },
   {
@@ -2886,70 +2528,6 @@
    ]
   },
   {
-   "id": "la-parabole-du-seum",
-   "titre": "La Parabole du Seum",
-   "categorie": "Théâtre",
-   "artistes": [
-    {
-     "nom": "Rébecca Chaillon",
-     "role": "mise en scène"
-    },
-    {
-     "nom": "Céline Champinot",
-     "role": "mise en scène"
-    },
-    {
-     "nom": "Rébecca Chaillon",
-     "role": "auteur"
-    },
-    {
-     "nom": "Yanis Boulahia",
-     "role": "interprète"
-    },
-    {
-     "nom": "Hassan Gourniz",
-     "role": "interprète"
-    },
-    {
-     "nom": "Loulie Houmed",
-     "role": "interprète"
-    },
-    {
-     "nom": "Camille Léon-Fucien",
-     "role": "interprète"
-    },
-    {
-     "nom": "Living Smile Vidya",
-     "role": "interprète"
-    },
-    {
-     "nom": "Nabila Mekkid",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "theatre-public-montreuil",
-   "salle": "",
-   "debut": "2026-11-26",
-   "fin": "2026-12-12",
-   "datesTexte": "26 nov. – 12 déc. 2026, relâche le dimanche et les jeudis 3 et 10 déc.",
-   "horaires": "20h, sam. 18h ; 2h30",
-   "note": 2,
-   "calcul": "C1 N1 H0",
-   "pronostic": true,
-   "pourquoi": "",
-   "lien": "https://theatrepublicmontreuil.com/la-parabole-du-seum",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": [],
-   "relaches": [
-    "dim",
-    "2026-12-03",
-    "2026-12-10"
-   ]
-  },
-  {
    "id": "la-religieuse",
    "titre": "La Religieuse",
    "categorie": "Théâtre",
@@ -4073,46 +3651,6 @@
    "lien": "https://www.theatreedouard7.com/spectacles/le-pere",
    "billetterie": "https://billetterie-pld.tickandlive.com/evenement/le-pere?idwl=1",
    "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": []
-  },
-  {
-   "id": "le-petit-cirque",
-   "titre": "Le Petit Cirque",
-   "categorie": "Autre",
-   "sousGenre": "Cirque",
-   "artistes": [
-    {
-     "nom": "Marie Bourgeois",
-     "role": "mise en scène"
-    },
-    {
-     "nom": "Yoann Bourgeois",
-     "role": "mise en scène"
-    },
-    {
-     "nom": "Pomme",
-     "role": "interprète"
-    },
-    {
-     "nom": "Marie Bourgeois",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "les-gemeaux",
-   "salle": "",
-   "debut": "2026-12-16",
-   "fin": "2026-12-18",
-   "datesTexte": "16 – 18 déc. 2026",
-   "horaires": "20h, ven. 19h",
-   "note": 2,
-   "calcul": "C1 N2 H0",
-   "pronostic": false,
-   "pourquoi": "",
-   "lien": "https://www.lesgemeaux.com/spectacles/le-petit-cirque/",
-   "billetterie": null,
-   "publicJeune": true,
    "leonardYVa": false,
    "statut": "a-voir",
    "offres": []
@@ -5736,37 +5274,6 @@
    ]
   },
   {
-   "id": "restart",
-   "titre": "RESTART",
-   "categorie": "Danse",
-   "artistes": [
-    {
-     "nom": "Jacob Jonas",
-     "role": "chorégraphie"
-    },
-    {
-     "nom": "Jacob Jonas The Company",
-     "role": "compagnie"
-    }
-   ],
-   "lieuId": "theatre-de-la-ville",
-   "salle": "Sarah Bernhardt, Grande salle",
-   "debut": "2026-12-17",
-   "fin": "2026-12-19",
-   "datesTexte": "17 – 19 déc. 2026",
-   "horaires": "20h",
-   "note": 2,
-   "calcul": "C1 N1 H0",
-   "pronostic": true,
-   "pourquoi": "12 danseurs, première en France.",
-   "lien": "https://www.theatredelaville-paris.com/fr/spectacles/saison-26-27/danse/jacob-jonas-restart",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": []
-  },
-  {
    "id": "resurrection-un-cas-de-conscience",
    "titre": "Résurrection. Un cas de conscience",
    "categorie": "Théâtre",
@@ -6500,45 +6007,6 @@
    "publicJeune": false,
    "leonardYVa": false,
    "statut": "ecarte",
-   "offres": []
-  },
-  {
-   "id": "thesee-sa-vie-nouvelle",
-   "titre": "Thésée, sa vie nouvelle",
-   "categorie": "Théâtre",
-   "artistes": [
-    {
-     "nom": "Camille de Toledo",
-     "role": "auteur"
-    },
-    {
-     "nom": "Guy Cassiers",
-     "role": "mise en scène"
-    },
-    {
-     "nom": "Valérie Dréville",
-     "role": "interprète"
-    },
-    {
-     "nom": "Valérie Dréville",
-     "role": "mise en scène"
-    }
-   ],
-   "lieuId": "les-gemeaux",
-   "salle": "",
-   "debut": "2026-12-09",
-   "fin": "2026-12-11",
-   "datesTexte": "9 – 11 déc. 2026 aux Gémeaux, puis 23 – 25 avril 2027 à Nanterre-Amandiers",
-   "horaires": "20h ; 1h30",
-   "note": 3,
-   "calcul": "C2 N2 H1",
-   "pronostic": false,
-   "pourquoi": "Guy Cassiers adapte le roman de Camille de Toledo, avec Valérie Dréville. TTT Télérama.",
-   "lien": "https://www.lesgemeaux.com/spectacles/thesee-sa-vie-nouvelle/",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
    "offres": []
   },
   {
@@ -8775,41 +8243,6 @@
    }
   },
   {
-   "id": "miguel-rothschild-chroniques-de-la-mer",
-   "titre": "Miguel Rothschild. Chroniques de la mer et d’une tempête",
-   "salle": "",
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": [],
-   "billetterie": null,
-   "categorie": "Exposition",
-   "sousGenre": "Photographie",
-   "artistes": [
-    {
-     "nom": "Miguel Rothschild",
-     "role": "artiste"
-    }
-   ],
-   "lieuId": "bendana-pinel",
-   "debut": "2026-11-07",
-   "fin": "2026-12-19",
-   "note": 1,
-   "calcul": "C0 N1 H0",
-   "pronostic": true,
-   "pourquoi": "Cinquième exposition personnelle de Miguel Rothschild à la galerie, autour de la photographie, du paysage marin et du temps.",
-   "lien": "https://www.bendana-pinel.com/fr/galerie",
-   "expo": {
-    "type": "galerie",
-    "nocturnes": [],
-    "gratuit": true,
-    "jeunes": null,
-    "creneau": false,
-    "source": "https://www.artrabbit.com/events/chroniques-de-la-mer-et-dune-temp%C3%AAte",
-    "ajouteLe": "2026-11-16"
-   }
-  },
-  {
    "id": "pomme-olympia-2027",
    "titre": "Pomme",
    "categorie": "Concert",
@@ -10770,60 +10203,6 @@
    "datesTexte": "3 et 4 décembre 2026, 12, 13, 16 et 17 janvier 2027"
   },
   {
-   "id": "anyma-paris-la-defense-arena",
-   "titre": "Anyma",
-   "categorie": "Concert",
-   "sousGenre": "Électro",
-   "artistes": [
-    {
-     "nom": "Anyma",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "paris-la-defense-arena",
-   "salle": "",
-   "debut": "2026-12-12",
-   "fin": "2026-12-12",
-   "note": 3,
-   "calcul": "C1 N2 H2",
-   "pronostic": true,
-   "pourquoi": "Le show audiovisuel d’Anyma dans la plus grande salle couverte d’Europe, un soir.",
-   "lien": "https://www.ticketmaster.fr/fr/manifestation/anyma-billet/idmanif/648904/idseance/4264375",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": [],
-   "source": "https://jamapp.fr/salle/plenitude-arena"
-  },
-  {
-   "id": "gims-paris-la-defense-arena",
-   "titre": "Gims",
-   "categorie": "Concert",
-   "sousGenre": "Pop",
-   "artistes": [
-    {
-     "nom": "Gims",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "paris-la-defense-arena",
-   "salle": "",
-   "debut": "2026-12-16",
-   "fin": "2026-12-17",
-   "note": 2,
-   "calcul": "C1 N2 H1",
-   "pronostic": true,
-   "pourquoi": "Deux soirs de Gims à La Défense Arena.",
-   "lien": "https://www.ticketmaster.fr/fr/manifestation/gims-billet/idmanif/645637/idseance/4237612",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": [],
-   "source": "https://jamapp.fr/salle/plenitude-arena"
-  },
-  {
    "id": "feu-chatterton-accor-arena-2027",
    "titre": "Feu! Chatterton",
    "categorie": "Concert",
@@ -11476,33 +10855,6 @@
    "horaires": "20h"
   },
   {
-   "id": "anne-roumanoff-l-age-libre",
-   "titre": "Anne Roumanoff – L’âge libre",
-   "categorie": "Humour",
-   "sousGenre": "One-woman-show",
-   "artistes": [
-    {
-     "nom": "Anne Roumanoff",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "bobino",
-   "debut": "2026-12-15",
-   "fin": "2026-12-16",
-   "note": 2,
-   "calcul": "C0 N2 H0",
-   "pronostic": true,
-   "pourquoi": "Nouveau spectacle, deux soirs à Bobino.",
-   "lien": "https://www.fnacspectacles.com/event/anne-roumanoff-lage-libre-bobino-paris-bobino-paris-14-22156685/",
-   "billetterie": null,
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": [],
-   "source": "https://75.agendaculturel.fr/theatre/anne-roumanoff.html",
-   "horaires": "20h"
-  },
-  {
    "categorie": "Théâtre",
    "sousGenre": "",
    "salle": "Sarah Bernhardt, Grande salle",
@@ -11969,33 +11321,6 @@
    "publicJeune": false,
    "leonardYVa": false,
    "statut": "a-voir",
-   "offres": [],
-   "billetterie": null,
-   "pronostic": true,
-   "id": "veronique-sanson-seine-musicale-2026",
-   "titre": "Véronique Sanson",
-   "categorie": "Concert",
-   "artistes": [
-    {
-     "nom": "Véronique Sanson",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "seine-musicale",
-   "debut": "2026-12-16",
-   "fin": "2026-12-17",
-   "note": 2,
-   "calcul": "C1 N3 H0",
-   "pourquoi": "Deux soirs à La Seine Musicale.",
-   "lien": "https://www.ticketmaster.fr/fr/manifestation/veronique-sanson-billet/idmanif/655764/idtier/18864121",
-   "source": "https://www.jamapp.fr/salle/la-seine-musicale-grande-seine"
-  },
-  {
-   "sousGenre": "Chanson",
-   "salle": "Grande Seine",
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
    "offres": [
     {
      "type": "Vente générale",
@@ -12078,33 +11403,6 @@
    "pourquoi": "Seule date française de la chanteuse de Paramore en solo.",
    "lien": "https://www.ticketmaster.fr/fr/manifestation/hayley-williams-billet/idmanif/671072/idseance/4402111",
    "source": "https://www.jamapp.fr/salle/zenith-paris-la-villette"
-  },
-  {
-   "sousGenre": "Pop",
-   "salle": "",
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": [],
-   "billetterie": null,
-   "pronostic": true,
-   "id": "sebastien-tellier-pleyel",
-   "titre": "Sébastien Tellier",
-   "categorie": "Concert",
-   "artistes": [
-    {
-     "nom": "Sébastien Tellier",
-     "role": "interprète"
-    }
-   ],
-   "lieuId": "salle-pleyel",
-   "debut": "2026-12-15",
-   "fin": "2026-12-16",
-   "note": 2,
-   "calcul": "C1 N2 H1",
-   "pourquoi": "Deux soirs à la Salle Pleyel.",
-   "lien": "https://www.ticketmaster.fr/fr/manifestation/resultat?ipSearch=Sebastien%20Tellier",
-   "source": "https://www.jamapp.fr/salle/salle-pleyel"
   },
   {
    "sousGenre": "Pop",
@@ -12300,52 +11598,6 @@
    "pourquoi": "Onze soirs à l’Olympia pour les fêtes.",
    "lien": "https://www.olympiahall.com/agenda/valerie-lemercier/",
    "source": "https://www.jamapp.fr/salle/l-olympia"
-  },
-  {
-   "sousGenre": "",
-   "salle": "Nef sud",
-   "publicJeune": false,
-   "leonardYVa": false,
-   "statut": "a-voir",
-   "offres": [],
-   "billetterie": null,
-   "pronostic": true,
-   "id": "gla55-de-keersmaeker",
-   "titre": "GLA55",
-   "categorie": "Danse",
-   "artistes": [
-    {
-     "nom": "Anne Teresa De Keersmaeker",
-     "role": "chorégraphie"
-    },
-    {
-     "nom": "Philip Glass",
-     "role": "compositeur"
-    },
-    {
-     "nom": "Rosas",
-     "role": "compagnie"
-    },
-    {
-     "nom": "Ictus",
-     "role": "compagnie"
-    },
-    {
-     "nom": "Bl!ndman",
-     "role": "compagnie"
-    }
-   ],
-   "lieuId": "grande-halle-villette",
-   "debut": "2026-12-11",
-   "fin": "2026-12-16",
-   "relaches": [
-    "2026-12-14"
-   ],
-   "note": 3,
-   "calcul": "C1 N3 H1",
-   "pourquoi": "Création d’Anne Teresa De Keersmaeker sur les premières œuvres de Philip Glass, jouées en direct, avec le Festival d’Automne.",
-   "lien": "https://www.lavillette.com/manifestations/anne-teresa-de-keersmaeker-rosas-philip-glass-ictus-blndman-26-27/",
-   "source": "https://www.lavillette.com/manifestations/anne-teresa-de-keersmaeker-rosas-philip-glass-ictus-blndman-26-27/"
   },
   {
    "sousGenre": "",
@@ -12895,7 +12147,6 @@
     }
    ],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": true,
    "id": "theodora-accor-arena-2027",
    "titre": "Theodora – Sexy Tour 4 Life",
@@ -12924,7 +12175,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": true,
    "id": "ninho-stade-de-france-2028",
    "titre": "Ninho au Stade de France",
@@ -12959,7 +12209,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": true,
    "id": "john-legend-olympia-2027",
    "titre": "John Legend – Muse Tour",
@@ -12987,7 +12236,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": true,
    "id": "herbie-hancock-pleyel-2027",
    "titre": "Herbie Hancock",
@@ -13021,7 +12269,6 @@
     }
    ],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": true,
    "id": "leon-bridges-zenith-2027",
    "titre": "Leon Bridges",
@@ -13050,7 +12297,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": true,
    "id": "jennifer-lopez-accor-arena-2027",
    "titre": "Jennifer Lopez",
@@ -13078,7 +12324,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": true,
    "id": "jennifer-lopez-plenitude-arena-2027",
    "titre": "Jennifer Lopez",
@@ -13107,7 +12352,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": true,
    "id": "michel-polnareff-accor-arena-2027",
    "titre": "Michel Polnareff",
@@ -13121,11 +12365,11 @@
    "lieuId": "accor-arena",
    "debut": "2027-11-04",
    "fin": "2027-11-04",
-   "note": 2,
-   "calcul": "C0 N3 H1",
-   "pourquoi": "Retour à Bercy de la légende de la chanson française.",
+   "note": 3,
+   "calcul": "C0 N3 H2",
+   "pourquoi": "Présenté comme son ultime concert à Bercy.",
    "lien": "https://www.ticketmaster.fr/fr/resultat?ipSearch=Michel%20Polnareff",
-   "source": "https://www.jamapp.fr/salle/accor-arena"
+   "source": "https://www.sortiraparis.com/scenes/concert-musique/guides/103407-paris-les-concerts-a-ne-pas-manquer-en-2027"
   },
   {
    "sousGenre": "Rock",
@@ -13135,7 +12379,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": true,
    "id": "smashing-pumpkins-seine-musicale-2027",
    "titre": "The Smashing Pumpkins",
@@ -13169,7 +12412,6 @@
     }
    ],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": true,
    "id": "chance-the-rapper-elysee-montmartre",
    "titre": "Chance The Rapper",
@@ -13198,7 +12440,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": false,
    "id": "louise-bourgeois-extreme-tension",
    "titre": "Louise Bourgeois. Extrême tension. Dessins et gravures",
@@ -13244,7 +12485,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": true,
    "id": "vallotton-la-comedie-humaine",
    "titre": "Vallotton. La comédie humaine",
@@ -13281,7 +12521,6 @@
    "statut": "a-voir",
    "offres": [],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": true,
    "id": "vuillard-theatres-intimes",
    "titre": "Vuillard. Théâtres intimes",
@@ -13329,7 +12568,6 @@
     }
    ],
    "billetterie": null,
-   "nouveau": true,
    "pronostic": true,
    "id": "collection-bemberg-grand-palais",
    "titre": "Collection Bemberg. Chefs-d’œuvre de Véronèse à Bonnard",
@@ -13355,6 +12593,767 @@
     "ajouteLe": "2026-12-16"
    },
    "source": "https://www.grandpalais.fr/fr/programme"
+  },
+  {
+   "id": "alpha-wann-accor-arena-2027",
+   "titre": "Alpha Wann",
+   "categorie": "Concert",
+   "sousGenre": "Rap",
+   "artistes": [
+    {
+     "nom": "Alpha Wann",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "accor-arena",
+   "salle": "",
+   "debut": "2027-11-03",
+   "fin": "2027-11-03",
+   "note": 3,
+   "calcul": "C2 N2 H2",
+   "pronostic": false,
+   "pourquoi": "À l’Accor Arena, autour de l’album Du pain et des jeux.",
+   "lien": "https://www.ticketmaster.fr/fr/resultat?ipSearch=Alpha%20Wann",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "source": "https://www.jamapp.fr/salle/accor-arena",
+   "nouveau": true,
+   "horaires": "20h"
+  },
+  {
+   "id": "la-feve-accor-arena-2027",
+   "titre": "La Fève",
+   "categorie": "Concert",
+   "sousGenre": "Rap",
+   "artistes": [
+    {
+     "nom": "La Fève",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "accor-arena",
+   "salle": "",
+   "debut": "2027-12-11",
+   "fin": "2027-12-11",
+   "note": 3,
+   "calcul": "C2 N2 H2",
+   "pronostic": false,
+   "pourquoi": "Le rappeur à l’Accor Arena.",
+   "lien": "https://www.ticketmaster.fr/fr/resultat?ipSearch=La%20Fève",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "source": "https://www.jamapp.fr/salle/accor-arena",
+   "nouveau": true,
+   "horaires": "20h"
+  },
+  {
+   "id": "fave-accor-arena-2028",
+   "titre": "Favé",
+   "categorie": "Concert",
+   "sousGenre": "Rap",
+   "artistes": [
+    {
+     "nom": "Favé",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "accor-arena",
+   "salle": "",
+   "debut": "2028-01-06",
+   "fin": "2028-01-06",
+   "note": 3,
+   "calcul": "C1 N2 H2",
+   "pronostic": true,
+   "pourquoi": "Le chanteur et rappeur à l’Accor Arena.",
+   "lien": "https://www.ticketmaster.fr/fr/resultat?ipSearch=Favé",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "source": "https://www.jamapp.fr/salle/accor-arena",
+   "nouveau": true
+  },
+  {
+   "id": "niska-stade-de-france-2027",
+   "titre": "Niska au Stade de France",
+   "categorie": "Concert",
+   "sousGenre": "Rap",
+   "artistes": [
+    {
+     "nom": "Niska",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "stade-de-france",
+   "salle": "",
+   "debut": "2027-04-09",
+   "fin": "2027-04-11",
+   "note": 3,
+   "calcul": "C1 N2 H2",
+   "pronostic": true,
+   "pourquoi": "Trois soirs au Stade de France.",
+   "lien": "https://www.ticketmaster.fr/fr/resultat?ipSearch=Niska",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "source": "https://www.jamapp.fr/salle/stade-de-france",
+   "nouveau": true,
+   "horaires": "20h"
+  },
+  {
+   "id": "kyo-paris-la-defense-arena-2027",
+   "titre": "Kyo – L’Entre Monde",
+   "categorie": "Concert",
+   "sousGenre": "Pop-rock",
+   "artistes": [
+    {
+     "nom": "Kyo",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "paris-la-defense-arena",
+   "salle": "",
+   "debut": "2027-03-13",
+   "fin": "2027-03-13",
+   "note": 2,
+   "calcul": "C0 N2 H2",
+   "pronostic": true,
+   "pourquoi": "Le groupe investit la plus grande salle couverte d’Europe avec un nouveau spectacle.",
+   "lien": "https://www.ticketmaster.fr/fr/resultat?ipSearch=Kyo",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "source": "https://www.jamapp.fr/salle/plenitude-arena",
+   "nouveau": true,
+   "horaires": "20h"
+  },
+  {
+   "id": "gims-paris-la-defense-arena-2027",
+   "titre": "Gims",
+   "categorie": "Concert",
+   "sousGenre": "Pop",
+   "artistes": [
+    {
+     "nom": "Gims",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "paris-la-defense-arena",
+   "salle": "",
+   "debut": "2027-12-21",
+   "fin": "2027-12-22",
+   "note": 2,
+   "calcul": "C1 N2 H1",
+   "pronostic": true,
+   "pourquoi": "Deux soirs reportés de décembre 2026 à décembre 2027.",
+   "lien": "https://www.ticketmaster.fr/fr/manifestation/gims-billet/idmanif/645637/idseance/4237612",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "source": "https://www.jamapp.fr/salle/plenitude-arena",
+   "nouveau": true
+  },
+  {
+   "id": "toto-accor-arena-2027",
+   "titre": "Toto",
+   "categorie": "Concert",
+   "sousGenre": "Rock",
+   "artistes": [
+    {
+     "nom": "Toto",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "accor-arena",
+   "salle": "",
+   "debut": "2027-07-08",
+   "fin": "2027-07-08",
+   "note": 2,
+   "calcul": "C0 N3 H1",
+   "pronostic": true,
+   "pourquoi": "Le groupe californien à Bercy.",
+   "lien": "https://www.ticketmaster.fr/fr/resultat?ipSearch=Toto",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "source": "https://www.jamapp.fr/salle/accor-arena",
+   "nouveau": true
+  },
+  {
+   "id": "damien-rice-grand-rex-2027",
+   "titre": "Damien Rice – O, 25e anniversaire",
+   "categorie": "Concert",
+   "sousGenre": "Folk",
+   "artistes": [
+    {
+     "nom": "Damien Rice",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "grand-rex",
+   "salle": "",
+   "debut": "2027-04-12",
+   "fin": "2027-04-12",
+   "note": 3,
+   "calcul": "C1 N2 H1 +Chef-d’œuvre",
+   "pronostic": true,
+   "pourquoi": "Seule date parisienne de la tournée des 25 ans de l’album O.",
+   "lien": "https://www.fnacspectacles.com/artist/damien-rice/",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "source": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/285935-damien-rice-in-concert-at-the-grand-rex-in-paris-in-april-2027-to-mark-the-25th-anniversary-of-the-album-o",
+   "nouveau": true,
+   "horaires": "19h"
+  },
+  {
+   "id": "agnes-obel-olympia-2027",
+   "titre": "Agnes Obel",
+   "categorie": "Concert",
+   "sousGenre": "Pop",
+   "artistes": [
+    {
+     "nom": "Agnes Obel",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "olympia",
+   "salle": "",
+   "debut": "2027-09-23",
+   "fin": "2027-09-24",
+   "note": 2,
+   "calcul": "C1 N2 H1",
+   "pronostic": true,
+   "pourquoi": "Deux soirs à l’Olympia pour présenter son nouvel album.",
+   "lien": "https://www.olympiahall.com/agenda/agnes-obel/",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "source": "https://www.infoconcert.com/actualites/agnes-obel-prochainement-en-concert-a-lolympia-2-soirs-mais-aussi-a-roubaix-lyon-et-toulouse-pour-presenter-son-nouvel-album-23027",
+   "nouveau": true,
+   "horaires": "20h"
+  },
+  {
+   "id": "supergrass-casino-de-paris-2027",
+   "titre": "Supergrass",
+   "categorie": "Concert",
+   "sousGenre": "Rock",
+   "artistes": [
+    {
+     "nom": "Supergrass",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "casino-de-paris",
+   "salle": "",
+   "debut": "2027-06-12",
+   "fin": "2027-06-12",
+   "note": 2,
+   "calcul": "C1 N2 H1",
+   "pronostic": true,
+   "pourquoi": "Le groupe britannique au Casino de Paris.",
+   "lien": "https://www.ticketmaster.fr/fr/resultat?ipSearch=Supergrass",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "source": "https://www.jamapp.fr/salle/casino-de-paris",
+   "nouveau": true
+  },
+  {
+   "id": "aziz-ansari-casino-de-paris-2027",
+   "titre": "Aziz Ansari",
+   "categorie": "Humour",
+   "sousGenre": "Stand-up",
+   "artistes": [
+    {
+     "nom": "Aziz Ansari",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "casino-de-paris",
+   "salle": "",
+   "debut": "2027-02-25",
+   "fin": "2027-02-25",
+   "note": 3,
+   "calcul": "C1 N3 H1",
+   "pronostic": true,
+   "pourquoi": "Stand-up en anglais de l’humoriste américain, une rare date parisienne.",
+   "lien": "https://www.ticketmaster.fr/fr/resultat?ipSearch=Aziz%20Ansari",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "source": "https://www.jamapp.fr/salle/casino-de-paris",
+   "nouveau": true
+  },
+  {
+   "id": "editors-cigale-2027",
+   "titre": "Editors",
+   "categorie": "Concert",
+   "sousGenre": "Rock",
+   "artistes": [
+    {
+     "nom": "Editors",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "la-cigale",
+   "salle": "",
+   "debut": "2027-01-27",
+   "fin": "2027-01-27",
+   "note": 2,
+   "calcul": "C1 N2 H0",
+   "pronostic": true,
+   "pourquoi": "Le groupe de Birmingham à la Cigale.",
+   "lien": "https://www.ticketmaster.fr/fr/resultat?ipSearch=Editors",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "source": "https://www.jamapp.fr/salle/la-cigale",
+   "nouveau": true,
+   "horaires": "20h"
+  },
+  {
+   "id": "hot-chip-bataclan-2027",
+   "titre": "Hot Chip",
+   "categorie": "Concert",
+   "sousGenre": "Électro",
+   "artistes": [
+    {
+     "nom": "Hot Chip",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "bataclan",
+   "salle": "",
+   "debut": "2027-03-02",
+   "fin": "2027-03-02",
+   "note": 2,
+   "calcul": "C1 N2 H0",
+   "pronostic": true,
+   "pourquoi": "Le groupe électro-pop londonien au Bataclan.",
+   "lien": "https://www.ticketmaster.fr/fr/resultat?ipSearch=Hot%20Chip",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "source": "https://www.jamapp.fr/salle/le-bataclan",
+   "nouveau": true
+  },
+  {
+   "id": "orbital-bataclan-2027",
+   "titre": "Orbital",
+   "categorie": "Concert",
+   "sousGenre": "Électro",
+   "artistes": [
+    {
+     "nom": "Orbital",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "bataclan",
+   "salle": "",
+   "debut": "2027-04-30",
+   "fin": "2027-04-30",
+   "note": 2,
+   "calcul": "C1 N2 H1",
+   "pronostic": true,
+   "pourquoi": "Le duo pionnier de l’électronique britannique au Bataclan.",
+   "lien": "https://www.ticketmaster.fr/fr/resultat?ipSearch=Orbital",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "source": "https://www.jamapp.fr/salle/le-bataclan",
+   "nouveau": true
+  },
+  {
+   "id": "royal-blood-zenith-2027",
+   "titre": "Royal Blood",
+   "categorie": "Concert",
+   "sousGenre": "Rock",
+   "artistes": [
+    {
+     "nom": "Royal Blood",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "zenith-paris",
+   "salle": "",
+   "debut": "2027-02-27",
+   "fin": "2027-02-27",
+   "note": 2,
+   "calcul": "C1 N2 H0",
+   "pronostic": true,
+   "pourquoi": "Le duo rock britannique au Zénith.",
+   "lien": "https://www.ticketmaster.fr/fr/resultat?ipSearch=Royal%20Blood",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "source": "https://www.jamapp.fr/salle/zenith-paris-la-villette",
+   "nouveau": true,
+   "horaires": "20h"
+  },
+  {
+   "id": "isaiah-rashad-elysee-montmartre-2027",
+   "titre": "Isaiah Rashad",
+   "categorie": "Concert",
+   "sousGenre": "Rap",
+   "artistes": [
+    {
+     "nom": "Isaiah Rashad",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "elysee-montmartre",
+   "salle": "",
+   "debut": "2027-01-23",
+   "fin": "2027-01-24",
+   "note": 2,
+   "calcul": "C1 N2 H1",
+   "pronostic": true,
+   "pourquoi": "Deux soirs du rappeur de Top Dawg Entertainment.",
+   "lien": "https://www.ticketmaster.fr/fr/resultat?ipSearch=Isaiah%20Rashad",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "source": "https://www.jamapp.fr/salle/elysee-montmartre",
+   "nouveau": true
+  },
+  {
+   "id": "shygirl-elysee-montmartre-2027",
+   "titre": "Shygirl",
+   "categorie": "Concert",
+   "sousGenre": "Électro",
+   "artistes": [
+    {
+     "nom": "Shygirl",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "elysee-montmartre",
+   "salle": "",
+   "debut": "2027-03-16",
+   "fin": "2027-03-16",
+   "note": 2,
+   "calcul": "C1 N1 H1",
+   "pronostic": true,
+   "pourquoi": "La chanteuse et productrice londonienne à l’Élysée Montmartre.",
+   "lien": "https://www.ticketmaster.fr/fr/resultat?ipSearch=Shygirl",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "source": "https://www.jamapp.fr/salle/elysee-montmartre",
+   "nouveau": true
+  },
+  {
+   "id": "two-door-cinema-club-pleyel-2027",
+   "titre": "Two Door Cinema Club",
+   "categorie": "Concert",
+   "sousGenre": "Pop-rock",
+   "artistes": [
+    {
+     "nom": "Two Door Cinema Club",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "salle-pleyel",
+   "salle": "",
+   "debut": "2027-01-30",
+   "fin": "2027-01-30",
+   "note": 2,
+   "calcul": "C1 N2 H0",
+   "pronostic": true,
+   "pourquoi": "Le groupe nord-irlandais à la Salle Pleyel.",
+   "lien": "https://www.ticketmaster.fr/fr/resultat?ipSearch=Two%20Door%20Cinema%20Club",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "source": "https://www.jamapp.fr/salle/salle-pleyel",
+   "nouveau": true
+  },
+  {
+   "id": "avishai-cohen-pleyel-2027",
+   "titre": "Avishai Cohen",
+   "categorie": "Concert",
+   "sousGenre": "Jazz",
+   "artistes": [
+    {
+     "nom": "Avishai Cohen",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "salle-pleyel",
+   "salle": "",
+   "debut": "2027-11-03",
+   "fin": "2027-11-03",
+   "note": 2,
+   "calcul": "C1 N2 H0",
+   "pronostic": true,
+   "pourquoi": "Le contrebassiste de jazz à la Salle Pleyel.",
+   "lien": "https://www.ticketmaster.fr/fr/resultat?ipSearch=Avishai%20Cohen",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "source": "https://www.jamapp.fr/salle/salle-pleyel",
+   "nouveau": true
+  },
+  {
+   "id": "snarky-puppy-pleyel-2027",
+   "titre": "Snarky Puppy",
+   "categorie": "Concert",
+   "sousGenre": "Jazz",
+   "artistes": [
+    {
+     "nom": "Snarky Puppy",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "salle-pleyel",
+   "salle": "",
+   "debut": "2027-04-18",
+   "fin": "2027-04-18",
+   "note": 2,
+   "calcul": "C1 N2 H0",
+   "pronostic": true,
+   "pourquoi": "Le collectif jazz-funk aux multiples Grammy à la Salle Pleyel.",
+   "lien": "https://www.ticketmaster.fr/fr/resultat?ipSearch=Snarky%20Puppy",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "source": "https://www.jamapp.fr/salle/salle-pleyel",
+   "nouveau": true
+  },
+  {
+   "id": "mariza-olympia-2027",
+   "titre": "Mariza",
+   "categorie": "Concert",
+   "sousGenre": "Fado",
+   "artistes": [
+    {
+     "nom": "Mariza",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "olympia",
+   "salle": "",
+   "debut": "2027-01-27",
+   "fin": "2027-01-28",
+   "note": 2,
+   "calcul": "C1 N2 H0",
+   "pronostic": true,
+   "pourquoi": "Deux soirs de la grande voix du fado à l’Olympia.",
+   "lien": "https://www.olympiahall.com/agenda/mariza/",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "source": "https://www.jamapp.fr/salle/l-olympia",
+   "nouveau": true,
+   "horaires": "20h"
+  },
+  {
+   "id": "public-image-ltd-cigale-2027",
+   "titre": "Public Image Ltd",
+   "categorie": "Concert",
+   "sousGenre": "Post-punk",
+   "artistes": [
+    {
+     "nom": "Public Image Ltd",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "la-cigale",
+   "salle": "",
+   "debut": "2027-11-28",
+   "fin": "2027-11-28",
+   "note": 2,
+   "calcul": "C0 N3 H1",
+   "pronostic": true,
+   "pourquoi": "Le groupe de John Lydon à la Cigale.",
+   "lien": "https://www.ticketmaster.fr/fr/resultat?ipSearch=Public%20Image",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "source": "https://www.jamapp.fr/salle/la-cigale",
+   "nouveau": true
+  },
+  {
+   "id": "ministry-bataclan-2027",
+   "titre": "Ministry",
+   "categorie": "Concert",
+   "sousGenre": "Metal",
+   "artistes": [
+    {
+     "nom": "Ministry",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "bataclan",
+   "salle": "",
+   "debut": "2027-04-12",
+   "fin": "2027-04-12",
+   "note": 2,
+   "calcul": "C0 N2 H2",
+   "pronostic": true,
+   "pourquoi": "Tournée d’adieu du groupe de metal industriel.",
+   "lien": "https://www.ticketmaster.fr/fr/resultat?ipSearch=Ministry",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "source": "https://www.jamapp.fr/salle/le-bataclan",
+   "nouveau": true
+  },
+  {
+   "id": "trentemoller-cigale-2027",
+   "titre": "Trentemøller",
+   "categorie": "Concert",
+   "sousGenre": "Électro",
+   "artistes": [
+    {
+     "nom": "Trentemøller",
+     "role": "interprète"
+    }
+   ],
+   "lieuId": "la-cigale",
+   "salle": "",
+   "debut": "2027-03-03",
+   "fin": "2027-03-03",
+   "note": 2,
+   "calcul": "C1 N1 H1",
+   "pronostic": true,
+   "pourquoi": "Le producteur danois en live à la Cigale.",
+   "lien": "https://www.ticketmaster.fr/fr/resultat?ipSearch=Trentemøller",
+   "billetterie": null,
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "source": "https://www.jamapp.fr/salle/la-cigale",
+   "nouveau": true
+  },
+  {
+   "salle": "Aile Richelieu",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "categorie": "Exposition",
+   "id": "l-objet-louvre-pompidou",
+   "titre": "L’Objet. Louvre × Centre Pompidou",
+   "sousGenre": "Art moderne",
+   "artistes": [
+    {
+     "nom": "Olivier Gabet",
+     "role": "commissaire"
+    }
+   ],
+   "lieuId": "louvre",
+   "debut": "2027-02-17",
+   "fin": "2027-08-30",
+   "relaches": [
+    "mar"
+   ],
+   "note": 3,
+   "calcul": "C1 N3 H2",
+   "pourquoi": "Environ 150 œuvres de la collection du Centre Pompidou, de Duchamp à Warhol, présentées au Louvre pendant les travaux de Beaubourg.",
+   "lien": "https://www.louvre.fr/agenda/expositions/l-objet",
+   "source": "https://www.centrepompidou.fr/fileadmin/user_upload/CP_LOUVRE_2027_Exposition_L_OBJET___LOUVRE__X__CENTRE_POMPIDOU.pdf",
+   "expo": {
+    "type": "musee",
+    "nocturnes": [],
+    "gratuit": false,
+    "jeunes": "gratuit-ue-18-25",
+    "creneau": false,
+    "source": "https://www.centrepompidou.fr/fileadmin/user_upload/CP_LOUVRE_2027_Exposition_L_OBJET___LOUVRE__X__CENTRE_POMPIDOU.pdf",
+    "ajouteLe": "2026-12-31"
+   }
+  },
+  {
+   "salle": "",
+   "publicJeune": false,
+   "leonardYVa": false,
+   "statut": "a-voir",
+   "offres": [],
+   "billetterie": null,
+   "nouveau": true,
+   "pronostic": true,
+   "categorie": "Exposition",
+   "id": "leonor-fini-mam-2027",
+   "titre": "Leonor Fini",
+   "sousGenre": "Peinture",
+   "artistes": [
+    {
+     "nom": "Leonor Fini",
+     "role": "artiste"
+    }
+   ],
+   "lieuId": "mam-paris",
+   "debut": "2027-03-26",
+   "fin": "2027-08-15",
+   "relaches": [
+    "lun"
+   ],
+   "note": 2,
+   "calcul": "C1 N2 H1",
+   "pourquoi": "Rétrospective de près de 200 œuvres de la peintre surréaliste, avec la Schirn Kunsthalle de Francfort.",
+   "lien": "https://www.mam.paris.fr",
+   "source": "https://www.visitparisregion.com/fr/leonor-fini",
+   "expo": {
+    "type": "musee",
+    "nocturnes": [],
+    "gratuit": false,
+    "jeunes": null,
+    "creneau": false,
+    "source": "https://www.visitparisregion.com/fr/leonor-fini",
+    "ajouteLe": "2026-12-31"
+   }
   }
  ]
 }

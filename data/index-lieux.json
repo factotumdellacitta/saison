@@ -1,12 +1,14 @@
 {
  "accor-arena": {
   "sorties": [
+   "alpha-wann-accor-arena-2027",
    "angele-instinct-tour-2027",
    "charli-xcx-accor-arena-2027",
    "charlotte-cardin-accor-arena-2027",
    "chase-atlantic-accor-arena",
    "eddy-de-pretto-accor-arena-2027",
    "fall-out-boy-2027",
+   "fave-accor-arena-2028",
    "feu-chatterton-accor-arena-2027",
    "gael-faye-accor-arena-2027",
    "gracie-abrams-accor-arena-2027",
@@ -14,6 +16,7 @@
    "jamiroquai-accor-arena-2027",
    "jennifer-lopez-accor-arena-2027",
    "jorja-smith-accor-arena-2027",
+   "la-feve-accor-arena-2027",
    "les-folies-de-jarry",
    "mc-solaar-accor-arena-2028",
    "michel-polnareff-accor-arena-2027",
@@ -28,6 +31,7 @@
    "tayc-joya-tour-2027",
    "thea-accor-arena-2028",
    "theodora-accor-arena-2027",
+   "toto-accor-arena-2027",
    "vianney-accor-arena-2027",
    "vu-adele-bercy-2016",
    "vu-celine-dion-bercy-2016",
@@ -97,12 +101,14 @@
   "sorties": []
  },
  "bataclan": {
-  "sorties": []
+  "sorties": [
+   "hot-chip-bataclan-2027",
+   "ministry-bataclan-2027",
+   "orbital-bataclan-2027"
+  ]
  },
  "bendana-pinel": {
-  "sorties": [
-   "miguel-rothschild-chroniques-de-la-mer"
-  ]
+  "sorties": []
  },
  "bnf-richelieu": {
   "sorties": [
@@ -110,9 +116,7 @@
   ]
  },
  "bobino": {
-  "sorties": [
-   "anne-roumanoff-l-age-libre"
-  ]
+  "sorties": []
  },
  "bouffes-du-nord": {
   "sorties": [
@@ -133,7 +137,10 @@
   ]
  },
  "casino-de-paris": {
-  "sorties": []
+  "sorties": [
+   "aziz-ansari-casino-de-paris-2027",
+   "supergrass-casino-de-paris-2027"
+  ]
  },
  "chaillot": {
   "sorties": [
@@ -228,6 +235,8 @@
  "elysee-montmartre": {
   "sorties": [
    "chance-the-rapper-elysee-montmartre",
+   "isaiah-rashad-elysee-montmartre-2027",
+   "shygirl-elysee-montmartre-2027",
    "vu-miki-elysee-montmartre-2026"
   ]
  },
@@ -284,12 +293,12 @@
  "grand-rex": {
   "sorties": [
    "camille-grand-rex-2027",
+   "damien-rice-grand-rex-2027",
    "kidjo-ndour-grand-rex-2027"
   ]
  },
  "grande-halle-villette": {
   "sorties": [
-   "gla55-de-keersmaeker",
    "tartuffe-van-hove",
    "vu-le-dragon"
   ]
@@ -334,14 +343,16 @@
  },
  "la-cigale": {
   "sorties": [
+   "editors-cigale-2027",
    "elie-semoun-cactus",
+   "public-image-ltd-cigale-2027",
+   "trentemoller-cigale-2027",
    "vu-jean-luc-lemoine-si-vous-avez-manque-le-debut"
   ]
  },
  "la-colline": {
   "sorties": [
    "amadoca",
-   "celle-qui-doute",
    "l-ange-du-foyer",
    "la-guerre-n-a-pas-un-visage-de-femme",
    "la-mort-du-mome",
@@ -378,10 +389,8 @@
    "chiens",
    "la-religieuse",
    "le-canard-sauvage",
-   "le-petit-cirque",
    "may-b",
-   "my-fierce-ignorant-step",
-   "thesee-sa-vie-nouvelle"
+   "my-fierce-ignorant-step"
   ]
  },
  "lido": {
@@ -391,6 +400,7 @@
  },
  "louvre": {
   "sorties": [
+   "l-objet-louvre-pompidou",
    "louvre-photo",
    "zurbaran-louvre"
   ]
@@ -419,7 +429,8 @@
  },
  "mam-paris": {
   "sorties": [
-   "kerry-james-marshall-the-histories"
+   "kerry-james-marshall-the-histories",
+   "leonor-fini-mam-2027"
   ]
  },
  "marmottan": {
@@ -483,8 +494,6 @@
    "10-000-langages-pour-en-faire-un",
    "capri",
    "faust-castellucci",
-   "fondre-gourfink",
-   "food-court",
    "la-nuee",
    "maldoror",
    "oedipe-roi",
@@ -496,12 +505,14 @@
  },
  "olympia": {
   "sorties": [
+   "agnes-obel-olympia-2027",
    "art-garfunkel-olympia-2027",
    "dany-boon-clown-n-est-pas-un-metier",
    "diana-krall-olympia-2027",
    "jack-johnson-olympia-2027",
    "jeanne-added-olympia-2027",
    "john-legend-olympia-2027",
+   "mariza-olympia-2027",
    "pomme-olympia-2027",
    "the-flaming-lips-olympia-2027",
    "valerie-lemercier-olympia-2026"
@@ -547,15 +558,15 @@
  },
  "paris-la-defense-arena": {
   "sorties": [
-   "anyma-paris-la-defense-arena",
    "blink-182-paris-la-defense-arena",
    "celine-dion-paris-2027",
    "djadja-dinaz-paris-la-defense-arena-2027",
-   "gims-paris-la-defense-arena",
+   "gims-paris-la-defense-arena-2027",
    "harry-styles-together-together",
    "ibrahim-maalouf-paris-la-defense-arena",
    "jennifer-lopez-plenitude-arena-2027",
    "karol-g-paris-la-defense-arena",
+   "kyo-paris-la-defense-arena-2027",
    "l2b-paris-la-defense-arena-2027",
    "leto-paris-la-defense-arena-2027",
    "muse-paris-la-defense-arena",
@@ -627,7 +638,6 @@
  },
  "rond-point": {
   "sorties": [
-   "delay-the-sadness",
    "ellen-babic",
    "mon-vrai-nom-est-elisabeth",
    "oum"
@@ -641,9 +651,11 @@
  },
  "salle-pleyel": {
   "sorties": [
+   "avishai-cohen-pleyel-2027",
    "bonobo-salle-pleyel-2027",
    "herbie-hancock-pleyel-2027",
-   "sebastien-tellier-pleyel",
+   "snarky-puppy-pleyel-2027",
+   "two-door-cinema-club-pleyel-2027",
    "vu-patrick-timsit-on-ne-peut-pas-rire-de-tout"
   ]
  },
@@ -656,7 +668,6 @@
   "sorties": [
    "jean-michel-jarre-oxygene-2027",
    "smashing-pumpkins-seine-musicale-2027",
-   "veronique-sanson-seine-musicale-2026",
    "veronique-sanson-seine-musicale-2027",
    "vu-bejart-et-nous-loiseau-de-feu-bolero",
    "vu-west-side-story-seine-musicale"
@@ -677,6 +688,7 @@
   "sorties": [
    "kaaris-stade-de-france-2027",
    "ninho-stade-de-france-2028",
+   "niska-stade-de-france-2027",
    "oasis-stade-de-france-2027",
    "sch-stade-de-france-2027",
    "sdm-stade-de-france-2027",
@@ -728,7 +740,6 @@
  "tgp": {
   "sorties": [
    "a-la-renverse",
-   "capra-une-chevre",
    "le-birgit-kabarett-7",
    "le-ventre-de-paris"
   ]
@@ -781,12 +792,9 @@
  "theatre-de-la-ville": {
   "sorties": [
    "7-minutes",
-   "aria-da-capo",
-   "deux-trois-choses-qu-elle-nous-dit-d-elle",
    "dipe-antigone",
    "le-cercle-de-craie-caucasien",
    "mary-said-what-she-said",
-   "restart",
    "rhinoceros",
    "saigon",
    "vu-apres-moi-le-deluge"
@@ -851,16 +859,13 @@
  },
  "theatre-public-montreuil": {
   "sorties": [
-   "la-parabole-du-seum",
    "lorenzaccio",
    "ravage-tout-court",
    "un-hamlet-de-moins"
   ]
  },
  "theatre-saint-georges": {
-  "sorties": [
-   "du-charbon-dans-les-veines"
-  ]
+  "sorties": []
  },
  "we-love-green": {
   "sorties": [
@@ -891,6 +896,7 @@
    "nono",
    "pleymo-zenith-2027",
    "purple-disco-machine-zenith-2027",
+   "royal-blood-zenith-2027",
    "take-that-zenith-2027",
    "thea-zenith-2027",
    "vu-central-cee-zenith-2022",

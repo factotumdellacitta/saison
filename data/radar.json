@@ -1,6 +1,221 @@
 {
- "maj": "2026-12-16",
+ "maj": "2026-12-31",
  "rapports": [
+  {
+   "id": "2026-12-31",
+   "date": "2026-12-31",
+   "domaine": "complete",
+   "titre": "Alpha Wann, La Fève et Niska : le rap français remplit les grandes salles de 2027",
+   "chapo": "Veille de fin d’année élargie aux concerts : toutes les salles franciliennes suivies par les calendriers de vente ont été passées en revue. Le rap français occupe les grandes salles, avec Alpha Wann, La Fève et Favé à l’Accor Arena et trois Stade de France pour Niska. Côté expositions, le Louvre accueille 150 œuvres du Centre Pompidou à partir du 17 février.",
+   "sections": [
+    {
+     "titre": "À retenir",
+     "texte": [
+      "Niska donne trois soirs au Stade de France du 9 au 11 avril. Alpha Wann (3 novembre), La Fève (11 décembre) et Favé (6 janvier 2028) passent à l’Accor Arena. Gims reporte ses deux soirs de la Plenitude Arena aux 21 et 22 décembre 2027. Michel Polnareff présente son concert du 4 novembre comme son ultime passage à Bercy : sa note est révisée."
+     ],
+     "lignes": [
+      {
+       "id": "niska-stade-de-france-2027",
+       "titre": "Niska au Stade de France",
+       "texte": "Note 3 · 9 – 11 avr."
+      },
+      {
+       "id": "alpha-wann-accor-arena-2027",
+       "titre": "Alpha Wann",
+       "texte": "Note 3 · Accor Arena, 3 nov."
+      },
+      {
+       "id": "la-feve-accor-arena-2027",
+       "titre": "La Fève",
+       "texte": "Note 3 · Accor Arena, 11 déc."
+      },
+      {
+       "id": "michel-polnareff-accor-arena-2027",
+       "titre": "Michel Polnareff",
+       "texte": "Note 3, révisée · Accor Arena, 4 nov."
+      }
+     ]
+    },
+    {
+     "titre": "Humour",
+     "texte": [
+      "Aziz Ansari joue en anglais au Casino de Paris le 25 février."
+     ],
+     "lignes": [
+      {
+       "id": "aziz-ansari-casino-de-paris-2027",
+       "titre": "Aziz Ansari",
+       "texte": "Note 3 · Casino de Paris, 25 févr."
+      }
+     ]
+    },
+    {
+     "titre": "Concerts et showcases",
+     "texte": [
+      "Côté international : Damien Rice joue l’album O en entier au Grand Rex le 12 avril pour ses 25 ans, Toto passe à Bercy le 8 juillet, Agnes Obel à l’Olympia les 23 et 24 septembre, Supergrass au Casino de Paris le 12 juin. Les salles moyennes accueillent Editors, Hot Chip, Orbital, Royal Blood, Isaiah Rashad, Shygirl, Two Door Cinema Club et Public Image Ltd ; Ministry y fait sa tournée d’adieu. Jazz et musiques du monde : Avishai Cohen et Snarky Puppy à Pleyel, Mariza à l’Olympia.",
+      "Côté francophone : Théa au Zénith le 19 mars avant un Accor Arena en avril 2028, Kyo à la Plenitude Arena le 13 mars."
+     ],
+     "lignes": [
+      {
+       "id": "damien-rice-grand-rex-2027",
+       "titre": "Damien Rice – O, 25e anniversaire",
+       "texte": "Note 3 · Grand Rex, 12 avr."
+      },
+      {
+       "id": "fave-accor-arena-2028",
+       "titre": "Favé",
+       "texte": "Note 3 · Accor Arena, 6 janv. 2028"
+      },
+      {
+       "id": "gims-paris-la-defense-arena-2027",
+       "titre": "Gims",
+       "texte": "Note 2 · Plenitude Arena, 21 et 22 déc. 2027"
+      },
+      {
+       "id": "toto-accor-arena-2027",
+       "titre": "Toto",
+       "texte": "Note 2 · Accor Arena, 8 juil."
+      },
+      {
+       "id": "agnes-obel-olympia-2027",
+       "titre": "Agnes Obel",
+       "texte": "Note 2 · Olympia, 23 et 24 sept."
+      },
+      {
+       "id": "supergrass-casino-de-paris-2027",
+       "titre": "Supergrass",
+       "texte": "Note 2 · Casino de Paris, 12 juin"
+      },
+      {
+       "id": "thea-zenith-2027",
+       "titre": "Théa",
+       "texte": "Note 2 · Zénith, 19 mars"
+      },
+      {
+       "id": "kyo-paris-la-defense-arena-2027",
+       "titre": "Kyo – L’Entre Monde",
+       "texte": "Note 2 · Plenitude Arena, 13 mars"
+      },
+      {
+       "id": "editors-cigale-2027",
+       "titre": "Editors",
+       "texte": "Note 2 · Cigale, 27 janv."
+      },
+      {
+       "id": "isaiah-rashad-elysee-montmartre-2027",
+       "titre": "Isaiah Rashad",
+       "texte": "Note 2 · Élysée Montmartre, 23 et 24 janv."
+      },
+      {
+       "id": "mariza-olympia-2027",
+       "titre": "Mariza",
+       "texte": "Note 2 · Olympia, 27 et 28 janv."
+      },
+      {
+       "id": "two-door-cinema-club-pleyel-2027",
+       "titre": "Two Door Cinema Club",
+       "texte": "Note 2 · Pleyel, 30 janv."
+      },
+      {
+       "id": "royal-blood-zenith-2027",
+       "titre": "Royal Blood",
+       "texte": "Note 2 · Zénith, 27 févr."
+      },
+      {
+       "id": "hot-chip-bataclan-2027",
+       "titre": "Hot Chip",
+       "texte": "Note 2 · Bataclan, 2 mars"
+      },
+      {
+       "id": "trentemoller-cigale-2027",
+       "titre": "Trentemøller",
+       "texte": "Note 2 · Cigale, 3 mars"
+      },
+      {
+       "id": "shygirl-elysee-montmartre-2027",
+       "titre": "Shygirl",
+       "texte": "Note 2 · Élysée Montmartre, 16 mars"
+      },
+      {
+       "id": "ministry-bataclan-2027",
+       "titre": "Ministry",
+       "texte": "Note 2 · Bataclan, 12 avr."
+      },
+      {
+       "id": "snarky-puppy-pleyel-2027",
+       "titre": "Snarky Puppy",
+       "texte": "Note 2 · Pleyel, 18 avr."
+      },
+      {
+       "id": "orbital-bataclan-2027",
+       "titre": "Orbital",
+       "texte": "Note 2 · Bataclan, 30 avr."
+      },
+      {
+       "id": "avishai-cohen-pleyel-2027",
+       "titre": "Avishai Cohen",
+       "texte": "Note 2 · Pleyel, 3 nov."
+      },
+      {
+       "id": "public-image-ltd-cigale-2027",
+       "titre": "Public Image Ltd",
+       "texte": "Note 2 · Cigale, 28 nov."
+      }
+     ]
+    },
+    {
+     "titre": "Expositions",
+     "lignes": [
+      {
+       "id": "l-objet-louvre-pompidou",
+       "titre": "L’Objet. Louvre × Centre Pompidou",
+       "texte": "Note 3 · Louvre, 17 févr. – 30 août"
+      },
+      {
+       "id": "leonor-fini-mam-2027",
+       "titre": "Leonor Fini",
+       "texte": "Note 2 · Musée d’Art moderne, 26 mars – 15 août"
+      }
+     ]
+    },
+    {
+     "titre": "Mises en vente à venir",
+     "lignes": [
+      {
+       "id": "don-giovanni",
+       "titre": "Don Giovanni",
+       "texte": "Avant-première jeunes, vente jeu. 7 janv. à 12 h"
+      }
+     ]
+    },
+    {
+     "titre": "Derniers jours",
+     "lignes": [
+      {
+       "id": "valerie-lemercier-olympia-2026",
+       "titre": "Valérie Lemercier",
+       "texte": "Note 3 · Olympia, jusqu’au 6 janv."
+      },
+      {
+       "id": "les-miserables",
+       "titre": "Les Misérables",
+       "texte": "Note 3 · Châtelet, jusqu’au 10 janv."
+      },
+      {
+       "id": "andy-warhol-la-ligne-et-l-image",
+       "titre": "Andy Warhol. La ligne et l’image",
+       "texte": "Note 3 · Musée du Luxembourg, jusqu’au 10 janv."
+      }
+     ]
+    }
+   ],
+   "bilan": {
+    "ajoutees": 27,
+    "archivees": 19,
+    "revisees": 1,
+    "ventes": 0
+   }
+  },
   {
    "id": "2026-12-16",
    "date": "2026-12-16",
